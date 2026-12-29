@@ -1,0 +1,452 @@
+{
+  "coverage": {
+    "enrichment": {
+      "fields_present": [
+        "identity.og_title",
+        "identity.og_description",
+        "identity.og_type",
+        "identity.locale",
+        "identity.language_alternates",
+        "visual.favicon",
+        "visual.image_alt",
+        "accessibility.signals",
+        "doors.social_profile",
+        "site.robots",
+        "site.sitemap"
+      ],
+      "present": 11,
+      "tracked": 24,
+      "claims": 28
+    },
+    "layers": {
+      "identity": {
+        "expected": 9,
+        "filled": 9,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "identity.name": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          },
+          "identity.title": {
+            "status": "filled",
+            "claims": 9,
+            "sources": 9
+          },
+          "identity.description": {
+            "status": "filled",
+            "claims": 7,
+            "sources": 7
+          },
+          "identity.language": {
+            "status": "filled",
+            "claims": 2,
+            "sources": 9
+          },
+          "identity.schema_type": {
+            "status": "filled",
+            "claims": 4,
+            "sources": 2
+          },
+          "identity.phone": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          },
+          "identity.email": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          },
+          "identity.address": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          },
+          "identity.hours": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          }
+        }
+      },
+      "brand": {
+        "expected": 2,
+        "filled": 2,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "brand.headings": {
+            "status": "filled",
+            "claims": 122,
+            "sources": 9
+          },
+          "brand.text_sample": {
+            "status": "filled",
+            "claims": 9,
+            "sources": 9
+          }
+        }
+      },
+      "voice": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "voice.tone": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      },
+      "visual": {
+        "expected": 6,
+        "filled": 4,
+        "null": 2,
+        "conflict": 0,
+        "fields": {
+          "visual.og_image": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          },
+          "visual.theme_color": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "visual.icon": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 5
+          },
+          "visual.logo": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          },
+          "visual.logo_candidate": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 5
+          },
+          "visual.palette_candidate": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "sonic": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "sonic.identity": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "offers": {
+        "expected": 2,
+        "filled": 1,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "offers.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "offers.price_range": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          }
+        }
+      },
+      "services": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "services.items": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      },
+      "people": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "people.team": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "policies": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "policies.allergen": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "competitors": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "competitors.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "personas": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "personas.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "swot": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "swot.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "proof": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "proof.aggregate_rating": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "doors": {
+        "expected": 5,
+        "filled": 2,
+        "null": 3,
+        "conflict": 0,
+        "fields": {
+          "doors.website": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 9
+          },
+          "doors.social": {
+            "status": "filled",
+            "claims": 3,
+            "sources": 2
+          },
+          "doors.menu": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "doors.ordering": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "doors.booking": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "taxonomy": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "taxonomy.category": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      }
+    },
+    "totals": {
+      "expected": 34,
+      "filled": 21,
+      "null": 13,
+      "conflict": 0,
+      "coverage_pct": 61.8
+    }
+  },
+  "gate": {
+    "gate_passed": true,
+    "pages_crawled": 10,
+    "sitemap_urls_found": 5,
+    "internal_links_discovered": 10,
+    "raw_claims": 319,
+    "merged_claims": 198,
+    "deduped": 124,
+    "coverage_pct": 61.8,
+    "conflicts": 0,
+    "critical_nulls": 4,
+    "warnings": [
+      "4 critical fields null after full gather"
+    ]
+  },
+  "crawl": {
+    "seed": "https://www.maracanabarbers.com/en/",
+    "pages_crawled": 10,
+    "pages": [
+      {
+        "url": "https://www.maracanabarbers.com/en/",
+        "depth": 0,
+        "via": "seed",
+        "claims": 61,
+        "links": 45,
+        "seconds": 1.132
+      },
+      {
+        "url": "https://www.maracanabarbers.com/privacy.html",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 35,
+        "links": 10,
+        "seconds": 0.664
+      },
+      {
+        "url": "https://www.maracanabarbers.com/terms.html",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 41,
+        "links": 8,
+        "seconds": 0.961
+      },
+      {
+        "url": "https://www.maracanabarbers.com/es/",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 61,
+        "links": 45,
+        "seconds": 0.836
+      },
+      {
+        "url": "https://www.maracanabarbers.com/sms-consent.html",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 26,
+        "links": 8,
+        "seconds": 0.713
+      },
+      {
+        "url": "https://www.maracanabarbers.com/sorteo-reyes/?lang=en",
+        "depth": 1,
+        "via": "internal-link",
+        "claims": 10,
+        "links": 2,
+        "seconds": 0.888
+      },
+      {
+        "url": "https://www.maracanabarbers.com/perfil/?lang=en",
+        "depth": 1,
+        "via": "internal-link",
+        "claims": 6,
+        "links": 5,
+        "seconds": 0.91
+      },
+      {
+        "url": "https://www.maracanabarbers.com/es/",
+        "depth": 2,
+        "via": "internal-link",
+        "claims": 61,
+        "links": 45,
+        "seconds": 1.779
+      },
+      {
+        "url": "https://www.maracanabarbers.com/sorteo-reyes/",
+        "depth": 2,
+        "via": "internal-link",
+        "claims": 10,
+        "links": 2,
+        "seconds": 1.216
+      },
+      {
+        "url": "https://www.maracanabarbers.com/perfil/",
+        "depth": 2,
+        "via": "internal-link",
+        "claims": 6,
+        "links": 5,
+        "seconds": 0.925
+      }
+    ],
+    "sitemap_docs": [
+      "https://www.maracanabarbers.com/sitemap.xml"
+    ],
+    "sitemap_urls_found": 5,
+    "sitemap_errors": [
+      {
+        "url": "https://www.maracanabarbers.com/sitemap_index.xml",
+        "error": "HTTPError"
+      }
+    ],
+    "internal_links_discovered": 10,
+    "queue_remaining": 0,
+    "cap_reached": false,
+    "max_pages": 12,
+    "max_depth": 2,
+    "polite_delay_seconds": 0.2,
+    "errors": [],
+    "skipped": [],
+    "enrichment": {
+      "enrichment_fetched": [],
+      "enrichment_errors": [
+        {
+          "url": "https://www.maracanabarbers.com/llms.txt",
+          "error": "HTTPError"
+        }
+      ],
+      "enrichment_claims": 2
+    },
+    "raw_claims": 319,
+    "gather_seconds": 15.025
+  }
+}

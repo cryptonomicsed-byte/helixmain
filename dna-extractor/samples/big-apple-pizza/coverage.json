@@ -1,0 +1,384 @@
+{
+  "coverage": {
+    "layers": {
+      "identity": {
+        "expected": 9,
+        "filled": 9,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "identity.name": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          },
+          "identity.title": {
+            "status": "filled",
+            "claims": 4,
+            "sources": 5
+          },
+          "identity.description": {
+            "status": "filled",
+            "claims": 4,
+            "sources": 5
+          },
+          "identity.language": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 5
+          },
+          "identity.schema_type": {
+            "status": "filled",
+            "claims": 12,
+            "sources": 2
+          },
+          "identity.phone": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 5
+          },
+          "identity.email": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 5
+          },
+          "identity.address": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          },
+          "identity.hours": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          }
+        }
+      },
+      "brand": {
+        "expected": 2,
+        "filled": 2,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "brand.headings": {
+            "status": "filled",
+            "claims": 40,
+            "sources": 5
+          },
+          "brand.text_sample": {
+            "status": "filled",
+            "claims": 4,
+            "sources": 5
+          }
+        }
+      },
+      "voice": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "voice.tone": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      },
+      "visual": {
+        "expected": 6,
+        "filled": 4,
+        "null": 2,
+        "conflict": 0,
+        "fields": {
+          "visual.og_image": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          },
+          "visual.theme_color": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "visual.icon": {
+            "status": "filled",
+            "claims": 2,
+            "sources": 5
+          },
+          "visual.logo": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          },
+          "visual.logo_candidate": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "visual.palette_candidate": {
+            "status": "filled",
+            "claims": 5,
+            "sources": 5
+          }
+        }
+      },
+      "sonic": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "sonic.identity": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "offers": {
+        "expected": 2,
+        "filled": 2,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "offers.items": {
+            "status": "filled",
+            "claims": 82,
+            "sources": 2
+          },
+          "offers.price_range": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          }
+        }
+      },
+      "services": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "services.items": {
+            "status": "filled",
+            "claims": 2,
+            "sources": 2
+          }
+        }
+      },
+      "people": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "people.team": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "policies": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "policies.allergen": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "competitors": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "competitors.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "personas": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "personas.items": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      },
+      "swot": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "swot.items": {
+            "status": "filled",
+            "claims": 3,
+            "sources": 1
+          }
+        }
+      },
+      "proof": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "proof.aggregate_rating": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "doors": {
+        "expected": 5,
+        "filled": 3,
+        "null": 2,
+        "conflict": 0,
+        "fields": {
+          "doors.website": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 5
+          },
+          "doors.social": {
+            "status": "filled",
+            "claims": 4,
+            "sources": 2
+          },
+          "doors.menu": {
+            "status": "filled",
+            "claims": 2,
+            "sources": 2
+          },
+          "doors.ordering": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "doors.booking": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "taxonomy": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "taxonomy.category": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      }
+    },
+    "totals": {
+      "expected": 34,
+      "filled": 25,
+      "null": 9,
+      "conflict": 0,
+      "coverage_pct": 73.5
+    }
+  },
+  "gate": {
+    "gate_passed": true,
+    "pages_crawled": 5,
+    "sitemap_urls_found": 4,
+    "internal_links_discovered": 5,
+    "raw_claims": 325,
+    "merged_claims": 177,
+    "deduped": 156,
+    "coverage_pct": 73.5,
+    "conflicts": 0,
+    "critical_nulls": 3,
+    "warnings": [
+      "3 critical fields null after full gather"
+    ]
+  },
+  "crawl": {
+    "seed": "https://www.bigapplepizzalivermore.com/sites/livermores-big-apple-pizza/index.html",
+    "pages_crawled": 5,
+    "pages": [
+      {
+        "url": "https://www.bigapplepizzalivermore.com/sites/livermores-big-apple-pizza/index.html",
+        "depth": 0,
+        "via": "seed",
+        "claims": 133,
+        "links": 48,
+        "seconds": 0.951
+      },
+      {
+        "url": "https://www.bigapplepizzalivermore.com",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 133,
+        "links": 48,
+        "seconds": 0.882
+      },
+      {
+        "url": "https://www.bigapplepizzalivermore.com/sites/livermores-big-apple-pizza/terms.html",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 20,
+        "links": 7,
+        "seconds": 0.677
+      },
+      {
+        "url": "https://www.bigapplepizzalivermore.com/sites/livermores-big-apple-pizza/privacy.html",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 21,
+        "links": 7,
+        "seconds": 0.658
+      },
+      {
+        "url": "https://www.bigapplepizzalivermore.com/sites/livermores-big-apple-pizza/accessibility.html",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 18,
+        "links": 7,
+        "seconds": 0.657
+      }
+    ],
+    "sitemap_docs": [
+      "https://www.bigapplepizzalivermore.com/sitemap.xml"
+    ],
+    "sitemap_urls_found": 4,
+    "sitemap_errors": [
+      {
+        "url": "https://www.bigapplepizzalivermore.com/sitemap_index.xml",
+        "error": "HTTPError"
+      }
+    ],
+    "internal_links_discovered": 5,
+    "queue_remaining": 0,
+    "cap_reached": false,
+    "max_pages": 12,
+    "max_depth": 2,
+    "polite_delay_seconds": 0.2,
+    "errors": [],
+    "skipped": [],
+    "raw_claims": 325,
+    "gather_seconds": 6.654
+  }
+}

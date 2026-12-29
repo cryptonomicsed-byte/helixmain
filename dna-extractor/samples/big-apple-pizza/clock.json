@@ -1,0 +1,10 @@
+{
+  "stages": {
+    "gather": 6.654,
+    "semantic": 0.014,
+    "merge_fuse_coverage": 0.0,
+    "emit": 0.006
+  },
+  "total_seconds": 6.674,
+  "url": "https://www.bigapplepizzalivermore.com/sites/livermores-big-apple-pizza/index.html"
+}

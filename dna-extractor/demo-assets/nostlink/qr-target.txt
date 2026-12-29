@@ -1,0 +1,3 @@
+QR encodes the hosted landing.html URL once deployed.
+CARD source: https://helixmain.duckdns.org/
+CARD hash: sha256:5d07b9215c49f87359ea74877c76a6425e0b146849ddb8b96cbec88d00621d82

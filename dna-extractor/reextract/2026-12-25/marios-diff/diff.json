@@ -1,0 +1,25 @@
+{
+  "old_hash": "sha256:408ba2519b36e84daf565950aaf37127a10eb77e98a0693172b78bc839d97dcf",
+  "new_hash": "sha256:ad13150dc228fd51f3a517b573ac662c2f911db7d3c14dfd20a69aa8d76ad39b",
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "nulls_added": [],
+  "nulls_resolved": [],
+  "conflicts_old": 0,
+  "conflicts_new": 0,
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0,
+    "high_severity": 0
+  },
+  "url": "https://mariospizzaorlando.com/",
+  "old_content_hash": "sha256:62a50c8c6c49125b54c9617b6c4b644b282683d43bba2201cec52d37e1afcfa6",
+  "new_content_hash": "sha256:62a50c8c6c49125b54c9617b6c4b644b282683d43bba2201cec52d37e1afcfa6",
+  "content_identical": true,
+  "record_hash_changed": true,
+  "old_claims": 280,
+  "new_claims": 280,
+  "note": "record_hash includes fetched_at/extractor_version and churns per run; content_hash is the change signal."
+}

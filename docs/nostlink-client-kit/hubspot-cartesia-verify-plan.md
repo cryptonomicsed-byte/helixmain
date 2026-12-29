@@ -1,0 +1,9 @@
+# HubSpot + Cartesia Harmless Verify Plan (no spend/outreach/posting)
+## HubSpot — conflict to resolve
+Evidence: HQ Marketplace connected/service key saved/all agents (2026-12-22 eve) vs scheduled HQ sign-in waiting Google password + 2SV Yes for techgnosis.swibe@gmail.com vs Muse connector not_connected. Do not claim ready until CRM read succeeds.
+Steps (parent browser/HQ sole session, max 2-3 seats): 1) Open HubSpot in HQ Marketplace, note account/portal, key scopes (contacts/companies/deals read-write only, least privilege). 2) Harmless read: list/search contacts (expect empty/test only), pipelines/stages. 3) If sign-in gate: owner password via secure card + 2SV tap only; never chat password. 4) Only after read OK: create clearly-labeled TEST contact/company/deal from QR-door proof, then follow-up draft (no send), weekly summary draft. Delete test only with owner word. 5) Record portal/scopes/evidence in readiness; reconcile HQ 2.4/skills conflicts same session if memory allows.
+Blocked here: subagent no live browser/sign-in.
+## Cartesia — number unverified
+Number +1 218-231-0953, release date 2026-12-13 passed, owner believes active. Marketplace connected/signed-in/all agents; plan/number/demo not displayed.
+Steps: 1) Cartesia dashboard (company account): account email, plan (Free vs Pro $5), credits, numbers list — confirm number present/active, expiry. 2) Demo agent: greeting from CARD.md only, unknown escalates, no invented price/phone. 3) Test call/forwarding only if number active and owner approves test; warm-transfer summary. 4) Do NOT publish number in CARD/social/QR until active verified; CARD phone stays null until then. 5) Commercial use: Free has no commercial license per research — Pro/client-funded before client use, spending owner word only.
+Blocked here: live account check = parent browser.

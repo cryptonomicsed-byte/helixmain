@@ -1,0 +1,16 @@
+# Mario's Pizza & Subs
+
+> Answers to common questions about Mario's Pizza & Subs — ordering, vegan & vegetarian options, gluten-free, food allergies, catering, and hours.
+
+<!-- DRAFT generated from draft CARD; not published. Null fields omitted, never invented. -->
+
+- CARD status: draft (untrusted until owner confirms)
+- record_hash: sha256:408ba2519b36e84daf565950aaf37127a10eb77e98a0693172b78bc839d97dcf
+- source: https://mariospizzaorlando.com/
+- taxonomy: food/restaurant/pizza
+- doors.menu: https://mariospizzaorlando.com/vegan-menu
+- doors.ordering: https://marios-slice-pos.com/order-online
+- doors.social: https://x.com/mariospizzaorl
+- doors.website: https://mariospizzaorlando.com/
+
+Unknown (null in CARD, do not guess): policies.allergen, doors.booking

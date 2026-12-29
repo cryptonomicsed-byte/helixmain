@@ -1,0 +1,1863 @@
+{
+  "url": "https://www.villacastriota.com",
+  "record_hash": "sha256:39f264b0a6cd4be9927bd952092b1066364169f4d4fa445ccb5197b1e361171c",
+  "content_hash": "sha256:1854c0c1ae56e26edcb6625f2f5b494adac1f8edc39ccfe857c1e5a81eecbc1a",
+  "claims": [
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en",
+        "viewport": true,
+        "images": 0,
+        "images_with_alt_attr": 0,
+        "alt_coverage_pct": null,
+        "aria_labels": 0,
+        "landmarks": 3
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:17.619741+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en",
+        "viewport": true,
+        "images": 18,
+        "images_with_alt_attr": 18,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 1,
+        "landmarks": 4
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "A warm Albanian stay in historic Kruj\u00eb."
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Privacy Policy"
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:17.619741+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "12. Children's Privacy"
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:17.619741+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "1. Data Controller"
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:17.619741+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "10. Data Security"
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:17.619741+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "11. Your Rights"
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:17.619741+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "12 unique rooms for an unforgettable stay."
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "13. Third-Party Websites"
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:17.619741+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "14. Changes to This Privacy Policy"
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:17.619741+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "15. Contact Information"
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:17.619741+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "2. Personal Information We Collect"
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:17.619741+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "3. How We Use Your Information"
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:17.619741+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "4. Legal Basis for Processing"
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:17.619741+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "5. Booking Platforms"
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:17.619741+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "6. Website Usage Data"
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:17.619741+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "7. Cookies"
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:17.619741+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "8. Sharing of Personal Information"
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:17.619741+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "9. Data Retention"
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:17.619741+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "A love story, three decades in the making."
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Activities at Villa Castriota"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Gourmet dining with Albanian soul."
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Handmade sweets, elegant pastries, and unforgettable moments."
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Kruj\u00eb \u2014 The City of Skanderbeg."
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Plan your stay at Villa Castriota."
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Reserve Your Stay"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Start your day with a homemade feast."
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "12 Comfortable Rooms"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Airport Transfer"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Check-in & Check-out"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Customer Support"
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:17.619741+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Deluxe Triple Room with Castle View"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Double Room with Castle View"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Fine Patisserie"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Gourmet Restaurant"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Guided Tour of Kruj\u00eb"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Handmade Carpets"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "In Historic Kruj\u00eb"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Laundry Service"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Legal Obligations"
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:17.619741+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Nearby experiences"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Parking"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Reservation Management"
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:17.619741+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Romantic Room with Balcony"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Traditional Dancing Course"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Triple Room with Castle View"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Back to Villa Castriota Last Updated: June 2026 Welcome to Villa Castriota. We are committed to protecting your privacy and ensuring that your personal data is handled in a safe and responsible manner. This Privacy Policy explains how we collect, use, store, and protect your personal information when you visit our website, contact us, or make a reservation with us. The data controller responsible for processing your personal data is: Villa Castriota Pazari Vjeter 14 1501 Kruj\u00eb, Albania Email: villacastriota@gmail.com Website: www.villacastriota.com We may collect personal information that you ",
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:17.619741+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Villa Castriota Kruj\u00eb, Albania Our Story Rooms Breakfast Restaurant Patisserie Activities Book Now Family boutique hotel with 12 rooms Welcome to Villa Castriota \u2014 a family-run hotel where elegant rooms, refined dining, and handmade patisserie come together in the heart of Kruj\u00eb. Book Your Stay Discover Dining Why guests love us Intimate, calm, and personal \u2014 ideal for couples, families, and cultural travelers. A refined dining experience inspired by Albanian hospitality and seasonal ingredients. Delicate handmade desserts, pastries, and sweet creations prepared with care. Close to the castle,",
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "documents.items",
+      "value": {
+        "url": "https://www.villacastriota.com/drinks-menu-villa-castriota.pdf",
+        "title": "Drinks Menu",
+        "kind": "pdf"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "same-site PDF link",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "documents.items",
+      "value": {
+        "url": "https://www.villacastriota.com/menu-villa-castriota.pdf",
+        "title": "Food Menu",
+        "kind": "pdf"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "same-site PDF link",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "documents.text_sample",
+      "value": {
+        "url": "https://www.villacastriota.com/drinks-menu-villa-castriota.pdf",
+        "kind": "pdf",
+        "method": "stdlib-flate-tj",
+        "pages_hint": 3,
+        "text": "13 MENU / MENUJA BEERS / BIRRAT Heineken 300ml 300,00 Lek Paulaner 500ml 350,00 Lek Peja 330ml 250,00 Lek Kor\u00e7a 330ml 250,00 Lek Tirana 500ml 350,00 Lek APERITIFS / APERITIV\u00cbT Crodino 200ml 250,00 Lek Bitterino 200ml 150,00 Lek Campari 0.5ml 250,00 Lek Campari Spritz 700,00 Lek Aperol Spritz 700,00 Lek Limoncello Spritz 700,00 Lek Martini Bianco 0.5ml 250,00 Lek Martini Rosso 0.5ml 250,00 Lek LONG DRINKS / PIJE T\u00cb GJATA Vodka Lemon 5 50,00 Lek Vodka Energy 60 0,00 Lek Gin Tonic 600,00 Lek Gin Lemon 600,00 Lek Bacardi Cola 600,00 Lek Whiskey Cola 600,00 Lek Campari Orange 600,00 Lek DIGESTIFS / DIGJESTIV\u00cb Ramazzotti 0.5ml 3 00,00 Lek Averna 0.5ml 3 00,00 Lek Fernet Branca 0.5ml 3 00,00 Lek Aperol 0.5ml 25 0,00 Lek \n 14 LIQUEURS / LIKERET Limoncello 0.5ml 250,00 Lek Sambuca Molinari 0.5ml 25"
+      },
+      "source_url": "https://www.villacastriota.com/drinks-menu-villa-castriota.pdf",
+      "fetched_at": "2026-12-29T05:03:17.624516+00:00",
+      "extractor": "first-scrape-enrichment",
+      "extractor_version": "0.8.0",
+      "evidence": "PDF text layer (stdlib-flate-tj)",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/drinks-menu-villa-castriota.pdf"
+      ]
+    },
+    {
+      "field": "documents.text_sample",
+      "value": {
+        "url": "https://www.villacastriota.com/menu-villa-castriota.pdf",
+        "kind": "pdf",
+        "method": "stdlib-flate-tj",
+        "pages_hint": 13,
+        "text": "1. 07.05.2026 VILLA CASTRIOTA Pazari Vjeter 14, Kruje 1501 \n \n RESTAURANT MENU Villa Castriota - Kruja 1 Mixed Plates Mixed Plate 1 1200 Lek Fresh Tuna with Arugula & Cherry Tomatoes Seared tuna with arugula and cherry tomatoes, finished with olive oil and lemon Black Pepper Gnocchi with Cheese Potato gnocchi in a creamy black pepper cheese sauce Gratinated Scallops Oven - baked scallops with a golden herb crust M ixed Plate 2 1200 Lek Beef Tagliata with Arugula & Parmesan Sliced grilled beef served with arugula and Parmesan P enne Arrabbiata Penne pasta in a spicy tomato sauce Grilled Vegetables Seasonal vegetables grilled and lightly seasoned Bruschetta 1. Bruschetta with Tomatoes, Onion & Cheese - Grilled bread topped with fresh tomatoes, onion, and cheese 350 Lek Salads 2. Village Sala"
+      },
+      "source_url": "https://www.villacastriota.com/menu-villa-castriota.pdf",
+      "fetched_at": "2026-12-29T05:03:17.624516+00:00",
+      "extractor": "first-scrape-enrichment",
+      "extractor_version": "0.8.0",
+      "evidence": "PDF text layer (stdlib-flate-tj)",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com/menu-villa-castriota.pdf"
+      ]
+    },
+    {
+      "field": "doors.booking",
+      "value": "https://www.villacastriota.com#booking",
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link containing 'book'",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "doors.booking",
+      "value": "https://www.booking.com/hotel/al/villa-castriota.de.html",
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "external link containing 'book'",
+      "confidence": 0.45,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "doors.menu",
+      "value": "https://www.villacastriota.com/drinks-menu-villa-castriota.pdf",
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link containing 'menu'",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "doors.menu",
+      "value": "https://www.villacastriota.com/menu-villa-castriota.pdf",
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link containing 'menu'",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "doors.website",
+      "value": "https://www.villacastriota.com/",
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "canonical/seed origin",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.villacastriota.com",
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "A family-run boutique hotel with 12 elegant rooms, a gourmet restaurant, and fine patisserie in historic Kruj\u00eb, Albania. Experience warm Albanian hospitality.",
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.villacastriota.com",
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "identity.email",
+      "value": "villacastriota@gmail.com",
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible page text",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com",
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "identity.language",
+      "value": "en",
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.villacastriota.com",
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "identity.og_description",
+      "value": "A family-run boutique hotel with 12 elegant rooms, a gourmet restaurant, and fine patisserie in historic Kruj\u00eb, Albania.",
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:description",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.villacastriota.com",
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Villa Castriota | Boutique Hotel in Kruj\u00eb, Albania",
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.villacastriota.com",
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "identity.og_type",
+      "value": "website",
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:type",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.villacastriota.com",
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Villa Castriota | Boutique Hotel in Kruj\u00eb, Albania",
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.villacastriota.com",
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "personas.items",
+      "value": {
+        "persona": "couples"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:26.429543+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "love us Intimate, calm, and personal \u2014 ideal for couples, families, and cultural travelers. A refined",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "services.items",
+      "value": {
+        "service": "booking"
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:26.429543+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "5. Booking Platforms",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "services.items",
+      "value": {
+        "service": "support"
+      },
+      "source_url": "https://www.villacastriota.com/privacy-policy",
+      "fetched_at": "2026-12-29T05:03:26.429543+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "Customer Support",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.villacastriota.com/privacy-policy"
+      ]
+    },
+    {
+      "field": "site.robots",
+      "value": {
+        "loaded": false,
+        "sitemaps_declared": 0,
+        "disallow_rules": 0,
+        "allow_rules": 0
+      },
+      "source_url": "https://www.villacastriota.com/robots.txt",
+      "fetched_at": "2026-12-29T05:03:17.624516+00:00",
+      "extractor": "first-scrape-enrichment",
+      "extractor_version": "0.8.0",
+      "evidence": "robots.txt rule counts (content not copied)",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.villacastriota.com/robots.txt"
+      ]
+    },
+    {
+      "field": "site.sitemap",
+      "value": {
+        "docs": [],
+        "urls_found": 0,
+        "lastmod_earliest": null,
+        "lastmod_latest": null
+      },
+      "source_url": "https://www.villacastriota.com/sitemap.xml",
+      "fetched_at": "2026-12-29T05:03:17.624516+00:00",
+      "extractor": "first-scrape-enrichment",
+      "extractor_version": "0.8.0",
+      "evidence": "sitemap documents + lastmod range",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.villacastriota.com/sitemap.xml"
+      ]
+    },
+    {
+      "field": "taxonomy.category",
+      "value": {
+        "category": "travel/lodging",
+        "basis": "weighted-evidence",
+        "score": 44.5,
+        "runner_up": {
+          "category": "food/restaurant",
+          "score": 34.8
+        },
+        "margin": 0.219,
+        "top_scores": [
+          {
+            "category": "travel/lodging",
+            "score": 44.5
+          },
+          {
+            "category": "food/restaurant",
+            "score": 34.8
+          },
+          {
+            "category": "health/clinic",
+            "score": 28.0
+          }
+        ],
+        "needs_owner_confirm": true
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:26.429543+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "Villa Castriota | Boutique Hotel in Kruj\u00eb, Albania",
+      "confidence": 0.65,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.villacastriota.com/images/breakfast-castle-view.jpg",
+        "alt": "Homemade breakfast served on the balcony with view of Skanderbeg Castle at Villa Castriota"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.villacastriota.com/images/destination-sunset-view.jpg",
+        "alt": "Sunset panorama from Villa Castriota terrace with castle and valley view"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.villacastriota.com/images/kruje-mountains.jpg",
+        "alt": "Kruj\u00eb town with dramatic mountain backdrop"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.villacastriota.com/images/patisserie-1.jpg",
+        "alt": "Lemon meringue tarts"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.villacastriota.com/images/patisserie-2.jpg",
+        "alt": "Berry petit g\u00e2teaux"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.villacastriota.com/images/patisserie-3.jpg",
+        "alt": "Fresh fruit tarts"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.villacastriota.com/images/patisserie-4.jpg",
+        "alt": "Artisan creations"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.villacastriota.com/images/restaurant-exterior-evening.jpg",
+        "alt": "Villa Castriota restaurant exterior at evening with outdoor terrace dining and string lights"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.villacastriota.com/images/restaurant-villa.jpg",
+        "alt": "Villa Castriota restaurant with elegant table setting and view of the Old Bazaar"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.villacastriota.com/images/room-deluxe-triple.jpg",
+        "alt": "Deluxe Triple Room with Castle View"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.villacastriota.com/images/room-double-castle-view.jpg",
+        "alt": "Double Room with Castle View"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.villacastriota.com/images/room-romantic-balcony.jpg",
+        "alt": "Romantic Room with Balcony"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.villacastriota.com/images/room-triple-castle-view.jpg",
+        "alt": "Triple Room with Castle View"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.villacastriota.com/images/stemma-logo.jpg",
+        "alt": "Villa Castriota coat of arms"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.villacastriota.com/images/story-balcony-tea.jpg",
+        "alt": "Romantic balcony tea setting at Villa Castriota"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.villacastriota.com/images/story-castle-breakfast.jpg",
+        "alt": "Breakfast with castle view"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.villacastriota.com/images/story-evening-balcony.jpg",
+        "alt": "Evening atmosphere on the balcony"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.villacastriota.com/images/story-family-view.jpg",
+        "alt": "Family enjoying the terrace view"
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "visual.logo_candidate",
+      "value": "https://www.villacastriota.com/images/stemma-logo.jpg",
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:16.504236+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt='Villa Castriota coat of arms'",
+      "confidence": 0.65,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    },
+    {
+      "field": "voice.tone",
+      "value": {
+        "tones": [
+          "urgent/action",
+          "warm/family"
+        ],
+        "markers": {
+          "warm/family": "A warm Albanian stay in historic Kruj\u00eb.",
+          "urgent/action": "s Breakfast Restaurant Patisserie Activities Book Now Family boutique hotel with 12 rooms Welcome"
+        }
+      },
+      "source_url": "https://www.villacastriota.com",
+      "fetched_at": "2026-12-29T05:03:26.429543+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "A warm Albanian stay in historic Kruj\u00eb.",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.villacastriota.com"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "primary_picks": {
+    "identity.email": {
+      "primary_suggested": "villacastriota@gmail.com",
+      "status": "single-value",
+      "candidates": [
+        {
+          "value": "villacastriota@gmail.com",
+          "score": 39.0,
+          "source_kind": "visible",
+          "source_rank": 30,
+          "confidence": 0.7,
+          "sources": 2,
+          "source_url": "https://www.villacastriota.com",
+          "evidence": "visible page text"
+        }
+      ],
+      "note": "all values may be true; primary is a scored suggestion, never auto-resolved"
+    }
+  },
+  "nulls": [
+    "identity.name",
+    "identity.phone",
+    "identity.address",
+    "identity.hours",
+    "offers.items",
+    "policies.allergen",
+    "doors.ordering"
+  ],
+  "owner_questions": [
+    "identity.name not found in public sources \u2014 owner to supply or confirm null.",
+    "identity.phone not found in public sources \u2014 owner to supply or confirm null.",
+    "identity.address not found in public sources \u2014 owner to supply or confirm null.",
+    "identity.hours not found in public sources \u2014 owner to supply or confirm null.",
+    "offers.items not found in public sources \u2014 owner to supply or confirm null.",
+    "policies.allergen not found in public sources \u2014 owner to supply or confirm null.",
+    "doors.ordering not found in public sources \u2014 owner to supply or confirm null.",
+    "Taxonomy 'travel/lodging' is a close call (runner-up {'category': 'food/restaurant', 'score': 34.8}) \u2014 owner confirm category."
+  ],
+  "gate": {
+    "gate_passed": true,
+    "pages_crawled": 2,
+    "sitemap_urls_found": 0,
+    "internal_links_discovered": 2,
+    "raw_claims": 94,
+    "merged_claims": 91,
+    "deduped": 8,
+    "coverage_pct": 41.2,
+    "conflicts": 0,
+    "critical_nulls": 7,
+    "warnings": [
+      "7 critical fields null after full gather"
+    ]
+  },
+  "quality": {
+    "score": 69.6,
+    "grade": "C",
+    "weights": {
+      "completeness": 0.35,
+      "evidence": 0.3,
+      "conflict": 0.15,
+      "freshness": 0.2
+    },
+    "completeness": 33.6,
+    "evidence": 76.1,
+    "conflict": 100.0,
+    "freshness": 100.0,
+    "detail": {
+      "core_coverage_pct": 41.2,
+      "critical_filled": "2/9",
+      "critical_nulls": [
+        "identity.name",
+        "identity.phone",
+        "identity.address",
+        "identity.hours",
+        "offers.items",
+        "policies.allergen",
+        "doors.ordering"
+      ],
+      "claims": 91,
+      "claims_with_evidence_pct": 100.0,
+      "multi_source_pct": 8.8,
+      "avg_source_rank": 27.4,
+      "avg_confidence": 0.672,
+      "taxonomy": {
+        "category": "travel/lodging",
+        "basis": "weighted-evidence",
+        "score": 44.5,
+        "runner_up": {
+          "category": "food/restaurant",
+          "score": 34.8
+        },
+        "margin": 0.219,
+        "top_scores": [
+          {
+            "category": "travel/lodging",
+            "score": 44.5
+          },
+          {
+            "category": "food/restaurant",
+            "score": 34.8
+          },
+          {
+            "category": "health/clinic",
+            "score": 28.0
+          }
+        ],
+        "needs_owner_confirm": true
+      },
+      "taxonomy_confidence": 0.65,
+      "taxonomy_margin": 0.219,
+      "conflicts": 0,
+      "stale_claims": 0,
+      "enrichment_fields": 9,
+      "enrichment_tracked": 24
+    },
+    "note": "draft score = what the scrape proved; owner confirm is the truth gate, quality is the triage signal"
+  }
+}

@@ -1,0 +1,363 @@
+{
+  "generated_at": "2026-12-25T16:36:31.614849+00:00",
+  "extractor_version": "0.8.0",
+  "caps": {
+    "max_pages": 12,
+    "max_depth": 2
+  },
+  "rows": [
+    {
+      "vertical": "travel",
+      "slug": "collette",
+      "seed": "https://www.gocollette.com/en-us/travel-campaigns/small-group-explorations",
+      "ok": true,
+      "final_url": "https://www.gocollette.com/en-us/travel-campaigns/small-group-explorations",
+      "pages": 12,
+      "sitemap_urls": 500,
+      "links_discovered": 642,
+      "raw_claims": 897,
+      "claims": 329,
+      "deduped": 572,
+      "conflicts": 2,
+      "critical_nulls": [
+        "identity.hours",
+        "offers.items",
+        "policies.allergen",
+        "doors.booking"
+      ],
+      "coverage_pct": 61.8,
+      "filled": 21,
+      "expected": 34,
+      "seconds": 35.651,
+      "taxonomy": "travel/agency",
+      "taxonomy_correct": true,
+      "taxonomy_detail": {
+        "category": "travel/agency",
+        "basis": "weighted-evidence",
+        "score": 56.7,
+        "runner_up": {
+          "category": "travel/tours",
+          "score": 49.9
+        },
+        "margin": 0.12,
+        "top_scores": [
+          {
+            "category": "travel/agency",
+            "score": 56.7
+          },
+          {
+            "category": "travel/tours",
+            "score": 49.9
+          },
+          {
+            "category": "culture/museum",
+            "score": 6.0
+          }
+        ],
+        "needs_owner_confirm": true
+      },
+      "quality": {
+        "score": 78.0,
+        "grade": "B"
+      },
+      "enrichment_fields": 11,
+      "valid": true,
+      "validation_errors": [],
+      "validation_warnings": []
+    },
+    {
+      "vertical": "restaurant",
+      "slug": "marios-pizza-orlando",
+      "seed": "https://mariospizzaorlando.com/",
+      "ok": true,
+      "final_url": "https://mariospizzaorlando.com/",
+      "pages": 12,
+      "sitemap_urls": 55,
+      "links_discovered": 56,
+      "raw_claims": 775,
+      "claims": 456,
+      "deduped": 325,
+      "conflicts": 0,
+      "critical_nulls": [
+        "policies.allergen",
+        "doors.booking"
+      ],
+      "coverage_pct": 73.5,
+      "filled": 25,
+      "expected": 34,
+      "seconds": 18.638,
+      "taxonomy": "food/restaurant/pizza",
+      "taxonomy_correct": true,
+      "taxonomy_detail": {
+        "category": "food/restaurant/pizza",
+        "basis": "weighted-evidence",
+        "score": 239.1,
+        "runner_up": null,
+        "margin": 1.0,
+        "top_scores": [
+          {
+            "category": "food/restaurant/pizza",
+            "score": 239.1
+          },
+          {
+            "category": "food/restaurant",
+            "score": 168.4
+          }
+        ],
+        "needs_owner_confirm": false
+      },
+      "quality": {
+        "score": 86.3,
+        "grade": "A"
+      },
+      "enrichment_fields": 13,
+      "valid": true,
+      "validation_errors": [],
+      "validation_warnings": []
+    },
+    {
+      "vertical": "beauty",
+      "slug": "maracana-barbers",
+      "seed": "https://www.maracanabarbers.com/en/",
+      "ok": true,
+      "final_url": "https://www.maracanabarbers.com/en/",
+      "pages": 10,
+      "sitemap_urls": 5,
+      "links_discovered": 10,
+      "raw_claims": 319,
+      "claims": 198,
+      "deduped": 124,
+      "conflicts": 0,
+      "critical_nulls": [
+        "offers.items",
+        "policies.allergen",
+        "doors.booking",
+        "doors.ordering"
+      ],
+      "coverage_pct": 61.8,
+      "filled": 21,
+      "expected": 34,
+      "seconds": 15.067,
+      "taxonomy": "beauty/barber",
+      "taxonomy_correct": true,
+      "taxonomy_detail": {
+        "category": "beauty/barber",
+        "basis": "schema",
+        "score": 246.6,
+        "runner_up": {
+          "category": "beauty/salon",
+          "score": 107.2
+        },
+        "margin": 0.565,
+        "top_scores": [
+          {
+            "category": "beauty/barber",
+            "score": 246.6
+          },
+          {
+            "category": "beauty/salon",
+            "score": 107.2
+          },
+          {
+            "category": "health/clinic",
+            "score": 13.4
+          }
+        ],
+        "needs_owner_confirm": false
+      },
+      "quality": {
+        "score": 80.6,
+        "grade": "B"
+      },
+      "enrichment_fields": 11,
+      "valid": true,
+      "validation_errors": [],
+      "validation_warnings": []
+    },
+    {
+      "vertical": "museum",
+      "slug": "orlando-museum-of-art",
+      "seed": "https://omart.org/visit/tickets/",
+      "ok": true,
+      "final_url": "https://omart.org/visit/tickets/",
+      "pages": 12,
+      "sitemap_urls": 206,
+      "links_discovered": 222,
+      "raw_claims": 654,
+      "claims": 254,
+      "deduped": 403,
+      "conflicts": 0,
+      "critical_nulls": [
+        "offers.items",
+        "policies.allergen",
+        "doors.booking",
+        "doors.ordering"
+      ],
+      "coverage_pct": 61.8,
+      "filled": 21,
+      "expected": 34,
+      "seconds": 28.904,
+      "taxonomy": "culture/museum",
+      "taxonomy_correct": true,
+      "taxonomy_detail": {
+        "category": "culture/museum",
+        "basis": "schema",
+        "score": 268.7,
+        "runner_up": {
+          "category": "retail/store",
+          "score": 6.0
+        },
+        "margin": 0.978,
+        "top_scores": [
+          {
+            "category": "culture/museum",
+            "score": 268.7
+          },
+          {
+            "category": "retail/store",
+            "score": 6.0
+          },
+          {
+            "category": "travel/tours",
+            "score": 3.5
+          }
+        ],
+        "needs_owner_confirm": false
+      },
+      "quality": {
+        "score": 80.9,
+        "grade": "B"
+      },
+      "enrichment_fields": 12,
+      "valid": true,
+      "validation_errors": [],
+      "validation_warnings": []
+    },
+    {
+      "vertical": "real_estate",
+      "slug": "kn-premier-realty",
+      "seed": "https://www.knpremier.com/",
+      "ok": true,
+      "final_url": "https://www.knpremier.com/",
+      "pages": 11,
+      "sitemap_urls": 0,
+      "links_discovered": 23,
+      "raw_claims": 697,
+      "claims": 374,
+      "deduped": 327,
+      "conflicts": 0,
+      "critical_nulls": [
+        "identity.name",
+        "identity.email",
+        "identity.address",
+        "identity.hours",
+        "offers.items",
+        "policies.allergen",
+        "doors.booking",
+        "doors.ordering"
+      ],
+      "coverage_pct": 41.2,
+      "filled": 14,
+      "expected": 34,
+      "seconds": 23.809,
+      "taxonomy": "real-estate/brokerage",
+      "taxonomy_correct": true,
+      "taxonomy_detail": {
+        "category": "real-estate/brokerage",
+        "basis": "weighted-evidence",
+        "score": 111.7,
+        "runner_up": {
+          "category": "travel/lodging",
+          "score": 45.1
+        },
+        "margin": 0.596,
+        "top_scores": [
+          {
+            "category": "real-estate/brokerage",
+            "score": 111.7
+          },
+          {
+            "category": "travel/lodging",
+            "score": 45.1
+          },
+          {
+            "category": "travel/tours",
+            "score": 17.5
+          }
+        ],
+        "needs_owner_confirm": false
+      },
+      "quality": {
+        "score": 69.6,
+        "grade": "C"
+      },
+      "enrichment_fields": 6,
+      "valid": true,
+      "validation_errors": [],
+      "validation_warnings": []
+    },
+    {
+      "vertical": "travel_agency_baseline",
+      "slug": "nostlink",
+      "seed": "https://helixmain.duckdns.org/",
+      "ok": true,
+      "final_url": "https://helixmain.duckdns.org/",
+      "pages": 2,
+      "sitemap_urls": 0,
+      "links_discovered": 2,
+      "raw_claims": 52,
+      "claims": 53,
+      "deduped": 10,
+      "conflicts": 0,
+      "critical_nulls": [
+        "identity.name",
+        "identity.phone",
+        "identity.address",
+        "identity.hours",
+        "offers.items",
+        "policies.allergen",
+        "doors.booking",
+        "doors.ordering"
+      ],
+      "coverage_pct": 44.1,
+      "filled": 15,
+      "expected": 34,
+      "seconds": 9.405,
+      "taxonomy": "technology/ai-integration",
+      "taxonomy_correct": true,
+      "taxonomy_detail": {
+        "category": "technology/ai-integration",
+        "basis": "weighted-evidence",
+        "score": 67.8,
+        "runner_up": {
+          "category": "travel/agency",
+          "score": 16.4
+        },
+        "margin": 0.758,
+        "top_scores": [
+          {
+            "category": "technology/ai-integration",
+            "score": 67.8
+          },
+          {
+            "category": "travel/agency",
+            "score": 16.4
+          }
+        ],
+        "needs_owner_confirm": false,
+        "serves": [
+          "travel"
+        ]
+      },
+      "quality": {
+        "score": 69.2,
+        "grade": "C"
+      },
+      "enrichment_fields": 8,
+      "valid": true,
+      "validation_errors": [],
+      "validation_warnings": []
+    }
+  ],
+  "note": "Collette seed updated to canonical https URL after old http seed HTTP-errored on redirect 2026-12-25"
+}

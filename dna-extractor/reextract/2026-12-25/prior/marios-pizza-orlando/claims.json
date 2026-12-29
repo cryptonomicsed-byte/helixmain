@@ -1,0 +1,5365 @@
+{
+  "url": "https://mariospizzaorlando.com/",
+  "record_hash": "sha256:408ba2519b36e84daf565950aaf37127a10eb77e98a0693172b78bc839d97dcf",
+  "claims": [
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Best Pizza in Winter Park, FL: A Local's Guide"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl",
+      "fetched_at": "2026-12-25T16:03:04.458161+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Mario's Pizza & Subs Privacy Notice"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Always Ask About Specials Before You Order Pizza"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+      "fetched_at": "2026-12-25T16:02:55.222855+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Frequently Asked Questions"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "From Our Kitchen"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog",
+      "fetched_at": "2026-12-25T16:03:03.156725+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Get in Touch"
+      },
+      "source_url": "https://mariospizzaorlando.com/contact",
+      "fetched_at": "2026-12-25T16:02:56.119884+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/contact"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "More Than Pizza. A Story Worth Telling."
+      },
+      "source_url": "https://mariospizzaorlando.com/about",
+      "fetched_at": "2026-12-25T16:02:57.182257+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/about"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Our Food Gallery"
+      },
+      "source_url": "https://mariospizzaorlando.com/gallery",
+      "fetched_at": "2026-12-25T16:03:01.900812+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/gallery"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Our Menu"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Pizza & Vegan Favorites on Curry Ford Road in Orlando"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Vegan Pizza & Plant-Based Favorites in Orlando"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Why Your Restaurant Review Matters More Than You Think"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+      "fetched_at": "2026-12-25T16:02:59.535977+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "A Neighborhood Spot That's Been Here a While"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl",
+      "fetched_at": "2026-12-25T16:03:04.458161+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Catering by Mario's"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Children's Privacy"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Don't miss out on our hottest pizza deals"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "It's Not Just Pizza"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl",
+      "fetched_at": "2026-12-25T16:03:04.458161+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Mario's Rewards"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Orlando's Best Vegan Pizza"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Our Specials Don't Change Much \u2014 That's the Point"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+      "fetched_at": "2026-12-25T16:02:55.222855+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "\"Eddie Is Back\""
+      },
+      "source_url": "https://mariospizzaorlando.com/about",
+      "fetched_at": "2026-12-25T16:02:57.182257+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/about"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "A New Chapter"
+      },
+      "source_url": "https://mariospizzaorlando.com/about",
+      "fetched_at": "2026-12-25T16:02:57.182257+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/about"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "About Us"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Calzones"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Catering"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Deals & Specials"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Delivery Direct \u2014 No Third-Party Markup"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl",
+      "fetched_at": "2026-12-25T16:03:04.458161+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Dietary & Allergies"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Discover What Our Diners Are Raving About!"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Do We Deliver to You?"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Eddie Steps Away"
+      },
+      "source_url": "https://mariospizzaorlando.com/about",
+      "fetched_at": "2026-12-25T16:02:57.182257+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/about"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Enter Eddie"
+      },
+      "source_url": "https://mariospizzaorlando.com/about",
+      "fetched_at": "2026-12-25T16:02:57.182257+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/about"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Five Stars Is Wonderful \u2014 But Words Are Gold"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+      "fetched_at": "2026-12-25T16:02:59.535977+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Get In Touch"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Honest Feedback Is Not Criticism \u2014 It Is a Gift"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+      "fetched_at": "2026-12-25T16:02:59.535977+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "How We Share the Information We Collect"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "How We Use the Information We Collect"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "How to Actually Use Specials to Your Advantage"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+      "fetched_at": "2026-12-25T16:02:55.222855+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Information We Collect Automatically When You Use Our Services"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Information We Receive from Other Sources"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Information You Provide to Us"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Ingredients We Trust"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Latest Stories"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "More Pizza, Less Money \u2014 It Sounds Simple"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+      "fetched_at": "2026-12-25T16:02:55.222855+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "More from the Kitchen"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog",
+      "fetched_at": "2026-12-25T16:03:03.156725+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Most Popular"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Ordering"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Our Most-Ordered Vegan Dishes"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Pasta"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Pizza Delivery Across East Orlando"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Ready to order?"
+      },
+      "source_url": "https://mariospizzaorlando.com/gallery",
+      "fetched_at": "2026-12-25T16:03:01.900812+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/gallery"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Related Posts"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+      "fetched_at": "2026-12-25T16:02:55.222855+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Reviews Help More Than Just Us"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+      "fetched_at": "2026-12-25T16:02:59.535977+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Security"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Send Us a Message"
+      },
+      "source_url": "https://mariospizzaorlando.com/contact",
+      "fetched_at": "2026-12-25T16:02:56.119884+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/contact"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Signature Pizzas"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Slices"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "So Here Is Our Ask"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+      "fetched_at": "2026-12-25T16:02:59.535977+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Something on Our Menu for Everyone"
+      },
+      "source_url": "https://mariospizzaorlando.com/about",
+      "fetched_at": "2026-12-25T16:02:57.182257+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/about"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Still have questions?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Stromboli"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Subs"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "The Best Feedback Happens in the Moment"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+      "fetched_at": "2026-12-25T16:02:59.535977+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "The Best Vegan Pizza in Orlando"
+      },
+      "source_url": "https://mariospizzaorlando.com/about",
+      "fetched_at": "2026-12-25T16:02:57.182257+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/about"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "The Bottom Line"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+      "fetched_at": "2026-12-25T16:02:55.222855+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "The Deals Are Worth Knowing About"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl",
+      "fetched_at": "2026-12-25T16:03:04.458161+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "The Pizza Is Made the Way It Should Be"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl",
+      "fetched_at": "2026-12-25T16:03:04.458161+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "The Regulars Who Get It Right"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+      "fetched_at": "2026-12-25T16:02:55.222855+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "The Upsell Question"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+      "fetched_at": "2026-12-25T16:02:55.222855+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "The Vegan Revolution"
+      },
+      "source_url": "https://mariospizzaorlando.com/about",
+      "fetched_at": "2026-12-25T16:02:57.182257+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/about"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Third-Party Content"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Two Brothers From New York"
+      },
+      "source_url": "https://mariospizzaorlando.com/about",
+      "fetched_at": "2026-12-25T16:02:57.182257+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/about"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Vegan 2 Slices + 2 Toppings + Drink"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Vegan Pizza Near You in Central Florida"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Vegan Pizza That Actually Tastes Like Pizza"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl",
+      "fetched_at": "2026-12-25T16:03:04.458161+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Vegan Pizzas"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Vegan Stromboli"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Vegan Subs"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "We Read Every Single One"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+      "fetched_at": "2026-12-25T16:02:59.535977+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "What \"A Size Larger\" Actually Means"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+      "fetched_at": "2026-12-25T16:02:55.222855+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "What Makes a Helpful Review"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+      "fetched_at": "2026-12-25T16:02:59.535977+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "What Our Customers Say"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Why Specials Exist at Your Local Pizzeria"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+      "fetched_at": "2026-12-25T16:02:55.222855+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Your Choices"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Best Pizza in Winter Park, FL: A Local's Guide"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "How Mario's Pizza Stays Competitive in Orlando"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Mario's Pizza & Subs"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+      "fetched_at": "2026-12-25T16:02:55.222855+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Vegan S'mores Logs"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Always Ask About Specials Before You Order Pizza"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "As Required by Law and Similar Disclosures"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Baked Ziti"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Border Half/Half Pizza"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Border Pizza C.Y.O"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Calzone C.Y.O"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Calzone"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Cheese Pizza"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Cheese Slice"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Chicken Parm Sub"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Chicken Philly Sub"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Chicken Ranchero Sub"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Chicken and Bacon Sub"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Club Sub"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Communications"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Consent"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Contact"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/contact",
+        "https://mariospizzaorlando.com/about",
+        "https://mariospizzaorlando.com/faq",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/gallery",
+        "https://mariospizzaorlando.com/blog",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Cookies and Similar Technologies"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Cookies"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Crown Jewel C.Y.O Pizza"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Crown Jewel Specialty Pizza"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Crown Jewel \u2014 Vegan Buffalo Chicken"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Crown Jewel \u2014 Vegan Deluxe"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Crown Jewel \u2014 Vegan Veggie"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Crown Vegan Buffalo Chicken"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Crown Vegan Deluxe"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Delivery Areas"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/contact",
+        "https://mariospizzaorlando.com/about",
+        "https://mariospizzaorlando.com/faq",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/gallery",
+        "https://mariospizzaorlando.com/blog",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Device Information"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Events"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Explore Topics"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+      "fetched_at": "2026-12-25T16:02:55.222855+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Gardein"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Girlfriend Pizza C.Y.O"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Girlfriend Specialty Pizza"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Girlfriend Vegan Deluxe"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Hours"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Impossible Meat"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Italian Sub"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Job Applications"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Meatball and Cheese Sub"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Merger, Sale, or Other Asset Transfers"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Monarch Vegan Pepperoni"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "No posts yet"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog",
+      "fetched_at": "2026-12-25T16:03:03.156725+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Other Users"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Our Advertising and Analytics Partners"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Our Affiliates and Representatives"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Our Communications"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Our Partners"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Payment Information"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Philly Cheesesteak Sub"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Quick Links"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/contact",
+        "https://mariospizzaorlando.com/about",
+        "https://mariospizzaorlando.com/faq",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/gallery",
+        "https://mariospizzaorlando.com/blog",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Registration Information"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Selfish Cow"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Send Us a Message"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Service Providers"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Specialty Pizza"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Specialty Slice"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Specialty Vegan Alfredo Pizza"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Stromboli C.Y.O"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Stromboli"
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "The Hidden Cost of Ordering Through Uber Eats & DoorDash"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+      "fetched_at": "2026-12-25T16:02:55.222855+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Usage Information"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "User Content"
+      },
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Vegan Chicken Alfredo"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Vegan Philly Cheesesteak Sub"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Vegan Stromboli"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Vegan Tenders"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Vegan Ziti Stromboli"
+      },
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Why East Orlando Pizza Lovers Keep Coming Back to Curry Ford Road"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl",
+      "fetched_at": "2026-12-25T16:03:04.458161+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Why Your Restaurant Review Matters More Than You Think"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+      "fetched_at": "2026-12-25T16:02:55.222855+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Today: Fri 12-10 PM Closed Now Home Specials Menu Services Locations Rewards Our Story Contact Careers Order Online Serving Orlando since 1989, Mario's Pizza & Subs offers specialty pizzas, subs, wings, and a wide selection of vegan options. Visit us at 7213 Curry Ford Road or order online for pickup or delivery. Try our Girlfriend Specialty Pizza \u2014 a pizza-and-calzone combination divided by garlic knots \u2014 or explore the full menu and today's specials. Order Online View Menu Today's Specials Call Us 4.5 \u2605 \u00b7 1,123 Reviews Order Now Pizza delivery in East Orlando View full menu \u2192 Fan Favorite Gi",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Today: Fri 12-10 PM Closed Now Home Specials Menu Services Locations Rewards Our Story Contact Careers Order Online Handcrafted with love since 1989. Every item made fresh to order. Vegan Menu GF Gluten-Free Options Pizza delivery in East Orlando \u00b7 7213 Curry Ford Rd \u00b7 407-382-1200 Order Online Slices Signature Pizzas Calzones Stromboli Subs Pasta Salads Sides Wings Desserts Drinks Lunch Specials We proudly offer vegan, vegetarian, and gluten-free options. Look for the badges below. Vegan Option Vegetarian GF Gluten-Free Single slices made fresh from our 18\" pizzas. $2.50 Single pizza slice ma",
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Today: Fri 12-10 PM Closed Now Home Specials Menu Services Locations Rewards Our Story Contact Careers Order Online Plant-Based & Proud Real vegan cheese from Selfish Cow, Gardein tenders, Impossible Meat, and Monarch Vegan Pepperoni \u2014 all on Curry Ford Road. Everything here is available vegan or has a confirmed vegan option. Order Vegan Pickup or Delivery Popular Deal Two vegan cheese slices, your choice of two toppings, and a drink. Available every day for pickup or delivery. Made with Selfish Cow vegan mozzarella. Available every day for pickup or delivery. Order This Deal \u2192 Once in the app",
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Today: Fri 12-10 PM Closed Now Home Specials Menu Services Locations Rewards Our Story Contact Careers Order Online Back to Blog Share Tips & Savings Checking your pizzeria's specials before ordering could mean more pizza for less money. Here's why it matters \u2014 and why some customers still say no. M Mario's Pizza & Subs \u2022 Sunday, December 20, 2026 \u2022 6 min read There's a moment that happens more often than you'd think at Mario's Pizza & Subs. A customer calls in, knows exactly what they want, places their order \u2014 and then questions the total at the end. What happened in between? We offered them",
+      "source_url": "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+      "fetched_at": "2026-12-25T16:02:55.222855+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Today: Fri 12-10 PM Closed Now Home Specials Menu Services Locations Rewards Our Story Contact Careers Order Online We'd love to hear from you. Stop by, call us, or send a message below. Address 7213 Curry Ford Rd, Orlando, FL 32822 Get Directions Phone 407-382-1200 Email owner@mariospizzaorlando.com Hours Monday 4:00 PM \u2013 9:00 PM Tuesday \u2013 Thursday 12:00 PM \u2013 9:00 PM Friday \u2013 Saturday 12:00 PM \u2013 10:00 PM Sunday 12:00 PM \u2013 9:00 PM Questions about catering, dietary needs, or anything else \u2014 we're happy to help. Name * Email * Message Attachment Sign up for our email list for updates, promotions",
+      "source_url": "https://mariospizzaorlando.com/contact",
+      "fetched_at": "2026-12-25T16:02:56.119884+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/contact"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Today: Fri 12-10 PM Closed Now Home Specials Menu Services Locations Rewards Our Story Contact Careers Order Online Curry Ford Road, Orlando \u2014 Since 1989 Mario's Pizza & Subs has been a fixture on Curry Ford Road for over three decades. It's survived ownership changes, a closure, a legendary comeback, and a vegan revolution. Here's the story \u2014 told straight. April 4, 1989 April 4, 1989 It all started with two brothers who traded rooftops in New York for a pizza oven in Orlando. Neither of them was named Mario \u2014 they just felt it sounded more Italian, and they rolled with it. Armed with their g",
+      "source_url": "https://mariospizzaorlando.com/about",
+      "fetched_at": "2026-12-25T16:02:57.182257+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/about"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Today: Fri 12-10 PM Closed Now Home Specials Menu Services Locations Rewards Our Story Contact Careers Order Online Everything you need to know about Mario's Pizza & Subs How do I place an order? Do you offer delivery? What are your hours? Can I customize my pizza? Do you deliver to Lake Nona? What time does Mario's Pizza close? Do you use an automated phone system? How far do you deliver? Is there parking at Mario's Pizza? Can I order online for pickup? Do you have vegan options? What vegan cheese does Mario's use? Do you have vegetarian options? Do you offer gluten-free options? How do you h",
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Today: Fri 12-10 PM Closed Now Home Specials Menu Services Locations Rewards Our Story Contact Careers Order Online Back to Blog Share Community Stars are great, but your words are what truly help us grow. Here is why honest, thoughtful feedback is the most valuable thing you can leave behind after a meal. M Mario's Pizza & Subs \u2022 Thursday, November 12, 2026 \u2022 5 min read There is no such thing as a perfect restaurant. We will say that again because we mean it \u2014 no restaurant, no matter how long it has been open or how talented the team is, gets it right 100% of the time. Ingredients run out. A",
+      "source_url": "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+      "fetched_at": "2026-12-25T16:02:59.535977+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Today: Fri 12-10 PM Closed Now Home Specials Menu Services Locations Rewards Our Story Contact Careers Order Online At Mario's Pizza & Subs (\" we ,\" or \" us \"), we value the privacy of individuals who use our websites and related services (collectively, our \" Services \"). This Privacy Notice explains how we collect, use, and share the personal information of users of our Services (\" users ,\" \" you ,\" or \" your \"). By using our Services, you agree to the collection, use, disclosure, and processing of your information as described by this Privacy Notice. Personal information is information that ",
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Today: Fri 12-10 PM Closed Now Home Specials Menu Services Locations Rewards Our Story Contact Careers Order Online Made fresh daily Over 50 menu items, handcrafted in East Orlando since 1989. Click any photo to order. All ( 51 ) Pizzas ( 11 ) Slices ( 4 ) Subs ( 6 ) Pasta & Salads ( 5 ) Sides & Apps ( 6 ) Desserts ( 4 ) Vegan ( 15 ) Showing 51 item s Pepperoni Pizza Order Online Pepperoni Pizza Cheese Pizza Order Online Cheese Pizza Border Half & Half Order Online Border Half & Half Margherita Pizza Order Online Margherita Pizza Philly Chicken Pizza Order Online Philly Chicken Pizza Girlfrien",
+      "source_url": "https://mariospizzaorlando.com/gallery",
+      "fetched_at": "2026-12-25T16:03:01.900812+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/gallery"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Today: Fri 12-10 PM Closed Now Home Specials Menu Services Locations Rewards Our Story Contact Careers Order Online Behind-the-scenes stories, vegan tips, pizza specials, and Orlando food news from Mario's Pizza & Subs. 0 posts This blog is ready to go! Posts will appear here once they're created. Additional stories and guides from our team. Favorite & Best Pizza in East Orlando since 1989 Home Our Story Catering Menu Vegan Menu Specials Rewards Leave a Review Gallery Contact FAQ Winter Park Union Park Holden Heights Azalea Park Conway Belle Isle Edgewood Pine Castle Alafaya Bryn Mawr South Se",
+      "source_url": "https://mariospizzaorlando.com/blog",
+      "fetched_at": "2026-12-25T16:03:03.156725+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Today: Fri 12-10 PM Closed Now Home Specials Menu Services Locations Rewards Our Story Contact Careers Order Online Back to Blog Share Orlando Winter Park has great restaurants \u2014 but when pizza night hits, one East Orlando spot keeps coming up. Here's why Mario's on Curry Ford Road is the neighborhood's go-to. M Mario's Pizza & Subs \u2022 Wednesday, December 2, 2026 \u2022 4 min read Winter Park has no shortage of great places to eat. Park Avenue has its upscale dining, the farmers market draws a crowd every Saturday, and the neighborhood has a reputation for knowing good food. So when locals here want",
+      "source_url": "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl",
+      "fetched_at": "2026-12-25T16:03:04.458161+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "doors.menu",
+      "value": "https://mariospizzaorlando.com/menu",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "link containing 'menu'",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/vegan-menu",
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/contact",
+        "https://mariospizzaorlando.com/about",
+        "https://mariospizzaorlando.com/faq",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/privacy",
+        "https://mariospizzaorlando.com/gallery",
+        "https://mariospizzaorlando.com/blog",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "doors.menu",
+      "value": "https://mariospizzaorlando.com/vegan-menu",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "link containing 'menu'",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/vegan-menu",
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/contact",
+        "https://mariospizzaorlando.com/about",
+        "https://mariospizzaorlando.com/faq",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/privacy",
+        "https://mariospizzaorlando.com/gallery",
+        "https://mariospizzaorlando.com/blog",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "doors.ordering",
+      "value": "https://marios-slice-pos.com/order-online",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "external link containing 'order'",
+      "confidence": 0.45,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/vegan-menu",
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/contact",
+        "https://mariospizzaorlando.com/about",
+        "https://mariospizzaorlando.com/faq",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/privacy",
+        "https://mariospizzaorlando.com/gallery",
+        "https://mariospizzaorlando.com/blog",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "doors.social",
+      "value": "https://twitter.com/intent/tweet",
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "link to x",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "doors.social",
+      "value": "https://www.facebook.com/about/basics/advertising",
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "link to facebook",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "doors.social",
+      "value": "https://www.facebook.com/mariospizzaorlando",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "link to facebook",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/vegan-menu",
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/contact",
+        "https://mariospizzaorlando.com/about",
+        "https://mariospizzaorlando.com/faq",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/privacy",
+        "https://mariospizzaorlando.com/gallery",
+        "https://mariospizzaorlando.com/blog",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "doors.social",
+      "value": "https://www.facebook.com/policy.php",
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "link to facebook",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "doors.social",
+      "value": "https://www.facebook.com/sharer/sharer.php",
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "link to facebook",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "doors.social",
+      "value": "https://www.instagram.com/",
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "link to instagram",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "doors.social",
+      "value": "https://www.instagram.com/mariospizzaorlando",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "link to instagram",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/vegan-menu",
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/contact",
+        "https://mariospizzaorlando.com/about",
+        "https://mariospizzaorlando.com/faq",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/privacy",
+        "https://mariospizzaorlando.com/gallery",
+        "https://mariospizzaorlando.com/blog",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "doors.social",
+      "value": "https://www.linkedin.com/legal/cookie-policy",
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "link to linkedin",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "doors.social",
+      "value": "https://www.linkedin.com/legal/privacy-policy",
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "link to linkedin",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "doors.social",
+      "value": "https://www.tiktok.com/@mariospizzaorlando",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "link to tiktok",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/vegan-menu",
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/contact",
+        "https://mariospizzaorlando.com/about",
+        "https://mariospizzaorlando.com/faq",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/privacy",
+        "https://mariospizzaorlando.com/gallery",
+        "https://mariospizzaorlando.com/blog",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "doors.social",
+      "value": "https://www.youtube.com/@mariospizzaorlando",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "link to youtube",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/vegan-menu",
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/contact",
+        "https://mariospizzaorlando.com/about",
+        "https://mariospizzaorlando.com/faq",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/privacy",
+        "https://mariospizzaorlando.com/gallery",
+        "https://mariospizzaorlando.com/blog",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "doors.social",
+      "value": "https://x.com/mariospizzaorl",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "link to x",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/vegan-menu",
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/contact",
+        "https://mariospizzaorlando.com/about",
+        "https://mariospizzaorlando.com/faq",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/privacy",
+        "https://mariospizzaorlando.com/gallery",
+        "https://mariospizzaorlando.com/blog",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "doors.website",
+      "value": "https://mariospizzaorlando.com/",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "canonical/seed origin",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/vegan-menu",
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/contact",
+        "https://mariospizzaorlando.com/about",
+        "https://mariospizzaorlando.com/faq",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/privacy",
+        "https://mariospizzaorlando.com/gallery",
+        "https://mariospizzaorlando.com/blog",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "identity.address",
+      "value": {
+        "streetAddress": "7213 Curry Ford Road",
+        "addressLocality": "Orlando",
+        "addressRegion": "FL",
+        "postalCode": "32822",
+        "addressCountry": "US"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD address",
+      "confidence": 0.92,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Answers to common questions about Mario's Pizza & Subs \u2014 ordering, vegan & vegetarian options, gluten-free, food allergies, catering, and hours.",
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Behind-the-scenes stories, vegan tips, pizza specials, and Orlando food news from Mario's Pizza & Subs.",
+      "source_url": "https://mariospizzaorlando.com/blog",
+      "fetched_at": "2026-12-25T16:03:03.156725+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/blog"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Browse photos of handcrafted pizzas, subs, wings, vegan dishes & more at Mario's Pizza & Subs in East Orlando. New York-style pizza since 1989.",
+      "source_url": "https://mariospizzaorlando.com/gallery",
+      "fetched_at": "2026-12-25T16:03:01.900812+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/gallery"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Call or message Mario's Pizza & Subs at 407-382-1200. Located at 7213 Curry Ford Rd, Orlando FL 32822. Open Tue\u2013Thu 12\u20139pm, Fri\u2013Sat 12\u201310pm, Sun 12\u20139pm. Pickup, delivery & catering available.",
+      "source_url": "https://mariospizzaorlando.com/contact",
+      "fetched_at": "2026-12-25T16:02:56.119884+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/contact"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Checking your local pizzeria's specials before ordering can get you more pizza for less money. Mario's Pizza & Subs in Orlando shares why it pays to ask first.",
+      "source_url": "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+      "fetched_at": "2026-12-25T16:02:55.222855+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "From two New York roofers to a beloved Orlando institution \u2014 learn the story behind Mario's Pizza & Subs on Curry Ford Road, including Eddie's legendary comeback and our vegan menu revolution.",
+      "source_url": "https://mariospizzaorlando.com/about",
+      "fetched_at": "2026-12-25T16:02:57.182257+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/about"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Full menu at Mario's Pizza & Subs Orlando \u2014 pizza delivery on Curry Ford Road, East Orlando. New York-style pizza, vegan pizza, pasta, subs, calzones, wings & gluten-free options. Serving Lake Nona, Conway & Azalea Park since 1989.",
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Learn why honest, detailed restaurant reviews help small businesses like Mario's Pizza improve, grow, and deliver a better experience for every guest.",
+      "source_url": "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+      "fetched_at": "2026-12-25T16:02:59.535977+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Looking for the best pizza in Winter Park, FL? Mario's Pizza & Subs on Curry Ford Road has been delivering to Winter Park since 1989. Order direct and save.",
+      "source_url": "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl",
+      "fetched_at": "2026-12-25T16:03:04.458161+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Mario's Pizza & Subs on Curry Ford Road, Orlando \u2014 specialty pizzas, vegan pizza, subs, wings, calzones & more. Serving East Orlando since 1989. Order online or call 407-382-1200.",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Orlando's best vegan pizza at Mario's Pizza & Subs on Curry Ford Road. Selfish Cow cheese, Gardein tenders, Impossible Meat. Order online or call 407-382-1200.",
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Our privacy policy explains what personal information we collect, how we use it, and your rights.",
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "identity.email",
+      "value": "owner@mariospizzaorlando.com",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD email",
+      "confidence": 0.92,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/vegan-menu",
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/contact",
+        "https://mariospizzaorlando.com/about",
+        "https://mariospizzaorlando.com/faq",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/privacy",
+        "https://mariospizzaorlando.com/gallery",
+        "https://mariospizzaorlando.com/blog",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "identity.hours",
+      "value": [
+        "Mo 16:00-21:00",
+        "Tu-Th 12:00-21:00",
+        "Fr-Sa 12:00-22:00",
+        "Su 12:00-21:00"
+      ],
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD openingHours",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "identity.language",
+      "value": "en",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "html lang",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/vegan-menu",
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/contact",
+        "https://mariospizzaorlando.com/about",
+        "https://mariospizzaorlando.com/faq",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/privacy",
+        "https://mariospizzaorlando.com/gallery",
+        "https://mariospizzaorlando.com/blog",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "identity.name",
+      "value": "Mario's Pizza & Subs",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta og:site_name",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "identity.phone",
+      "value": "+14073821200",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD telephone",
+      "confidence": 0.92,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/vegan-menu",
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/contact",
+        "https://mariospizzaorlando.com/about",
+        "https://mariospizzaorlando.com/faq",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/privacy",
+        "https://mariospizzaorlando.com/gallery",
+        "https://mariospizzaorlando.com/blog",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "AboutPage",
+      "source_url": "https://mariospizzaorlando.com/about",
+      "fetched_at": "2026-12-25T16:02:57.182257+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/about"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "AggregateRating",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "Answer",
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "Blog",
+      "source_url": "https://mariospizzaorlando.com/blog",
+      "fetched_at": "2026-12-25T16:03:03.156725+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/blog"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "City",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "ContactPage",
+      "source_url": "https://mariospizzaorlando.com/contact",
+      "fetched_at": "2026-12-25T16:02:56.119884+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/contact"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "FAQPage",
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "Neighborhood",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "PostalAddress",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "Question",
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "Restaurant",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "State",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "WebPage",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/vegan-menu",
+        "https://mariospizzaorlando.com/gallery"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "WebSite",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Always Ask About Pizza Specials Before You Order | Mario's",
+      "source_url": "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+      "fetched_at": "2026-12-25T16:02:55.222855+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Best Pizza in Winter Park FL | Mario's Pizza & Subs",
+      "source_url": "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl",
+      "fetched_at": "2026-12-25T16:03:04.458161+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Contact Mario's Pizza & Subs | 407-382-1200 | East Orlando",
+      "source_url": "https://mariospizzaorlando.com/contact",
+      "fetched_at": "2026-12-25T16:02:56.119884+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/contact"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "FAQ \u2014 Mario's Pizza & Subs | East Orlando, FL",
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Food Gallery \u2014 Mario's Pizza Orlando | East Orlando Pizza & Subs",
+      "source_url": "https://mariospizzaorlando.com/gallery",
+      "fetched_at": "2026-12-25T16:03:01.900812+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/gallery"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "From Our Kitchen \u2013 Mario's Pizza & Subs Blog | Orlando, FL",
+      "source_url": "https://mariospizzaorlando.com/blog",
+      "fetched_at": "2026-12-25T16:03:03.156725+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/blog"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Full Menu \u2014 Mario's Pizza Orlando | Pizza, Pasta, Subs, Calzones, Wings & Vegan Options",
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:02:53.001032+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Mario's Pizza & Subs | Pizza & Vegan Menu on Curry Ford Road, Orlando",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Our Story | Mario's Pizza & Subs Orlando",
+      "source_url": "https://mariospizzaorlando.com/about",
+      "fetched_at": "2026-12-25T16:02:57.182257+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/about"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Privacy Policy",
+      "source_url": "https://mariospizzaorlando.com/privacy",
+      "fetched_at": "2026-12-25T16:03:00.665609+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/privacy"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Vegan Pizza Orlando | Mario's Pizza & Subs \u2014 Curry Ford Road",
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Why Your Restaurant Review Matters | Mario's Pizza Orlando",
+      "source_url": "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+      "fetched_at": "2026-12-25T16:02:59.535977+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "FAQ \u2014 Mario's Pizza & Subs"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD FAQPage",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "How long has Mario's Pizza been open?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "Is there parking at Mario's Pizza?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "What time does Mario's Pizza close?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "What vegan cheese does Mario's use?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "Where is Mario's Pizza located?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "Why do vegan customers drive from across Central Florida to Mario's?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "Can I customize my pizza?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "Can I order online for pickup?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "Can I see a full ingredient list?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "Can you cater vegan or gluten-free events?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "Do you deliver to Lake Nona?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "Do you have a BOGO pizza deal?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "Do you have a vegan pizza deal?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "Do you have pizza and wing combos?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "Do you have vegan options?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "Do you have vegan pizza near Kissimmee or Lake Nona?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "Do you have vegetarian options?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "Do you offer catering?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "Do you offer delivery?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "Do you offer gluten-free options?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "Do you use an automated phone system?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "How do I place an order?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "How do you handle food allergies?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "How far do you deliver?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "How far in advance should I place a catering order?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "Is the gluten-free crust made in a dedicated gluten-free kitchen?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "What are your hours?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "What is the lunch special?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "What is the minimum order for catering?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "What pizza deals do you have near me in Orlando?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "What plant-based proteins do you use on vegan pizzas?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.items",
+      "value": {
+        "name": "What vegan pizza options do you have?"
+      },
+      "source_url": "https://mariospizzaorlando.com/faq",
+      "fetched_at": "2026-12-25T16:02:58.455802+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD Question",
+      "confidence": 0.88,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/faq"
+      ]
+    },
+    {
+      "field": "offers.price_range",
+      "value": "$$",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD priceRange",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "proof.aggregate_rating",
+      "value": {
+        "ratingValue": "4.5",
+        "reviewCount": "1123"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "JSON-LD aggregateRating (vendor-published)",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "services.items",
+      "value": {
+        "service": "catering"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:03:04.484780+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.1.0",
+      "evidence": "Catering by Mario's",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "services.items",
+      "value": {
+        "service": "delivery"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl",
+      "fetched_at": "2026-12-25T16:03:04.484780+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.1.0",
+      "evidence": "Delivery Direct \u2014 No Third-Party Markup",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "swot.items",
+      "value": {
+        "quadrant": "strength",
+        "statement": "Best Pizza in Winter Park, FL: A Local's Guide"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl",
+      "fetched_at": "2026-12-25T16:03:04.484780+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.1.0",
+      "evidence": "Best Pizza in Winter Park, FL: A Local's Guide",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "swot.items",
+      "value": {
+        "quadrant": "strength",
+        "statement": "Order Online Serving Orlando since 1989, Mario's Pizza & Subs offers"
+      },
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:03:04.484780+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.1.0",
+      "evidence": "Order Online Serving Orlando since 1989, Mario's Pizza & Subs offers",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "taxonomy.category",
+      "value": {
+        "category": "food/restaurant/pizza",
+        "basis": "schema+keyword"
+      },
+      "source_url": "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl",
+      "fetched_at": "2026-12-25T16:03:04.484780+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.1.0",
+      "evidence": "Best Pizza in Winter Park, FL: A Local's Guide",
+      "confidence": 0.8,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "visual.icon",
+      "value": "https://mariospizzaorlando.com/assets/other/b9dd00a59dd2452a915112a82f5a6c63.ico",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "link rel=apple-touch-icon",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/"
+      ]
+    },
+    {
+      "field": "visual.icon",
+      "value": "https://mariospizzaorlando.com/favicon.ico",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "link rel=icon",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/vegan-menu",
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/contact",
+        "https://mariospizzaorlando.com/about",
+        "https://mariospizzaorlando.com/faq",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/privacy",
+        "https://mariospizzaorlando.com/gallery",
+        "https://mariospizzaorlando.com/blog",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "visual.logo_candidate",
+      "value": "https://mariospizzaorlando.com/airo-assets/images/logo/horizontal",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "img alt=\"Mario's Pizza & Subs\"",
+      "confidence": 0.65,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/vegan-menu",
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "https://mariospizzaorlando.com/contact",
+        "https://mariospizzaorlando.com/about",
+        "https://mariospizzaorlando.com/faq",
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "https://mariospizzaorlando.com/privacy",
+        "https://mariospizzaorlando.com/gallery",
+        "https://mariospizzaorlando.com/blog",
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "visual.og_image",
+      "value": "https://mariospizzaorlando.com/airo-assets/images/blog/best-pizza-winter-park",
+      "source_url": "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl",
+      "fetched_at": "2026-12-25T16:03:04.458161+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta og:image",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl"
+      ]
+    },
+    {
+      "field": "visual.og_image",
+      "value": "https://mariospizzaorlando.com/airo-assets/images/blog/pizzeria-specials-savings",
+      "source_url": "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+      "fetched_at": "2026-12-25T16:02:55.222855+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta og:image",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials"
+      ]
+    },
+    {
+      "field": "visual.og_image",
+      "value": "https://mariospizzaorlando.com/airo-assets/images/blog/restaurant-reviews-feedback",
+      "source_url": "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+      "fetched_at": "2026-12-25T16:02:59.535977+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta og:image",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters"
+      ]
+    },
+    {
+      "field": "visual.og_image",
+      "value": "https://mariospizzaorlando.com/airo-assets/images/pages/about/hero",
+      "source_url": "https://mariospizzaorlando.com/about",
+      "fetched_at": "2026-12-25T16:02:57.182257+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta og:image",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/about"
+      ]
+    },
+    {
+      "field": "visual.og_image",
+      "value": "https://mariospizzaorlando.com/airo-assets/images/pages/home/hero",
+      "source_url": "https://mariospizzaorlando.com/",
+      "fetched_at": "2026-12-25T16:02:51.887085+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta og:image",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/",
+        "https://mariospizzaorlando.com/menu",
+        "https://mariospizzaorlando.com/contact",
+        "https://mariospizzaorlando.com/faq",
+        "https://mariospizzaorlando.com/gallery"
+      ]
+    },
+    {
+      "field": "visual.og_image",
+      "value": "https://mariospizzaorlando.com/airo-assets/images/pages/og-image",
+      "source_url": "https://mariospizzaorlando.com/blog",
+      "fetched_at": "2026-12-25T16:03:03.156725+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta og:image",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/blog"
+      ]
+    },
+    {
+      "field": "visual.og_image",
+      "value": "https://mariospizzaorlando.com/airo-assets/images/pages/vegan-menu/vegan-cheese-pizza",
+      "source_url": "https://mariospizzaorlando.com/vegan-menu",
+      "fetched_at": "2026-12-25T16:02:54.327474+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta og:image",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://mariospizzaorlando.com/vegan-menu"
+      ]
+    },
+    {
+      "field": "voice.tone",
+      "value": {
+        "tones": [
+          "premium",
+          "trust/grounded",
+          "urgent/action"
+        ],
+        "markers": {
+          "premium": "s Our Story Contact Careers Order Online Handcrafted with love since 1989. Every item made fresh",
+          "trust/grounded": "Contact Careers Order Online Serving Orlando since 1989, Mario's Pizza & Subs offers specialty pizza",
+          "urgent/action": "day's Specials Call Us 4.5 \u2605 \u00b7 1,123 Reviews Order Now Pizza delivery in East Orlando View full men"
+        }
+      },
+      "source_url": "https://mariospizzaorlando.com/menu",
+      "fetched_at": "2026-12-25T16:03:04.484780+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.1.0",
+      "evidence": "s Our Story Contact Careers Order Online Handcrafted with love since 1989. Every item made fresh",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://mariospizzaorlando.com/menu"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "nulls": [
+    "policies.allergen",
+    "doors.booking"
+  ],
+  "owner_questions": [
+    "policies.allergen not found in public sources \u2014 owner to supply or confirm null.",
+    "doors.booking not found in public sources \u2014 owner to supply or confirm null."
+  ],
+  "gate": {
+    "gate_passed": true,
+    "pages_crawled": 12,
+    "sitemap_urls_found": 55,
+    "internal_links_discovered": 56,
+    "raw_claims": 490,
+    "merged_claims": 280,
+    "deduped": 216,
+    "coverage_pct": 73.5,
+    "conflicts": 0,
+    "critical_nulls": 2,
+    "warnings": [
+      "page cap 12 reached with 44 URLs still queued \u2014 raise --max-pages to gather more",
+      "2 critical fields null after full gather"
+    ]
+  },
+  "primary_picks": {
+    "identity.address": {
+      "primary_suggested": {
+        "streetAddress": "7213 Curry Ford Road",
+        "addressLocality": "Orlando",
+        "addressRegion": "FL",
+        "postalCode": "32822",
+        "addressCountry": "US"
+      },
+      "status": "single-value",
+      "candidates": [
+        {
+          "value": {
+            "streetAddress": "7213 Curry Ford Road",
+            "addressLocality": "Orlando",
+            "addressRegion": "FL",
+            "postalCode": "32822",
+            "addressCountry": "US"
+          },
+          "score": 50.2,
+          "source_kind": "schema",
+          "source_rank": 40,
+          "confidence": 0.92,
+          "sources": 1,
+          "source_url": "https://mariospizzaorlando.com/",
+          "evidence": "JSON-LD address"
+        }
+      ],
+      "note": "all values may be true; primary is a scored suggestion, never auto-resolved"
+    },
+    "identity.email": {
+      "primary_suggested": "owner@mariospizzaorlando.com",
+      "status": "single-value",
+      "candidates": [
+        {
+          "value": "owner@mariospizzaorlando.com",
+          "score": 61.2,
+          "source_kind": "schema",
+          "source_rank": 40,
+          "confidence": 0.92,
+          "sources": 12,
+          "source_url": "https://mariospizzaorlando.com/",
+          "evidence": "JSON-LD email"
+        }
+      ],
+      "note": "all values may be true; primary is a scored suggestion, never auto-resolved"
+    },
+    "identity.phone": {
+      "primary_suggested": "+14073821200",
+      "status": "single-value",
+      "candidates": [
+        {
+          "value": "+14073821200",
+          "score": 61.2,
+          "source_kind": "schema",
+          "source_rank": 40,
+          "confidence": 0.92,
+          "sources": 12,
+          "source_url": "https://mariospizzaorlando.com/",
+          "evidence": "JSON-LD telephone"
+        }
+      ],
+      "note": "all values may be true; primary is a scored suggestion, never auto-resolved"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+# 105 Verdi St, Davenport — Charming 3-Bedroom Single-Family Home · KN Premier Realty
+
+> 105 Verdi St, Davenport, FL 33896 — a charming 3-bedroom, 2-bath single-family home, newly listed for sale by KN Premier Realty. 2,172 sq ft, built 2006, with an open floor plan, spacious primary suite, two-car garage, and a corner lot with a spacious fenced backyard, near I-4, ChampionsGate and Orlando attractions. Listed for sale at $375,000 — call (407) 668-8888 to tour. Bilingual Chinese–English service.
+
+<!-- DRAFT generated from draft CARD; not published. Null fields omitted, never invented. -->
+
+- CARD status: draft (untrusted until owner confirms)
+- record_hash: sha256:7c662520c3120cd7fbadfdfac4d207374f24d4240a841627a427652feeec3420
+- source: https://www.knpremier.com/
+- taxonomy: food/restaurant
+- doors.social: https://www.youtube.com/watch
+- doors.website: https://www.knpremier.com/
+
+Unknown (null in CARD, do not guess): identity.name, identity.email, identity.address, identity.hours, offers.items, policies.allergen, doors.booking, doors.ordering

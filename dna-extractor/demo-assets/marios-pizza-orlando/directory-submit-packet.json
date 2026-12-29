@@ -1,0 +1,41 @@
+{
+  "status": "draft-not-submitted-owner-confirm-required",
+  "submit_surface": "https://dashboard.iadooh.duckdns.org/submit",
+  "name": "Mario's Pizza & Subs",
+  "category": "food/restaurant/pizza",
+  "description": "Answers to common questions about Mario's Pizza & Subs \u2014 ordering, vegan & vegetarian options, gluten-free, food allergies, catering, and hours.",
+  "website": "https://mariospizzaorlando.com/",
+  "phone_primary_suggested": "+14073821200",
+  "email_primary_suggested": "owner@mariospizzaorlando.com",
+  "address_primary_suggested": "7213 Curry Ford Road, Orlando, FL, 32822",
+  "hours": [
+    "Mo 16:00-21:00",
+    "Tu-Th 12:00-21:00",
+    "Fr-Sa 12:00-22:00",
+    "Su 12:00-21:00"
+  ],
+  "doors": {
+    "doors.ordering": "https://marios-slice-pos.com/order-online",
+    "doors.menu": "https://mariospizzaorlando.com/menu",
+    "doors.website": "https://mariospizzaorlando.com/"
+  },
+  "social": [
+    "https://www.facebook.com/mariospizzaorlando",
+    "https://www.instagram.com/mariospizzaorlando",
+    "https://www.tiktok.com/@mariospizzaorlando",
+    "https://www.youtube.com/@mariospizzaorlando",
+    "https://x.com/mariospizzaorl"
+  ],
+  "card_record_hash": "sha256:408ba2519b36e84daf565950aaf37127a10eb77e98a0693172b78bc839d97dcf",
+  "nulls": [
+    "policies.allergen",
+    "doors.booking"
+  ],
+  "conflicts": [],
+  "owner_checklist": [
+    "confirm primary phone/email/address",
+    "confirm hours and doors",
+    "approve listing text",
+    "submit manually \u2014 packet never auto-submits"
+  ]
+}

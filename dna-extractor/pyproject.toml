@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nostlink-dna-extractor"
+version = "0.9.0"
+description = "Gather-before-card DNA extraction: every public source -> merged claims -> draft hash-chained CARD.md. Stdlib only, robots honored, null stays null."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary" }
+dependencies = []
+
+[project.scripts]
+dna-extractor = "dna_extractor:main"
+dna-card-validate = "validator:main"
+dna-owner-confirm = "owner_confirm:main"
+dna-diff = "diff_report:main"
+dna-assets = "assets:main"
+dna-mcp = "mcp_server:main"
+dna-quality = "quality:main"
+
+[tool.setuptools]
+py-modules = [
+  "dna_extractor", "semantic", "jev_decision", "validator",
+  "owner_confirm", "living", "assets", "adapters", "mcp_server",
+  "diff_report", "eval_harness", "quality", "benchmark", "clock_report",
+  "partner_packet", "demo_voicebit", "darkweb_exposure", "meantime",
+  "protocol", "instance_qr", "nostr_card",
+]

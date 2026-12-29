@@ -1,0 +1,51 @@
+{
+  "status": "drafts-evidence-only-not-posted",
+  "name": "Mario's Pizza & Subs",
+  "category": "food/restaurant/pizza",
+  "drafts": [
+    {
+      "kind": "intro_post",
+      "text": "Mario's Pizza & Subs \u2014 Answers to common questions about Mario's Pizza & Subs \u2014 ordering, vegan & vegetarian options, gluten-free, food allergies, catering, and hours.",
+      "evidence": [
+        "identity.name",
+        "identity.description"
+      ]
+    },
+    {
+      "kind": "offerings_post",
+      "text": "At Mario's Pizza & Subs: FAQ \u2014 Mario's Pizza & Subs, How long has Mario's Pizza been open?, Is there parking at Mario's Pizza?.",
+      "evidence": [
+        "identity.name",
+        "offers.items"
+      ]
+    },
+    {
+      "kind": "door_post",
+      "text": "Order from Mario's Pizza & Subs: https://marios-slice-pos.com/order-online",
+      "evidence": [
+        "identity.name",
+        "doors.ordering"
+      ]
+    },
+    {
+      "kind": "review_request_draft",
+      "text": "Visited Mario's Pizza & Subs recently? A review helps neighbors find us. Thank you!",
+      "evidence": [
+        "identity.name"
+      ],
+      "note": "draft only; send only to consenting customers, no incentives"
+    },
+    {
+      "kind": "gbp_post_draft",
+      "text": "Mario's Pizza & Subs: Answers to common questions about Mario's Pizza & Subs \u2014 ordering, vegan & vegetarian options, gluten-free, food allergies, catering, and hours.",
+      "evidence": [
+        "identity.name",
+        "identity.description"
+      ]
+    }
+  ],
+  "nulls_not_invented": [
+    "policies.allergen",
+    "doors.booking"
+  ]
+}

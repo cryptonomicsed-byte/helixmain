@@ -1,0 +1,15 @@
+{
+  "draft": true,
+  "published": false,
+  "name": "NostLink \u2014 AI integration for travel businesses",
+  "description": "NostLink provides AI integration for travel businesses. QR, chat, phone, and social agents \u2014 grounded in the owner-confirmed business card, never inventing.",
+  "url": "https://helixmain.duckdns.org/",
+  "capabilities": [
+    "doors.website"
+  ],
+  "skills": [
+    "travel/agency"
+  ],
+  "card": ".well-known/card.json",
+  "disclosure": "AI agent answering only from a draft CARD (untrusted until owner confirms); unknown facts stay null."
+}

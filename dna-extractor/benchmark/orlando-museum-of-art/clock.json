@@ -1,0 +1,10 @@
+{
+  "stages": {
+    "gather": 28.839,
+    "semantic": 0.053,
+    "merge_fuse_coverage": 0.001,
+    "emit": 0.012
+  },
+  "total_seconds": 28.904,
+  "url": "https://omart.org/visit/tickets/"
+}

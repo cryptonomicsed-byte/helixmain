@@ -1,0 +1,15 @@
+# Collette - Privacy Policy
+
+> Discover new cultures and iconic destinations with Collette Tours. Book your adventure now and explore the world with us! 
+
+<!-- DRAFT generated from draft CARD; not published. Null fields omitted, never invented. -->
+
+- CARD status: draft (untrusted until owner confirms)
+- record_hash: sha256:356626ec8acb0a615f701acf0e385c1f352e171260b992d4cf66d5aa4c6d4449
+- source: https://www.gocollette.com/en-us/travel-campaigns/small-group-explorations
+- taxonomy: food/restaurant
+- doors.ordering: https://www.gocollette.com/en/guided-travel/order-brochures
+- doors.social: https://x.com/ColletteTravel
+- doors.website: https://www.gocollette.com/
+
+Unknown (null in CARD, do not guess): identity.hours, offers.items, policies.allergen, doors.booking

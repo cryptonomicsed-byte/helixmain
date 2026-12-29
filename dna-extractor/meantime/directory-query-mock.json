@@ -1,0 +1,283 @@
+{
+  "index": [
+    {
+      "slug": "collette",
+      "url": "https://www.gocollette.com/en-us/travel-campaigns/small-group-explorations",
+      "taxonomy": "food/restaurant",
+      "name": "Collette - Privacy Policy",
+      "doors": [
+        "doors.ordering",
+        "doors.social",
+        "doors.website"
+      ],
+      "fields": [
+        "brand.headings",
+        "brand.text_sample",
+        "doors.ordering",
+        "doors.social",
+        "doors.website",
+        "identity.address",
+        "identity.description",
+        "identity.email",
+        "identity.language",
+        "identity.name",
+        "identity.phone",
+        "identity.schema_type",
+        "identity.title",
+        "services.items",
+        "swot.items",
+        "taxonomy.category",
+        "visual.icon",
+        "visual.logo",
+        "visual.logo_candidate",
+        "visual.og_image",
+        "visual.palette_candidate",
+        "voice.tone"
+      ],
+      "nulls": [
+        "identity.hours",
+        "offers.items",
+        "policies.allergen",
+        "doors.booking"
+      ],
+      "conflicts": [
+        "identity.name",
+        "identity.phone",
+        "identity.email",
+        "identity.address"
+      ],
+      "status": "draft"
+    },
+    {
+      "slug": "kn-premier-realty",
+      "url": "https://www.knpremier.com/",
+      "taxonomy": "food/restaurant",
+      "name": "105 Verdi St, Davenport \u2014 Charming 3-Bedroom Single-Family Home \u00b7 KN Premier Realty",
+      "doors": [
+        "doors.social",
+        "doors.website"
+      ],
+      "fields": [
+        "brand.headings",
+        "brand.text_sample",
+        "doors.social",
+        "doors.website",
+        "identity.description",
+        "identity.language",
+        "identity.phone",
+        "identity.title",
+        "services.items",
+        "taxonomy.category",
+        "visual.icon",
+        "visual.logo_candidate",
+        "visual.palette_candidate",
+        "voice.tone"
+      ],
+      "nulls": [
+        "identity.name",
+        "identity.email",
+        "identity.address",
+        "identity.hours",
+        "offers.items",
+        "policies.allergen",
+        "doors.booking",
+        "doors.ordering"
+      ],
+      "conflicts": [
+        "identity.phone"
+      ],
+      "status": "draft"
+    },
+    {
+      "slug": "maracana-barbers",
+      "url": "https://www.maracanabarbers.com/en/",
+      "taxonomy": "travel/lodging",
+      "name": "Maracana Barbers",
+      "doors": [
+        "doors.social",
+        "doors.website"
+      ],
+      "fields": [
+        "brand.headings",
+        "brand.text_sample",
+        "doors.social",
+        "doors.website",
+        "identity.address",
+        "identity.description",
+        "identity.email",
+        "identity.hours",
+        "identity.language",
+        "identity.name",
+        "identity.phone",
+        "identity.schema_type",
+        "identity.title",
+        "offers.price_range",
+        "services.items",
+        "taxonomy.category",
+        "visual.icon",
+        "visual.logo",
+        "visual.logo_candidate",
+        "visual.og_image",
+        "voice.tone"
+      ],
+      "nulls": [
+        "offers.items",
+        "policies.allergen",
+        "doors.booking",
+        "doors.ordering"
+      ],
+      "conflicts": [],
+      "status": "draft"
+    },
+    {
+      "slug": "marios-pizza-orlando",
+      "url": "https://mariospizzaorlando.com/",
+      "taxonomy": "food/restaurant/pizza",
+      "name": "Mario's Pizza & Subs",
+      "doors": [
+        "doors.menu",
+        "doors.ordering",
+        "doors.social",
+        "doors.website"
+      ],
+      "fields": [
+        "brand.headings",
+        "brand.text_sample",
+        "doors.menu",
+        "doors.ordering",
+        "doors.social",
+        "doors.website",
+        "identity.address",
+        "identity.description",
+        "identity.email",
+        "identity.hours",
+        "identity.language",
+        "identity.name",
+        "identity.phone",
+        "identity.schema_type",
+        "identity.title",
+        "offers.items",
+        "offers.price_range",
+        "proof.aggregate_rating",
+        "services.items",
+        "swot.items",
+        "taxonomy.category",
+        "visual.icon",
+        "visual.logo_candidate",
+        "visual.og_image",
+        "voice.tone"
+      ],
+      "nulls": [
+        "policies.allergen",
+        "doors.booking"
+      ],
+      "conflicts": [],
+      "status": "draft"
+    },
+    {
+      "slug": "nostlink",
+      "url": "https://helixmain.duckdns.org/",
+      "taxonomy": "travel/agency",
+      "name": "NostLink \u2014 AI integration for travel businesses",
+      "doors": [
+        "doors.website"
+      ],
+      "fields": [
+        "brand.headings",
+        "brand.text_sample",
+        "doors.website",
+        "identity.description",
+        "identity.email",
+        "identity.language",
+        "identity.title",
+        "personas.items",
+        "services.items",
+        "swot.items",
+        "taxonomy.category",
+        "visual.icon",
+        "visual.palette_candidate",
+        "visual.theme_color",
+        "voice.tone"
+      ],
+      "nulls": [
+        "identity.name",
+        "identity.phone",
+        "identity.address",
+        "identity.hours",
+        "offers.items",
+        "policies.allergen",
+        "doors.booking",
+        "doors.ordering"
+      ],
+      "conflicts": [],
+      "status": "draft"
+    },
+    {
+      "slug": "orlando-museum-of-art",
+      "url": "https://omart.org/visit/tickets/",
+      "taxonomy": "travel/agency",
+      "name": "Orlando Museum of Art",
+      "doors": [
+        "doors.social",
+        "doors.website"
+      ],
+      "fields": [
+        "brand.headings",
+        "brand.text_sample",
+        "doors.social",
+        "doors.website",
+        "identity.address",
+        "identity.description",
+        "identity.email",
+        "identity.hours",
+        "identity.language",
+        "identity.name",
+        "identity.phone",
+        "identity.schema_type",
+        "identity.title",
+        "services.items",
+        "swot.items",
+        "taxonomy.category",
+        "visual.icon",
+        "visual.logo",
+        "visual.logo_candidate",
+        "visual.og_image",
+        "visual.palette_candidate"
+      ],
+      "nulls": [
+        "offers.items",
+        "policies.allergen",
+        "doors.booking",
+        "doors.ordering"
+      ],
+      "conflicts": [
+        "identity.phone",
+        "identity.email"
+      ],
+      "status": "draft"
+    }
+  ],
+  "queries": {
+    "category=travel": [
+      "maracana-barbers",
+      "nostlink",
+      "orlando-museum-of-art"
+    ],
+    "category=food": [
+      "collette",
+      "kn-premier-realty",
+      "marios-pizza-orlando"
+    ],
+    "door=ordering": [
+      "collette",
+      "marios-pizza-orlando"
+    ],
+    "door=booking": [],
+    "has offers.items": [
+      "marios-pizza-orlando"
+    ],
+    "text=pizza": [
+      "marios-pizza-orlando"
+    ]
+  }
+}

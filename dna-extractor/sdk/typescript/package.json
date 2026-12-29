@@ -1,0 +1,12 @@
+{
+  "name": "@nostlink/dna-extractor-sdk",
+  "version": "0.7.0",
+  "description": "TypeScript types + guards for NostLink DNA extractor CARD/claims/decisions (stub; transport via dna-mcp stdio or files)",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "scripts": { "build": "tsc -p tsconfig.json", "check": "tsc --noEmit -p tsconfig.json" },
+  "license": "UNLICENSED",
+  "private": true
+}

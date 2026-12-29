@@ -1,0 +1,120 @@
+{
+  "items": [
+    {
+      "rank": 1,
+      "field": "identity.phone",
+      "question": "identity.phone not found in public sources \u2014 owner to supply or confirm null.",
+      "jev_mock_priority": 0.75,
+      "jev_mock_confidence": 0.9,
+      "action": "suggest",
+      "options": [
+        "supply value",
+        "confirm null",
+        "reject draft"
+      ]
+    },
+    {
+      "rank": 2,
+      "field": "identity.hours",
+      "question": "identity.hours not found in public sources \u2014 owner to supply or confirm null.",
+      "jev_mock_priority": 0.75,
+      "jev_mock_confidence": 0.9,
+      "action": "suggest",
+      "options": [
+        "supply value",
+        "confirm null",
+        "reject draft"
+      ]
+    },
+    {
+      "rank": 3,
+      "field": "policies.allergen",
+      "question": "policies.allergen not found in public sources \u2014 owner to supply or confirm null.",
+      "jev_mock_priority": 0.75,
+      "jev_mock_confidence": 0.9,
+      "action": "suggest",
+      "options": [
+        "supply value",
+        "confirm null",
+        "reject draft"
+      ]
+    },
+    {
+      "rank": 4,
+      "field": "doors.booking",
+      "question": "doors.booking not found in public sources \u2014 owner to supply or confirm null.",
+      "jev_mock_priority": 0.75,
+      "jev_mock_confidence": 0.9,
+      "action": "suggest",
+      "options": [
+        "supply value",
+        "confirm null",
+        "reject draft"
+      ]
+    },
+    {
+      "rank": 5,
+      "field": "identity.name",
+      "question": "identity.name not found in public sources \u2014 owner to supply or confirm null.",
+      "jev_mock_priority": 0.25,
+      "jev_mock_confidence": 0.6,
+      "action": "owner_question",
+      "options": [
+        "supply value",
+        "confirm null",
+        "reject draft"
+      ]
+    },
+    {
+      "rank": 6,
+      "field": "identity.address",
+      "question": "identity.address not found in public sources \u2014 owner to supply or confirm null.",
+      "jev_mock_priority": 0.25,
+      "jev_mock_confidence": 0.6,
+      "action": "owner_question",
+      "options": [
+        "supply value",
+        "confirm null",
+        "reject draft"
+      ]
+    },
+    {
+      "rank": 7,
+      "field": "offers.items",
+      "question": "offers.items not found in public sources \u2014 owner to supply or confirm null.",
+      "jev_mock_priority": 0.25,
+      "jev_mock_confidence": 0.6,
+      "action": "owner_question",
+      "options": [
+        "supply value",
+        "confirm null",
+        "reject draft"
+      ]
+    },
+    {
+      "rank": 8,
+      "field": "doors.ordering",
+      "question": "doors.ordering not found in public sources \u2014 owner to supply or confirm null.",
+      "jev_mock_priority": 0.25,
+      "jev_mock_confidence": 0.6,
+      "action": "owner_question",
+      "options": [
+        "supply value",
+        "confirm null",
+        "reject draft"
+      ]
+    }
+  ],
+  "answers_template": {
+    "identity.phone": null,
+    "identity.hours": null,
+    "policies.allergen": null,
+    "doors.booking": null,
+    "identity.name": null,
+    "identity.address": null,
+    "offers.items": null,
+    "doors.ordering": null,
+    "_confirm_null": [],
+    "_confirm_fields": []
+  }
+}

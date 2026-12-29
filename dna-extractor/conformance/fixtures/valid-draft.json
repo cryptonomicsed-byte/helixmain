@@ -1,0 +1,49 @@
+{
+  "name": "valid-draft",
+  "expected": {
+    "valid": true,
+    "level": 1
+  },
+  "doc": {
+    "url": "https://example.com/",
+    "claims": [
+      {
+        "field": "identity.name",
+        "value": "Fixture Co",
+        "source_url": "https://example.com/",
+        "fetched_at": "2026-12-25T00:00:00+00:00",
+        "extractor": "fixture",
+        "extractor_version": "0.9.0",
+        "evidence": "fixture",
+        "confidence": 0.9,
+        "status": "draft",
+        "source_kind": "visible",
+        "source_rank": 30,
+        "sources": [
+          "https://example.com/"
+        ]
+      }
+    ],
+    "conflicts": [],
+    "nulls": [
+      "identity.phone",
+      "identity.email",
+      "identity.address",
+      "identity.hours",
+      "offers.items",
+      "policies.allergen",
+      "doors.booking",
+      "doors.ordering"
+    ],
+    "owner_questions": [],
+    "record_hash": "sha256:df05c4624c9ca6090d3b9af57dc8367655b36031434152ba16dcff9d279bf300"
+  },
+  "frontmatter": {
+    "format": "business-card/0.1",
+    "id": "fixture-card",
+    "version": "1",
+    "status": "draft",
+    "record_hash": "sha256:df05c4624c9ca6090d3b9af57dc8367655b36031434152ba16dcff9d279bf300",
+    "previous_hash": "null"
+  }
+}

@@ -1,0 +1,3939 @@
+{
+  "url": "https://www.maracanabarbers.com/en/",
+  "record_hash": "sha256:67dddc98a1bb6bd72028017492fd7d21767f1879ba6b4d4f6f1469b2e409b0e9",
+  "content_hash": "sha256:1cb55cdf1deab1f9a13198e274e054424a5d731a63299d5ed58c4c7047714787",
+  "claims": [
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en",
+        "viewport": true,
+        "images": 0,
+        "images_with_alt_attr": 0,
+        "alt_coverage_pct": null,
+        "aria_labels": 0,
+        "landmarks": 2
+      },
+      "source_url": "https://www.maracanabarbers.com/sorteo-reyes/?lang=en",
+      "fetched_at": "2026-12-25T16:34:05.640518+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sorteo-reyes/?lang=en"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en",
+        "viewport": true,
+        "images": 0,
+        "images_with_alt_attr": 0,
+        "alt_coverage_pct": null,
+        "aria_labels": 0,
+        "landmarks": 1
+      },
+      "source_url": "https://www.maracanabarbers.com/perfil/?lang=en",
+      "fetched_at": "2026-12-25T16:34:06.750702+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/perfil/?lang=en"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en",
+        "viewport": true,
+        "images": 1,
+        "images_with_alt_attr": 1,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 0,
+        "landmarks": 3
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html",
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en",
+        "viewport": true,
+        "images": 1,
+        "images_with_alt_attr": 1,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 1,
+        "landmarks": 3
+      },
+      "source_url": "https://www.maracanabarbers.com/sms-consent.html",
+      "fetched_at": "2026-12-25T16:34:04.550434+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "en-US",
+        "viewport": true,
+        "images": 4,
+        "images_with_alt_attr": 4,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 15,
+        "landmarks": 2
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "es",
+        "viewport": true,
+        "images": 0,
+        "images_with_alt_attr": 0,
+        "alt_coverage_pct": null,
+        "aria_labels": 0,
+        "landmarks": 2
+      },
+      "source_url": "https://www.maracanabarbers.com/sorteo-reyes/",
+      "fetched_at": "2026-12-25T16:34:10.147683+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sorteo-reyes/"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "es",
+        "viewport": true,
+        "images": 0,
+        "images_with_alt_attr": 0,
+        "alt_coverage_pct": null,
+        "aria_labels": 0,
+        "landmarks": 1
+      },
+      "source_url": "https://www.maracanabarbers.com/perfil/",
+      "fetched_at": "2026-12-25T16:34:11.272191+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/perfil/"
+      ]
+    },
+    {
+      "field": "accessibility.signals",
+      "value": {
+        "html_lang": "es-US",
+        "viewport": true,
+        "images": 4,
+        "images_with_alt_attr": 4,
+        "alt_coverage_pct": 100.0,
+        "aria_labels": 15,
+        "landmarks": 2
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang/viewport/img alt/aria/landmark scan",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "BARBER\u00cdA PREMIUM EN KISSIMMEE, FL"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Gran Sorteo de Reyes Magos"
+      },
+      "source_url": "https://www.maracanabarbers.com/sorteo-reyes/",
+      "fetched_at": "2026-12-25T16:34:10.147683+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sorteo-reyes/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Mi perfil de Maracan\u00e1"
+      },
+      "source_url": "https://www.maracanabarbers.com/perfil/",
+      "fetched_at": "2026-12-25T16:34:11.272191+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/perfil/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "My Maracana profile"
+      },
+      "source_url": "https://www.maracanabarbers.com/perfil/?lang=en",
+      "fetched_at": "2026-12-25T16:34:06.750702+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/perfil/?lang=en"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "PREMIUM BARBERSHOP IN KISSIMMEE, FL"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Privacy Policy / Pol\u00edtica de Privacidad"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "SMS Consent / Consentimiento SMS"
+      },
+      "source_url": "https://www.maracanabarbers.com/sms-consent.html",
+      "fetched_at": "2026-12-25T16:34:04.550434+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Terms and Conditions / T\u00e9rminos y Condiciones"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "Three Kings Day Grand Raffle"
+      },
+      "source_url": "https://www.maracanabarbers.com/sorteo-reyes/?lang=en",
+      "fetched_at": "2026-12-25T16:34:05.640518+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sorteo-reyes/?lang=en"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Book Appointment"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Built for Every Style"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Casilla del quiosco"
+      },
+      "source_url": "https://www.maracanabarbers.com/sms-consent.html",
+      "fetched_at": "2026-12-25T16:34:04.550434+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Come See Us"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Consentimiento SMS"
+      },
+      "source_url": "https://www.maracanabarbers.com/sms-consent.html",
+      "fetched_at": "2026-12-25T16:34:04.550434+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Current Promotions"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "C\u00f3mo participar"
+      },
+      "source_url": "https://www.maracanabarbers.com/sorteo-reyes/",
+      "fetched_at": "2026-12-25T16:34:10.147683+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sorteo-reyes/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "El estilo Maracana"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Gran Sorteo de Reyes Magos"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "How to enter"
+      },
+      "source_url": "https://www.maracanabarbers.com/sorteo-reyes/?lang=en",
+      "fetched_at": "2026-12-25T16:34:05.640518+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sorteo-reyes/?lang=en"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "La experiencia Maracana"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Marketing SMS"
+      },
+      "source_url": "https://www.maracanabarbers.com/sms-consent.html",
+      "fetched_at": "2026-12-25T16:34:04.550434+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Online Booking"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Para cada estilo"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Pol\u00edtica de Privacidad"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Privacy Policy"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Promociones actuales"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Reservar cita"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Reservas en l\u00ednea"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "SMS Consent"
+      },
+      "source_url": "https://www.maracanabarbers.com/sms-consent.html",
+      "fetched_at": "2026-12-25T16:34:04.550434+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "SMS publicitarios"
+      },
+      "source_url": "https://www.maracanabarbers.com/sms-consent.html",
+      "fetched_at": "2026-12-25T16:34:04.550434+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Terms and Conditions"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "The Maracana Experience"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "The Maracana Look"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Three Kings Day Grand Raffle"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "T\u00e9rminos y Condiciones"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Ven a vernos"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Web booking checkbox"
+      },
+      "source_url": "https://www.maracanabarbers.com/sms-consent.html",
+      "fetched_at": "2026-12-25T16:34:04.550434+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "1. N\u00famero de tel\u00e9fono"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "1. Phone Number"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "2. SMS Verification"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "2. Verificaci\u00f3n SMS"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "3. Confirm Profile"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "3. Confirmar perfil"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "4. Seleccionar fecha"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "4. Select Date"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "5. Seleccionar hora"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "5. Select Time"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "6. Review Appointment"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "6. Revisar cita"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Agenda inteligente"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Ambiente moderno"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Anal\u00edtica web y medici\u00f3n de publicidad"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Appointment Confirmed"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Appointments and Queue Tickets"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Ayuda"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Barberos expertos"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Cambios"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Cancelaci\u00f3n"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Changes"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Choose Date & Time"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Cita confirmada"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Citas y tickets"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Confirm Appointment"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Confirma tu cita"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Consent checkbox text"
+      },
+      "source_url": "https://www.maracanabarbers.com/sms-consent.html",
+      "fetched_at": "2026-12-25T16:34:04.550434+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Consent"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Consentimiento"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Contact Us"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Contact"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Contacto"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html",
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Cortes de precisi\u00f3n"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Customer Responsibilities"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "C\u00f3mo utilizamos la informaci\u00f3n"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Data Retention"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Descripci\u00f3n del programa SMS"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Detalles importantes"
+      },
+      "source_url": "https://www.maracanabarbers.com/sms-consent.html",
+      "fetched_at": "2026-12-25T16:34:04.550434+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Elige fecha y hora"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Escr\u00edbenos por WhatsApp"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Expert Barbers"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Frecuencia"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Help"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "How We Use Information"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Important details"
+      },
+      "source_url": "https://www.maracanabarbers.com/sms-consent.html",
+      "fetched_at": "2026-12-25T16:34:04.550434+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "In-store kiosk"
+      },
+      "source_url": "https://www.maracanabarbers.com/sms-consent.html",
+      "fetched_at": "2026-12-25T16:34:04.550434+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Informaci\u00f3n m\u00f3vil y consentimiento"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Informaci\u00f3n que recopilamos"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Information Security"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Information We Collect"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Mensajes SMS"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Message Frequency"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Message and Data Rates"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Message us on WhatsApp"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Mobile Information and Messaging Consent"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Modern Environment"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Online Booking Is Open"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Operadores m\u00f3viles"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Opt-Out"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Pol\u00edtica de Privacidad"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Precision Cuts"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Privacidad"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Privacy Policy"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Privacy"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Public appointment booking"
+      },
+      "source_url": "https://www.maracanabarbers.com/sms-consent.html",
+      "fetched_at": "2026-12-25T16:34:04.550434+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Quiosco en Maracana Barbers"
+      },
+      "source_url": "https://www.maracanabarbers.com/sms-consent.html",
+      "fetched_at": "2026-12-25T16:34:04.550434+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Reservaci\u00f3n web"
+      },
+      "source_url": "https://www.maracanabarbers.com/sms-consent.html",
+      "fetched_at": "2026-12-25T16:34:04.550434+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Reservas en l\u00ednea disponibles"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Responsabilidades del cliente"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Retenci\u00f3n de datos"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "SMS Messaging"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "SMS Program Description"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Seguridad de la informaci\u00f3n"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Smart Scheduling"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Supported Carriers"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Sus opciones"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Tarifas"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Terms and Conditions"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Texto de la casilla"
+      },
+      "source_url": "https://www.maracanabarbers.com/sms-consent.html",
+      "fetched_at": "2026-12-25T16:34:04.550434+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "T\u00e9rminos y Condiciones"
+      },
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Verifica tu tel\u00e9fono"
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Verify Your Phone"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Website analytics and advertising measurement"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Your Choices"
+      },
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Home Privacy Terms SMS Consent Effective Date: July 13, 2026 These terms apply to the Maracana Barbers website, appointment system, in-store kiosk, and SMS programs. Privacy Policy Terms and Conditions SMS Consent Effective Date: July 13, 2026 These Terms and Conditions apply to the Maracana Barbers website, appointment system, in-store kiosk, and SMS programs. Appointments and queue tickets are subject to availability. Estimated wait times may change depending on service duration, barber availability, customer arrival times, and operational conditions. Customers who voluntarily opt in may rec",
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Home Privacy Terms SMS Consent Effective Date: July 13, 2026 Maracana Barbers offers separate, optional SMS consent through online booking and the in-store kiosk. Consent is unchecked by default and is not required to receive service. Privacy Policy Terms and Conditions SMS Consent The web booking form shows an optional checkbox near the customer profile step. It is unchecked by default and customers can continue booking without selecting it. The kiosk shows the same optional checkbox after the customer enters a phone number and before confirming a ticket or check-in. It is unchecked by defaul",
+      "source_url": "https://www.maracanabarbers.com/sms-consent.html",
+      "fetched_at": "2026-12-25T16:34:04.550434+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Home Privacy Terms SMS Consent Last updated: December 21, 2026 Maracana Barbers publishes this page for customers using the website, appointment booking system, in-store kiosk, and SMS services. Privacy Policy Terms and Conditions SMS Consent Last updated: December 21, 2026 Maracana Barbers respects your privacy. This Privacy Policy explains how we collect, use, protect, and disclose information when you use our website, appointment booking system, in-store kiosk, and text messaging services. We may collect information that you voluntarily provide, including your name, mobile telephone number,",
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Maracana Barbers English Mi\u00e9rcoles 6 de enero de 2027 \u00b7 3:00 p. m., hora de Orlando En vivo por Kick \u00b7 Maracana Live $500 en efectivo Dos entradas a SeaWorld Un corte gratis para pap\u00e1 y otro para su hijo Las bases oficiales detallar\u00e1n la participaci\u00f3n autom\u00e1tica de los clientes ya registrados y el registro gratuito en la barber\u00eda para quienes son nuevos. No se requiere compra. Las inscripciones a\u00fan est\u00e1n cerradas. Las bases oficiales se publicar\u00e1n antes de abrir el registro.",
+      "source_url": "https://www.maracanabarbers.com/sorteo-reyes/",
+      "fetched_at": "2026-12-25T16:34:10.147683+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sorteo-reyes/"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Maracana Barbers Espa\u00f1ol Wednesday, January 6, 2027 \u00b7 3:00 p.m. Orlando time Live on Kick \u00b7 Maracana Live $500 in cash Two SeaWorld tickets A free haircut for dad and a free haircut for his son The official rules will explain automatic entry for customers already in the system and free registration at the barbershop for new customers. No purchase necessary. Entries are not open yet. Official rules will be posted before registration opens.",
+      "source_url": "https://www.maracanabarbers.com/sorteo-reyes/?lang=en",
+      "fetched_at": "2026-12-25T16:34:05.640518+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/sorteo-reyes/?lang=en"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Maracana Barbers Verifica tu n\u00famero para acceder a tu perfil de cliente y gestionar tus permisos de mensajes. Tel\u00e9fono m\u00f3vil Al pulsar \u00abEnviarme un c\u00f3digo\u00bb, autorizas a Maracana Barbers a enviarte un c\u00f3digo de verificaci\u00f3n de un solo uso. Pueden aplicarse cargos de mensajes y datos. Pol\u00edtica de privacidad \u00b7 Condiciones del c\u00f3digo de verificaci\u00f3n Enviarme un c\u00f3digo C\u00f3digo de verificaci\u00f3n de 6 d\u00edgitos Verificar mi n\u00famero Nombre completo Fecha de nacimiento Correo electr\u00f3nico (opcional) Acepto recibir SMS publicitarios automatizados de Maracan\u00e1 Barbers con invitaciones para volver, ofertas y nuev",
+      "source_url": "https://www.maracanabarbers.com/perfil/",
+      "fetched_at": "2026-12-25T16:34:11.272191+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/perfil/"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Maracana Barbers Verify your number to access your customer profile and manage your text preferences. Mobile phone When you select \u201cText me a code\u201d, you agree to receive a one-time verification code from Maracana Barbers. Message and data rates may apply. Privacy policy \u00b7 Verification code terms Text me a code 6-digit verification code Verify my phone Full name Date of birth Email (optional) I agree to receive automated marketing texts from Maracan\u00e1 Barbers with invitations to return, offers, and new services. Up to 2 per month. Message and data rates may apply. Reply STOP to unsubscribe or HE",
+      "source_url": "https://www.maracanabarbers.com/perfil/?lang=en",
+      "fetched_at": "2026-12-25T16:34:06.750702+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/perfil/?lang=en"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "\ufeff About Services Promos Gallery Contact EN | ES Book Appointment M Haircuts \u00b7 Fades \u00b7 Beards For those who know Wednesday, January 6, 2027 \u00b7 3:00 p.m. \u00b7 Orlando time First prize $500 cash Second prize 2 SeaWorld tickets Third prize A free haircut for dad and a free haircut for his son Live on Kick \u00b7 Maracana Live View the Three Kings Day raffle Experience premium men's grooming at Maracana Barbers, a modern barbershop in Kissimmee, Florida specializing in men's haircuts, fades, and beard trims. Book Appointment View Services 32 Expert Barbers 8+ Services 100% Premium Quality Discover \u2193 ABOUT U",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "\ufeff Nosotros Servicios Promos Galer\u00eda Contacto EN | ES Reservar cita M Cortes \u00b7 Fades \u00b7 Barba Solo para conocedores Mi\u00e9rcoles 6 de enero de 2027 \u00b7 3:00 p. m. \u00b7 Hora de Orlando Primer lugar $500 en efectivo Segundo lugar 2 entradas a SeaWorld Tercer lugar Un corte gratis para pap\u00e1 y otro para su hijo En vivo por Kick \u00b7 Maracana Live Ver sorteo de Reyes Maracana Barbers es una barber\u00eda en Kissimmee especializada en cortes para hombre, degradados, arreglo de barba y cuidado masculino. Disfruta una experiencia premium de grooming para caballeros en una barber\u00eda moderna en Kissimmee, Florida. Reserva",
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "doors.social",
+      "value": "https://www.facebook.com/people/Maracana-barbers/61590324183298/",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD sameAs",
+      "confidence": 0.92,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "doors.social",
+      "value": "https://www.instagram.com/maracanabarbers/",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD sameAs",
+      "confidence": 0.92,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "doors.social",
+      "value": "https://www.tiktok.com/@maranaca.barbers",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD sameAs",
+      "confidence": 0.92,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "doors.social_profile",
+      "value": {
+        "platform": "facebook",
+        "handle": "people",
+        "url": "https://www.facebook.com/people/Maracana-barbers/61590324183298/"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "profile link metadata only (facebook not scraped)",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "doors.social_profile",
+      "value": {
+        "platform": "instagram",
+        "handle": "maracanabarbers",
+        "url": "https://www.instagram.com/maracanabarbers/"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "profile link metadata only (instagram not scraped)",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "doors.social_profile",
+      "value": {
+        "platform": "tiktok",
+        "handle": "maranaca.barbers",
+        "url": "https://www.tiktok.com/@maranaca.barbers"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "profile link metadata only (tiktok not scraped)",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "social",
+      "source_rank": 10,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "doors.website",
+      "value": "https://www.maracanabarbers.com/",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "canonical/seed origin",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/privacy.html",
+        "https://www.maracanabarbers.com/terms.html",
+        "https://www.maracanabarbers.com/es/",
+        "https://www.maracanabarbers.com/sms-consent.html",
+        "https://www.maracanabarbers.com/sorteo-reyes/?lang=en",
+        "https://www.maracanabarbers.com/perfil/?lang=en",
+        "https://www.maracanabarbers.com/sorteo-reyes/",
+        "https://www.maracanabarbers.com/perfil/"
+      ]
+    },
+    {
+      "field": "identity.address",
+      "value": {
+        "streetAddress": "101 W Cypress St A",
+        "addressLocality": "Kissimmee",
+        "addressRegion": "FL",
+        "postalCode": "34741",
+        "addressCountry": "US"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD address",
+      "confidence": 0.92,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Barber\u00eda premium en Kissimmee, Florida. Cortes, fades, barba y reservas en l\u00ednea en Maracana Barbers, 101 W Cypress St.",
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Mi\u00e9rcoles 6 de enero de 2027 \u00b7 3:00 p. m., hora de Orlando \u00b7 En vivo por Kick \u00b7 Maracana Live",
+      "source_url": "https://www.maracanabarbers.com/sorteo-reyes/",
+      "fetched_at": "2026-12-25T16:34:10.147683+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/sorteo-reyes/"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Premium barbershop in Kissimmee, Florida. Haircuts, fades, beard grooming, and online appointments at Maracana Barbers, 101 W Cypress St.",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Privacy Policy for Maracana Barbers website, booking, kiosk, and SMS services.",
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "SMS consent information for Maracana Barbers appointment booking and kiosk check-in.",
+      "source_url": "https://www.maracanabarbers.com/sms-consent.html",
+      "fetched_at": "2026-12-25T16:34:04.550434+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Terms and Conditions for Maracana Barbers website, appointments, kiosk, and SMS program.",
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "Wednesday, January 6, 2027 \u00b7 3:00 p.m. Orlando time \u00b7 Live on Kick \u00b7 Maracana Live",
+      "source_url": "https://www.maracanabarbers.com/sorteo-reyes/?lang=en",
+      "fetched_at": "2026-12-25T16:34:05.640518+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/sorteo-reyes/?lang=en"
+      ]
+    },
+    {
+      "field": "identity.email",
+      "value": "maracana.orlando@gmail.com",
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "visible page text",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html",
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "identity.hours",
+      "value": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "opens": "07:00",
+          "closes": "22:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Friday",
+            "Sunday"
+          ],
+          "opens": "06:00",
+          "closes": "23:59"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "06:00",
+          "closes": "23:00"
+        }
+      ],
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD openingHours",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "identity.language",
+      "value": "en-US",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/privacy.html",
+        "https://www.maracanabarbers.com/terms.html",
+        "https://www.maracanabarbers.com/sms-consent.html",
+        "https://www.maracanabarbers.com/sorteo-reyes/?lang=en",
+        "https://www.maracanabarbers.com/perfil/?lang=en"
+      ]
+    },
+    {
+      "field": "identity.language",
+      "value": "es-US",
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "html lang",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/es/",
+        "https://www.maracanabarbers.com/sorteo-reyes/",
+        "https://www.maracanabarbers.com/perfil/"
+      ]
+    },
+    {
+      "field": "identity.language_alternates",
+      "value": {
+        "hreflang": "en",
+        "url": "https://www.maracanabarbers.com/sorteo-reyes/?lang=en"
+      },
+      "source_url": "https://www.maracanabarbers.com/sorteo-reyes/?lang=en",
+      "fetched_at": "2026-12-25T16:34:05.640518+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link rel=alternate hreflang",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/sorteo-reyes/?lang=en",
+        "https://www.maracanabarbers.com/sorteo-reyes/"
+      ]
+    },
+    {
+      "field": "identity.language_alternates",
+      "value": {
+        "hreflang": "en-US",
+        "url": "https://www.maracanabarbers.com/en/"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link rel=alternate hreflang",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "identity.language_alternates",
+      "value": {
+        "hreflang": "es",
+        "url": "https://www.maracanabarbers.com/sorteo-reyes/"
+      },
+      "source_url": "https://www.maracanabarbers.com/sorteo-reyes/?lang=en",
+      "fetched_at": "2026-12-25T16:34:05.640518+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link rel=alternate hreflang",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/sorteo-reyes/?lang=en",
+        "https://www.maracanabarbers.com/sorteo-reyes/"
+      ]
+    },
+    {
+      "field": "identity.language_alternates",
+      "value": {
+        "hreflang": "es-US",
+        "url": "https://www.maracanabarbers.com/es/"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link rel=alternate hreflang",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "identity.language_alternates",
+      "value": {
+        "hreflang": "x-default",
+        "url": "https://www.maracanabarbers.com/es/"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link rel=alternate hreflang",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "identity.locale",
+      "value": "en_US",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:locale",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "identity.locale",
+      "value": "es_US",
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:locale",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "identity.name",
+      "value": "Maracana Barbers",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:site_name",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "identity.og_description",
+      "value": "Barber\u00eda premium en Kissimmee, Florida. Cortes, fades, barba y reservas en l\u00ednea en Maracana Barbers, 101 W Cypress St.",
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:description",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "identity.og_description",
+      "value": "Premium barbershop in Kissimmee, Florida. Haircuts, fades, beard grooming, and online appointments at Maracana Barbers, 101 W Cypress St.",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:description",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Barbershop in Kissimmee, FL | Maracana Barbers",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "identity.og_title",
+      "value": "Barber\u00eda en Kissimmee, FL | Maracana Barbers",
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:title",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "identity.og_type",
+      "value": "website",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:type",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "identity.phone",
+      "value": "+14076687332",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD telephone",
+      "confidence": 0.92,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "GeoCoordinates",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "HairSalon",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "OpeningHoursSpecification",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "identity.schema_type",
+      "value": "PostalAddress",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD @type",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Barbershop in Kissimmee, FL | Maracana Barbers",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Barber\u00eda en Kissimmee, FL | Maracana Barbers",
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:03.629487+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Gran Sorteo de Reyes Magos | Maracana Barbers",
+      "source_url": "https://www.maracanabarbers.com/sorteo-reyes/",
+      "fetched_at": "2026-12-25T16:34:10.147683+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/sorteo-reyes/"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Mi perfil de Maracan\u00e1",
+      "source_url": "https://www.maracanabarbers.com/perfil/",
+      "fetched_at": "2026-12-25T16:34:11.272191+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/perfil/"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "My Maracana profile",
+      "source_url": "https://www.maracanabarbers.com/perfil/?lang=en",
+      "fetched_at": "2026-12-25T16:34:06.750702+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/perfil/?lang=en"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Privacy Policy / Pol\u00edtica de Privacidad | Maracana Barbers",
+      "source_url": "https://www.maracanabarbers.com/privacy.html",
+      "fetched_at": "2026-12-25T16:34:01.435017+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/privacy.html"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "SMS Consent / Consentimiento SMS | Maracana Barbers",
+      "source_url": "https://www.maracanabarbers.com/sms-consent.html",
+      "fetched_at": "2026-12-25T16:34:04.550434+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Terms and Conditions / T\u00e9rminos y Condiciones | Maracana Barbers",
+      "source_url": "https://www.maracanabarbers.com/terms.html",
+      "fetched_at": "2026-12-25T16:34:02.598042+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/terms.html"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "Three Kings Day Grand Raffle | Maracana Barbers",
+      "source_url": "https://www.maracanabarbers.com/sorteo-reyes/?lang=en",
+      "fetched_at": "2026-12-25T16:34:05.640518+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/sorteo-reyes/?lang=en"
+      ]
+    },
+    {
+      "field": "offers.price_range",
+      "value": "$$",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD priceRange",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "services.items",
+      "value": {
+        "service": "booking"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:11.990201+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "Online Booking",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "site.robots",
+      "value": {
+        "loaded": true,
+        "sitemaps_declared": 1,
+        "disallow_rules": 3,
+        "allow_rules": 1,
+        "crawl_delay": null
+      },
+      "source_url": "https://www.maracanabarbers.com/robots.txt",
+      "fetched_at": "2026-12-25T16:34:11.273809+00:00",
+      "extractor": "first-scrape-enrichment",
+      "extractor_version": "0.8.0",
+      "evidence": "robots.txt rule counts (content not copied)",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/robots.txt"
+      ]
+    },
+    {
+      "field": "site.sitemap",
+      "value": {
+        "docs": [
+          "https://www.maracanabarbers.com/sitemap.xml"
+        ],
+        "urls_found": 5,
+        "lastmod_earliest": "2026-07-13",
+        "lastmod_latest": "2026-09-10"
+      },
+      "source_url": "https://www.maracanabarbers.com/sitemap.xml",
+      "fetched_at": "2026-12-25T16:34:11.273809+00:00",
+      "extractor": "first-scrape-enrichment",
+      "extractor_version": "0.8.0",
+      "evidence": "sitemap documents + lastmod range",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/sitemap.xml"
+      ]
+    },
+    {
+      "field": "taxonomy.category",
+      "value": {
+        "category": "beauty/barber",
+        "basis": "schema",
+        "score": 246.6,
+        "runner_up": {
+          "category": "beauty/salon",
+          "score": 107.2
+        },
+        "margin": 0.565,
+        "top_scores": [
+          {
+            "category": "beauty/barber",
+            "score": 246.6
+          },
+          {
+            "category": "beauty/salon",
+            "score": 107.2
+          },
+          {
+            "category": "health/clinic",
+            "score": 13.4
+          }
+        ],
+        "needs_owner_confirm": false
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:11.990201+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "HairSalon",
+      "confidence": 0.891,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.maracanabarbers.com/en/"
+      ]
+    },
+    {
+      "field": "visual.favicon",
+      "value": {
+        "url": "https://www.maracanabarbers.com/logo/Logo final.png",
+        "rel": "icon",
+        "sizes": null,
+        "type": "image/png"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link rel=icon sizes=None",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/privacy.html",
+        "https://www.maracanabarbers.com/terms.html",
+        "https://www.maracanabarbers.com/es/",
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "visual.favicon",
+      "value": {
+        "url": "https://www.maracanabarbers.com/logo/Logo final.png",
+        "rel": "apple-touch-icon",
+        "sizes": null,
+        "type": null
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link rel=apple-touch-icon sizes=None",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/privacy.html",
+        "https://www.maracanabarbers.com/terms.html",
+        "https://www.maracanabarbers.com/es/",
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "visual.icon",
+      "value": "https://www.maracanabarbers.com/logo/Logo final.png",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "link rel=icon",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/privacy.html",
+        "https://www.maracanabarbers.com/terms.html",
+        "https://www.maracanabarbers.com/es/",
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "visual.image_alt",
+      "value": {
+        "src": "https://www.maracanabarbers.com/logo/Logo final.png",
+        "alt": "Maracana Barbers"
+      },
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt attribute",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/privacy.html",
+        "https://www.maracanabarbers.com/terms.html",
+        "https://www.maracanabarbers.com/es/",
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "visual.logo",
+      "value": "https://www.maracanabarbers.com/logo/Logo%20final.png",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "JSON-LD logo",
+      "confidence": 0.92,
+      "status": "draft",
+      "source_kind": "schema",
+      "source_rank": 40,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "visual.logo_candidate",
+      "value": "https://www.maracanabarbers.com/logo/Logo final.png",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "img alt='Maracana Barbers'",
+      "confidence": 0.65,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/privacy.html",
+        "https://www.maracanabarbers.com/terms.html",
+        "https://www.maracanabarbers.com/es/",
+        "https://www.maracanabarbers.com/sms-consent.html"
+      ]
+    },
+    {
+      "field": "visual.og_image",
+      "value": "https://www.maracanabarbers.com/logo/Logo%20final.png",
+      "source_url": "https://www.maracanabarbers.com/en/",
+      "fetched_at": "2026-12-25T16:34:00.565627+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.8.0",
+      "evidence": "meta og:image",
+      "confidence": 0.85,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://www.maracanabarbers.com/en/",
+        "https://www.maracanabarbers.com/es/"
+      ]
+    },
+    {
+      "field": "voice.tone",
+      "value": {
+        "tones": [
+          "premium"
+        ],
+        "markers": {
+          "premium": "BARBER\u00cdA PREMIUM EN KISSIMMEE, FL"
+        }
+      },
+      "source_url": "https://www.maracanabarbers.com/es/",
+      "fetched_at": "2026-12-25T16:34:11.990201+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.2.0",
+      "evidence": "BARBER\u00cdA PREMIUM EN KISSIMMEE, FL",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://www.maracanabarbers.com/es/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "primary_picks": {
+    "identity.address": {
+      "primary_suggested": {
+        "streetAddress": "101 W Cypress St A",
+        "addressLocality": "Kissimmee",
+        "addressRegion": "FL",
+        "postalCode": "34741",
+        "addressCountry": "US"
+      },
+      "status": "single-value",
+      "candidates": [
+        {
+          "value": {
+            "streetAddress": "101 W Cypress St A",
+            "addressLocality": "Kissimmee",
+            "addressRegion": "FL",
+            "postalCode": "34741",
+            "addressCountry": "US"
+          },
+          "score": 51.2,
+          "source_kind": "schema",
+          "source_rank": 40,
+          "confidence": 0.92,
+          "sources": 2,
+          "source_url": "https://www.maracanabarbers.com/en/",
+          "evidence": "JSON-LD address"
+        }
+      ],
+      "note": "all values may be true; primary is a scored suggestion, never auto-resolved"
+    },
+    "identity.email": {
+      "primary_suggested": "maracana.orlando@gmail.com",
+      "status": "single-value",
+      "candidates": [
+        {
+          "value": "maracana.orlando@gmail.com",
+          "score": 39.0,
+          "source_kind": "visible",
+          "source_rank": 30,
+          "confidence": 0.7,
+          "sources": 2,
+          "source_url": "https://www.maracanabarbers.com/privacy.html",
+          "evidence": "visible page text"
+        }
+      ],
+      "note": "all values may be true; primary is a scored suggestion, never auto-resolved"
+    },
+    "identity.phone": {
+      "primary_suggested": "+14076687332",
+      "status": "single-value",
+      "candidates": [
+        {
+          "value": "+14076687332",
+          "score": 51.2,
+          "source_kind": "schema",
+          "source_rank": 40,
+          "confidence": 0.92,
+          "sources": 2,
+          "source_url": "https://www.maracanabarbers.com/en/",
+          "evidence": "JSON-LD telephone"
+        }
+      ],
+      "note": "all values may be true; primary is a scored suggestion, never auto-resolved"
+    }
+  },
+  "nulls": [
+    "offers.items",
+    "policies.allergen",
+    "doors.booking",
+    "doors.ordering"
+  ],
+  "owner_questions": [
+    "offers.items not found in public sources \u2014 owner to supply or confirm null.",
+    "policies.allergen not found in public sources \u2014 owner to supply or confirm null.",
+    "doors.booking not found in public sources \u2014 owner to supply or confirm null.",
+    "doors.ordering not found in public sources \u2014 owner to supply or confirm null."
+  ],
+  "gate": {
+    "gate_passed": true,
+    "pages_crawled": 10,
+    "sitemap_urls_found": 5,
+    "internal_links_discovered": 10,
+    "raw_claims": 319,
+    "merged_claims": 198,
+    "deduped": 124,
+    "coverage_pct": 61.8,
+    "conflicts": 0,
+    "critical_nulls": 4,
+    "warnings": [
+      "4 critical fields null after full gather"
+    ]
+  },
+  "quality": {
+    "score": 80.6,
+    "grade": "B",
+    "weights": {
+      "completeness": 0.35,
+      "evidence": 0.3,
+      "conflict": 0.15,
+      "freshness": 0.2
+    },
+    "completeness": 59.3,
+    "evidence": 82.9,
+    "conflict": 100.0,
+    "freshness": 100.0,
+    "detail": {
+      "core_coverage_pct": 61.8,
+      "critical_filled": "5/9",
+      "critical_nulls": [
+        "offers.items",
+        "policies.allergen",
+        "doors.booking",
+        "doors.ordering"
+      ],
+      "claims": 198,
+      "claims_with_evidence_pct": 100.0,
+      "multi_source_pct": 17.2,
+      "avg_source_rank": 27.9,
+      "avg_confidence": 0.695,
+      "taxonomy": {
+        "category": "beauty/barber",
+        "basis": "schema",
+        "score": 246.6,
+        "runner_up": {
+          "category": "beauty/salon",
+          "score": 107.2
+        },
+        "margin": 0.565,
+        "top_scores": [
+          {
+            "category": "beauty/barber",
+            "score": 246.6
+          },
+          {
+            "category": "beauty/salon",
+            "score": 107.2
+          },
+          {
+            "category": "health/clinic",
+            "score": 13.4
+          }
+        ],
+        "needs_owner_confirm": false
+      },
+      "taxonomy_confidence": 0.891,
+      "taxonomy_margin": 0.565,
+      "conflicts": 0,
+      "stale_claims": 0,
+      "enrichment_fields": 11,
+      "enrichment_tracked": 24
+    },
+    "note": "draft score = what the scrape proved; owner confirm is the truth gate, quality is the triage signal"
+  }
+}

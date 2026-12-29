@@ -1,0 +1,68 @@
+{
+  "fictional": true,
+  "checks": [
+    {
+      "check": "allergen null refused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "menu grounded in CARD",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "unknown fact null",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "anonymous cart_id",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "paused item rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "off-menu item rejected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "below-minimum quote blocked",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "checkout blocked below minimum",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "quote math",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "secure checkout link, no payment in chat",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "status transitions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "unknown cart error",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "passed": 12,
+  "total": 12,
+  "all_pass": true
+}

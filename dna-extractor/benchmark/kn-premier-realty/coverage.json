@@ -1,0 +1,466 @@
+{
+  "coverage": {
+    "enrichment": {
+      "fields_present": [
+        "visual.favicon",
+        "visual.image_alt",
+        "accessibility.signals",
+        "doors.social_profile",
+        "site.robots",
+        "site.sitemap"
+      ],
+      "present": 6,
+      "tracked": 24,
+      "claims": 131
+    },
+    "layers": {
+      "identity": {
+        "expected": 9,
+        "filled": 4,
+        "null": 5,
+        "conflict": 0,
+        "fields": {
+          "identity.name": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "identity.title": {
+            "status": "filled",
+            "claims": 11,
+            "sources": 11
+          },
+          "identity.description": {
+            "status": "filled",
+            "claims": 11,
+            "sources": 11
+          },
+          "identity.language": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 11
+          },
+          "identity.schema_type": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "identity.phone": {
+            "status": "filled",
+            "claims": 4,
+            "sources": 11
+          },
+          "identity.email": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "identity.address": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "identity.hours": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "brand": {
+        "expected": 2,
+        "filled": 2,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "brand.headings": {
+            "status": "filled",
+            "claims": 177,
+            "sources": 11
+          },
+          "brand.text_sample": {
+            "status": "filled",
+            "claims": 11,
+            "sources": 11
+          }
+        }
+      },
+      "voice": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "voice.tone": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      },
+      "visual": {
+        "expected": 6,
+        "filled": 3,
+        "null": 3,
+        "conflict": 0,
+        "fields": {
+          "visual.og_image": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "visual.theme_color": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "visual.icon": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 11
+          },
+          "visual.logo": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "visual.logo_candidate": {
+            "status": "filled",
+            "claims": 2,
+            "sources": 11
+          },
+          "visual.palette_candidate": {
+            "status": "filled",
+            "claims": 15,
+            "sources": 11
+          }
+        }
+      },
+      "sonic": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "sonic.identity": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "offers": {
+        "expected": 2,
+        "filled": 0,
+        "null": 2,
+        "conflict": 0,
+        "fields": {
+          "offers.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "offers.price_range": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "services": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "services.items": {
+            "status": "filled",
+            "claims": 2,
+            "sources": 2
+          }
+        }
+      },
+      "people": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "people.team": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "policies": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "policies.allergen": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "competitors": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "competitors.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "personas": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "personas.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "swot": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "swot.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "proof": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "proof.aggregate_rating": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "doors": {
+        "expected": 5,
+        "filled": 2,
+        "null": 3,
+        "conflict": 0,
+        "fields": {
+          "doors.website": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 11
+          },
+          "doors.social": {
+            "status": "filled",
+            "claims": 5,
+            "sources": 11
+          },
+          "doors.menu": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "doors.ordering": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "doors.booking": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "taxonomy": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "taxonomy.category": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      }
+    },
+    "totals": {
+      "expected": 34,
+      "filled": 14,
+      "null": 20,
+      "conflict": 0,
+      "coverage_pct": 41.2
+    }
+  },
+  "gate": {
+    "gate_passed": true,
+    "pages_crawled": 11,
+    "sitemap_urls_found": 0,
+    "internal_links_discovered": 23,
+    "raw_claims": 697,
+    "merged_claims": 374,
+    "deduped": 327,
+    "coverage_pct": 41.2,
+    "conflicts": 0,
+    "critical_nulls": 8,
+    "warnings": [
+      "page cap 12 reached with 11 URLs still queued \u2014 raise --max-pages to gather more",
+      "8 critical fields null after full gather"
+    ]
+  },
+  "crawl": {
+    "seed": "https://www.knpremier.com/",
+    "pages_crawled": 11,
+    "pages": [
+      {
+        "url": "https://www.knpremier.com/",
+        "depth": 0,
+        "via": "seed",
+        "claims": 104,
+        "links": 182,
+        "seconds": 1.078
+      },
+      {
+        "url": "https://www.knpremier.com/property-management",
+        "depth": 1,
+        "via": "internal-link",
+        "claims": 58,
+        "links": 52,
+        "seconds": 1.892
+      },
+      {
+        "url": "https://www.knpremier.com/kn-premier-media",
+        "depth": 1,
+        "via": "internal-link",
+        "claims": 57,
+        "links": 28,
+        "seconds": 1.683
+      },
+      {
+        "url": "https://www.knpremier.com/orlando-luxury-home",
+        "depth": 1,
+        "via": "internal-link",
+        "claims": 40,
+        "links": 37,
+        "seconds": 1.556
+      },
+      {
+        "url": "https://www.knpremier.com/brand-new-construction",
+        "depth": 1,
+        "via": "internal-link",
+        "claims": 51,
+        "links": 36,
+        "seconds": 1.439
+      },
+      {
+        "url": "https://www.knpremier.com/shoshone",
+        "depth": 1,
+        "via": "internal-link",
+        "claims": 71,
+        "links": 33,
+        "seconds": 1.585
+      },
+      {
+        "url": "https://www.knpremier.com/hatteras",
+        "depth": 1,
+        "via": "internal-link",
+        "claims": 73,
+        "links": 33,
+        "seconds": 1.705
+      },
+      {
+        "url": "https://www.knpremier.com/orange-blossom-land",
+        "depth": 1,
+        "via": "internal-link",
+        "claims": 52,
+        "links": 27,
+        "seconds": 1.491
+      },
+      {
+        "url": "https://www.knpremier.com/verdi",
+        "depth": 1,
+        "via": "internal-link",
+        "claims": 59,
+        "links": 31,
+        "seconds": 1.43
+      },
+      {
+        "url": "https://www.knpremier.com/carrier-dr",
+        "depth": 1,
+        "via": "internal-link",
+        "claims": 62,
+        "links": 30,
+        "seconds": 1.662
+      },
+      {
+        "url": "https://www.knpremier.com/indian-wells",
+        "depth": 1,
+        "via": "internal-link",
+        "claims": 68,
+        "links": 29,
+        "seconds": 1.587
+      }
+    ],
+    "sitemap_docs": [],
+    "sitemap_urls_found": 0,
+    "sitemap_errors": [
+      {
+        "url": "https://www.knpremier.com/sitemap.xml",
+        "error": "not-a-sitemap"
+      },
+      {
+        "url": "https://www.knpremier.com/sitemap_index.xml",
+        "error": "not-a-sitemap"
+      }
+    ],
+    "internal_links_discovered": 23,
+    "queue_remaining": 11,
+    "cap_reached": true,
+    "max_pages": 12,
+    "max_depth": 2,
+    "polite_delay_seconds": 0.2,
+    "errors": [
+      {
+        "url": "https://www.knpremier.com/cdn-cgi/l/email-protection#65360017000b04250e0b151700080c00174b060a08",
+        "error": "HTTPError",
+        "via": "internal-link"
+      }
+    ],
+    "skipped": [],
+    "enrichment": {
+      "enrichment_fetched": [
+        "https://www.knpremier.com/llms.txt"
+      ],
+      "enrichment_errors": [
+        {
+          "url": "https://www.knpremier.com/llms.txt",
+          "error": "llms.txt absent/not-text"
+        }
+      ],
+      "enrichment_claims": 2
+    },
+    "raw_claims": 697,
+    "gather_seconds": 23.734
+  }
+}

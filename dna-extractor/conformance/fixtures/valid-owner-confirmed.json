@@ -1,0 +1,174 @@
+{
+  "name": "valid-owner-confirmed",
+  "expected": {
+    "valid": true,
+    "level": 2
+  },
+  "doc": {
+    "url": "https://example.com/",
+    "claims": [
+      {
+        "field": "identity.name",
+        "value": "Fixture Co",
+        "source_url": "https://example.com/",
+        "fetched_at": "2026-12-25T00:00:00+00:00",
+        "extractor": "fixture",
+        "extractor_version": "0.9.0",
+        "evidence": "fixture",
+        "confidence": 1.0,
+        "status": "owner-confirmed",
+        "source_kind": "owner",
+        "source_rank": 100,
+        "sources": [
+          "https://example.com/"
+        ]
+      },
+      {
+        "field": "identity.phone",
+        "value": "+1 555 0100",
+        "source_url": "https://example.com/",
+        "fetched_at": "2026-12-25T00:00:00+00:00",
+        "extractor": "fixture",
+        "extractor_version": "0.9.0",
+        "evidence": "fixture",
+        "confidence": 1.0,
+        "status": "owner-confirmed",
+        "source_kind": "owner",
+        "source_rank": 100,
+        "sources": [
+          "https://example.com/"
+        ]
+      },
+      {
+        "field": "identity.email",
+        "value": "hi@example.com",
+        "source_url": "https://example.com/",
+        "fetched_at": "2026-12-25T00:00:00+00:00",
+        "extractor": "fixture",
+        "extractor_version": "0.9.0",
+        "evidence": "fixture",
+        "confidence": 1.0,
+        "status": "owner-confirmed",
+        "source_kind": "owner",
+        "source_rank": 100,
+        "sources": [
+          "https://example.com/"
+        ]
+      },
+      {
+        "field": "identity.address",
+        "value": "1 Main St",
+        "source_url": "https://example.com/",
+        "fetched_at": "2026-12-25T00:00:00+00:00",
+        "extractor": "fixture",
+        "extractor_version": "0.9.0",
+        "evidence": "fixture",
+        "confidence": 1.0,
+        "status": "owner-confirmed",
+        "source_kind": "owner",
+        "source_rank": 100,
+        "sources": [
+          "https://example.com/"
+        ]
+      },
+      {
+        "field": "identity.hours",
+        "value": "Mon-Fri 9-5",
+        "source_url": "https://example.com/",
+        "fetched_at": "2026-12-25T00:00:00+00:00",
+        "extractor": "fixture",
+        "extractor_version": "0.9.0",
+        "evidence": "fixture",
+        "confidence": 1.0,
+        "status": "owner-confirmed",
+        "source_kind": "owner",
+        "source_rank": 100,
+        "sources": [
+          "https://example.com/"
+        ]
+      },
+      {
+        "field": "offers.items",
+        "value": [
+          {
+            "name": "Widget",
+            "price": 10
+          }
+        ],
+        "source_url": "https://example.com/",
+        "fetched_at": "2026-12-25T00:00:00+00:00",
+        "extractor": "fixture",
+        "extractor_version": "0.9.0",
+        "evidence": "fixture",
+        "confidence": 1.0,
+        "status": "owner-confirmed",
+        "source_kind": "owner",
+        "source_rank": 100,
+        "sources": [
+          "https://example.com/"
+        ]
+      },
+      {
+        "field": "policies.allergen",
+        "value": "ask staff",
+        "source_url": "https://example.com/",
+        "fetched_at": "2026-12-25T00:00:00+00:00",
+        "extractor": "fixture",
+        "extractor_version": "0.9.0",
+        "evidence": "fixture",
+        "confidence": 1.0,
+        "status": "owner-confirmed",
+        "source_kind": "owner",
+        "source_rank": 100,
+        "sources": [
+          "https://example.com/"
+        ]
+      },
+      {
+        "field": "doors.booking",
+        "value": "https://example.com/book",
+        "source_url": "https://example.com/",
+        "fetched_at": "2026-12-25T00:00:00+00:00",
+        "extractor": "fixture",
+        "extractor_version": "0.9.0",
+        "evidence": "fixture",
+        "confidence": 1.0,
+        "status": "owner-confirmed",
+        "source_kind": "owner",
+        "source_rank": 100,
+        "sources": [
+          "https://example.com/"
+        ]
+      },
+      {
+        "field": "doors.ordering",
+        "value": "https://example.com/order",
+        "source_url": "https://example.com/",
+        "fetched_at": "2026-12-25T00:00:00+00:00",
+        "extractor": "fixture",
+        "extractor_version": "0.9.0",
+        "evidence": "fixture",
+        "confidence": 1.0,
+        "status": "owner-confirmed",
+        "source_kind": "owner",
+        "source_rank": 100,
+        "sources": [
+          "https://example.com/"
+        ]
+      }
+    ],
+    "conflicts": [],
+    "nulls": [],
+    "owner_questions": [],
+    "status": "owner-confirmed",
+    "record_hash": "sha256:9f3a2eea35604536416904a3430b2e5a54550b97398633abae71071753fe46ae"
+  },
+  "frontmatter": {
+    "format": "business-card/0.1",
+    "id": "fixture-card",
+    "version": "1",
+    "status": "owner-confirmed",
+    "record_hash": "sha256:9f3a2eea35604536416904a3430b2e5a54550b97398633abae71071753fe46ae",
+    "previous_hash": "null"
+  }
+}

@@ -1,0 +1,4 @@
+# Repo List A — prepared, NOT pushed (2026-12-22)
+Local ~/workspace/helixmain: no git remote, untracked LICENSE/docs/site, HEAD 41729d5. Push auth exists generally but HEAD reconcile impossible locally (no remote, mixed untracked) → no push, no edits to repos this run.
+List A when remote reconciled: retitle READMEs NostLink (formerly HelixMain), stack table card-protocol→helixmain→sid→helix-agent/agent-voice/mesh-voice/Agent-Mesh, fix mesh-voice description, helixmain REPOS.md add sid/helix-agent/mesh-voice/Agent-Mesh, document /directory (Hugo, POST /api/directory/chat, host-only card.json), homepage https://nostlink.oss-weekly-discovery-20261004.workers.dev interim.
+Owner decisions List B unchanged: licenses (helixmain/helix-agent/mesh-voice none, agent-voice private-in-public), Agent-Mesh GPL provenance, renames, directory GET API/SID refs, domain.

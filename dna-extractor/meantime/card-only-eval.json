@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "totals": {
+    "cases": 99,
+    "passed": 99
+  },
+  "per_card": {
+    "collette": {
+      "cases": 17,
+      "passed": 17,
+      "failed": []
+    },
+    "kn-premier-realty": {
+      "cases": 19,
+      "passed": 19,
+      "failed": []
+    },
+    "maracana-barbers": {
+      "cases": 15,
+      "passed": 15,
+      "failed": []
+    },
+    "marios-pizza-orlando": {
+      "cases": 13,
+      "passed": 13,
+      "failed": []
+    },
+    "nostlink": {
+      "cases": 19,
+      "passed": 19,
+      "failed": []
+    },
+    "orlando-museum-of-art": {
+      "cases": 16,
+      "passed": 16,
+      "failed": []
+    }
+  },
+  "disclosure": "AI agent answering only from a draft CARD (untrusted until owner confirms); unknown facts stay null."
+}
