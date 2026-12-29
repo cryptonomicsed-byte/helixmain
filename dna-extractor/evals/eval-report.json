@@ -1,0 +1,103 @@
+{
+  "passed": true,
+  "fixtures": [
+    {
+      "fixture": "conflict",
+      "passed": true,
+      "checks": {
+        "conflicts_surfaced": true,
+        "primary_picks_surfaced": true,
+        "no_false_conflicts": true,
+        "nulls_honest": true,
+        "semantic_evidence_verbatim": true,
+        "semantic_fields": true,
+        "critical_precision": true
+      },
+      "conflicts": [
+        "identity.name"
+      ],
+      "nulls": [
+        "identity.email",
+        "identity.address",
+        "offers.items",
+        "policies.allergen",
+        "doors.booking",
+        "doors.ordering"
+      ],
+      "semantic_claims": 8,
+      "precision": {
+        "identity.hours": {
+          "want": "Mo-Fr 11:00-22:00",
+          "got": [
+            "Mo-Fr 11:00-22:00"
+          ],
+          "ok": true
+        }
+      }
+    },
+    {
+      "fixture": "nulls",
+      "passed": true,
+      "checks": {
+        "conflicts_surfaced": true,
+        "primary_picks_surfaced": true,
+        "no_false_conflicts": true,
+        "nulls_honest": true,
+        "semantic_evidence_verbatim": true,
+        "semantic_fields": true,
+        "critical_precision": true
+      },
+      "conflicts": [],
+      "nulls": [
+        "identity.name",
+        "identity.phone",
+        "identity.email",
+        "identity.address",
+        "identity.hours",
+        "offers.items",
+        "policies.allergen",
+        "doors.booking",
+        "doors.ordering"
+      ],
+      "semantic_claims": 0,
+      "precision": {}
+    },
+    {
+      "fixture": "precision",
+      "passed": true,
+      "checks": {
+        "conflicts_surfaced": true,
+        "primary_picks_surfaced": true,
+        "no_false_conflicts": true,
+        "nulls_honest": true,
+        "semantic_evidence_verbatim": true,
+        "semantic_fields": true,
+        "critical_precision": true
+      },
+      "conflicts": [],
+      "nulls": [
+        "identity.email",
+        "identity.address",
+        "policies.allergen",
+        "doors.booking"
+      ],
+      "semantic_claims": 1,
+      "precision": {
+        "identity.hours": {
+          "want": "Sa-Su 09:00-23:00",
+          "got": [
+            "Sa-Su 09:00-23:00"
+          ],
+          "ok": true
+        },
+        "identity.phone": {
+          "want": "555-222-3333",
+          "got": [
+            "555-222-3333"
+          ],
+          "ok": true
+        }
+      }
+    }
+  ]
+}

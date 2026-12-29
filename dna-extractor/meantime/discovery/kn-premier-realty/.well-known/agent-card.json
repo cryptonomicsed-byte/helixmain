@@ -1,0 +1,16 @@
+{
+  "draft": true,
+  "published": false,
+  "name": "105 Verdi St, Davenport \u2014 Charming 3-Bedroom Single-Family Home \u00b7 KN Premier Realty",
+  "description": "105 Verdi St, Davenport, FL 33896 \u2014 a charming 3-bedroom, 2-bath single-family home, newly listed for sale by KN Premier Realty. 2,172 sq ft, built 2006, with an open floor plan, spacious primary suite, two-car garage, and a corner lot with a spacious fenced backyard, near I-4, ChampionsGate and Orlando attractions. Listed for sale at $375,000 \u2014 call (407) 668-8888 to tour. Bilingual Chinese\u2013English service.",
+  "url": "https://www.knpremier.com/",
+  "capabilities": [
+    "doors.social",
+    "doors.website"
+  ],
+  "skills": [
+    "food/restaurant"
+  ],
+  "card": ".well-known/card.json",
+  "disclosure": "AI agent answering only from a draft CARD (untrusted until owner confirms); unknown facts stay null."
+}

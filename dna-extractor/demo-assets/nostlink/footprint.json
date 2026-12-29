@@ -1,0 +1,41 @@
+{
+  "status": "drafts-evidence-only-not-posted",
+  "name": "NostLink \u2014 AI integration for travel businesses",
+  "category": "travel/agency",
+  "drafts": [
+    {
+      "kind": "intro_post",
+      "text": "NostLink \u2014 AI integration for travel businesses \u2014 NostLink provides AI integration for travel businesses. QR, chat, phone, and social agents \u2014 grounded in the owner-confirmed business card, never inventing.",
+      "evidence": [
+        "identity.name",
+        "identity.description"
+      ]
+    },
+    {
+      "kind": "review_request_draft",
+      "text": "Visited NostLink \u2014 AI integration for travel businesses recently? A review helps neighbors find us. Thank you!",
+      "evidence": [
+        "identity.name"
+      ],
+      "note": "draft only; send only to consenting customers, no incentives"
+    },
+    {
+      "kind": "gbp_post_draft",
+      "text": "NostLink \u2014 AI integration for travel businesses: NostLink provides AI integration for travel businesses. QR, chat, phone, and social agents \u2014 grounded in the owner-confirmed business card, never inventing.",
+      "evidence": [
+        "identity.name",
+        "identity.description"
+      ]
+    }
+  ],
+  "nulls_not_invented": [
+    "identity.name",
+    "identity.phone",
+    "identity.address",
+    "identity.hours",
+    "offers.items",
+    "policies.allergen",
+    "doors.booking",
+    "doors.ordering"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "format": "business-card/0.1",
+  "version": 1,
+  "status": "draft",
+  "fictional": true,
+  "record_hash": "b848faf8f02d337ad0b3a1ba0624917f514e0cbd894b9e628a07008cdf73b24c",
+  "claims": [
+    {
+      "field": "identity.name",
+      "value": "Demo Slice Co. (FICTIONAL)",
+      "status": "draft",
+      "confidence": 1.0,
+      "evidence": "demo fixture"
+    },
+    {
+      "field": "taxonomy.category",
+      "value": {
+        "category": "food/restaurant/pizza"
+      },
+      "status": "draft",
+      "confidence": 1.0,
+      "evidence": "demo fixture"
+    },
+    {
+      "field": "offers.items",
+      "value": [
+        {
+          "name": "Margherita Pizza",
+          "price": 14.99,
+          "paused": false
+        },
+        {
+          "name": "Pepperoni Pizza",
+          "price": 16.99,
+          "paused": false
+        },
+        {
+          "name": "Veggie Pizza",
+          "price": 15.99,
+          "paused": false
+        },
+        {
+          "name": "Garlic Knots",
+          "price": 6.99,
+          "paused": false
+        },
+        {
+          "name": "Seasonal Special Pizza",
+          "price": 18.99,
+          "paused": true
+        }
+      ],
+      "status": "draft",
+      "confidence": 1.0,
+      "evidence": "demo fixture menu"
+    },
+    {
+      "field": "policies.allergen",
+      "value": null,
+      "status": "null",
+      "confidence": 0.0,
+      "evidence": "not provided; stays null"
+    },
+    {
+      "field": "doors.ordering",
+      "value": "mock-voicebit-mcp",
+      "status": "draft",
+      "confidence": 1.0,
+      "evidence": "demo fixture"
+    }
+  ],
+  "rules": {
+    "min_order": 12.0,
+    "advance_notice_min": 25,
+    "allergen_policy": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "draft": true,
+  "published": false,
+  "format": "business-card/0.1",
+  "status": "draft",
+  "record_hash": "sha256:1688ebd1b57e17218b2cd5a40b704f3bc066373e2cf6f773fec9d23bc1d049fa",
+  "name": "Orlando Museum of Art",
+  "description": "The Orlando Museum of Art is a leading cultural institution in Florida, showcasing compelling exhibitions, public programs, and community outreach to inspire creativity and intellectual curiosity.",
+  "url": "https://omart.org/visit/tickets/",
+  "taxonomy": "travel/agency",
+  "doors": {
+    "doors.social": "https://twitter.com/omaorlando",
+    "doors.website": "https://omart.org/"
+  },
+  "nulls": [
+    "offers.items",
+    "policies.allergen",
+    "doors.booking",
+    "doors.ordering"
+  ],
+  "conflicts": [
+    "identity.phone",
+    "identity.email"
+  ],
+  "disclosure": "AI agent answering only from a draft CARD (untrusted until owner confirms); unknown facts stay null."
+}

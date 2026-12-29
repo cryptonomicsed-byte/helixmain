@@ -1,0 +1,16 @@
+{
+  "draft": true,
+  "published": false,
+  "name": "Maracana Barbers",
+  "description": "Barber\u00eda premium en Kissimmee, Florida. Cortes, fades, barba y reservas en l\u00ednea en Maracana Barbers, 101 W Cypress St.",
+  "url": "https://www.maracanabarbers.com/en/",
+  "capabilities": [
+    "doors.social",
+    "doors.website"
+  ],
+  "skills": [
+    "travel/lodging"
+  ],
+  "card": ".well-known/card.json",
+  "disclosure": "AI agent answering only from a draft CARD (untrusted until owner confirms); unknown facts stay null."
+}

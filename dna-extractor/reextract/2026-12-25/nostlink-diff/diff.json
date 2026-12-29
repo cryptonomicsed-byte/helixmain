@@ -1,0 +1,25 @@
+{
+  "old_hash": "sha256:5d07b9215c49f87359ea74877c76a6425e0b146849ddb8b96cbec88d00621d82",
+  "new_hash": "sha256:741604899259b3ff8e6301d1d8ff71e1b4c8ad5697af80337b25976aa45f584f",
+  "added": [],
+  "removed": [],
+  "changed": [],
+  "nulls_added": [],
+  "nulls_resolved": [],
+  "conflicts_old": 0,
+  "conflicts_new": 0,
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "changed": 0,
+    "high_severity": 0
+  },
+  "url": "https://helixmain.duckdns.org/",
+  "old_content_hash": "sha256:a7fc1c09e2f05ecce39c3f26d1d3695ccfed95a7174c044dfe276bc4bbb13a7b",
+  "new_content_hash": "sha256:a7fc1c09e2f05ecce39c3f26d1d3695ccfed95a7174c044dfe276bc4bbb13a7b",
+  "content_identical": true,
+  "record_hash_changed": true,
+  "old_claims": 43,
+  "new_claims": 43,
+  "note": "record_hash includes fetched_at/extractor_version and churns per run; content_hash is the change signal."
+}

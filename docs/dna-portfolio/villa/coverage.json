@@ -1,0 +1,391 @@
+{
+  "coverage": {
+    "enrichment": {
+      "fields_present": [
+        "identity.og_title",
+        "identity.og_description",
+        "identity.og_type",
+        "visual.image_alt",
+        "accessibility.signals",
+        "documents.items",
+        "documents.text_sample",
+        "site.robots",
+        "site.sitemap"
+      ],
+      "present": 9,
+      "tracked": 24,
+      "claims": 29
+    },
+    "layers": {
+      "identity": {
+        "expected": 9,
+        "filled": 4,
+        "null": 5,
+        "conflict": 0,
+        "fields": {
+          "identity.name": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "identity.title": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          },
+          "identity.description": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          },
+          "identity.language": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          },
+          "identity.schema_type": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "identity.phone": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "identity.email": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          },
+          "identity.address": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "identity.hours": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "brand": {
+        "expected": 2,
+        "filled": 2,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "brand.headings": {
+            "status": "filled",
+            "claims": 45,
+            "sources": 2
+          },
+          "brand.text_sample": {
+            "status": "filled",
+            "claims": 2,
+            "sources": 2
+          }
+        }
+      },
+      "voice": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "voice.tone": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      },
+      "visual": {
+        "expected": 6,
+        "filled": 1,
+        "null": 5,
+        "conflict": 0,
+        "fields": {
+          "visual.og_image": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "visual.theme_color": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "visual.icon": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "visual.logo": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "visual.logo_candidate": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          },
+          "visual.palette_candidate": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "sonic": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "sonic.identity": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "offers": {
+        "expected": 2,
+        "filled": 0,
+        "null": 2,
+        "conflict": 0,
+        "fields": {
+          "offers.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "offers.price_range": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "services": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "services.items": {
+            "status": "filled",
+            "claims": 2,
+            "sources": 1
+          }
+        }
+      },
+      "people": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "people.team": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "policies": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "policies.allergen": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "competitors": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "competitors.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "personas": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "personas.items": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      },
+      "swot": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "swot.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "proof": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "proof.aggregate_rating": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "doors": {
+        "expected": 5,
+        "filled": 3,
+        "null": 2,
+        "conflict": 0,
+        "fields": {
+          "doors.website": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          },
+          "doors.social": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "doors.menu": {
+            "status": "filled",
+            "claims": 2,
+            "sources": 1
+          },
+          "doors.ordering": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "doors.booking": {
+            "status": "filled",
+            "claims": 2,
+            "sources": 1
+          }
+        }
+      },
+      "taxonomy": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "taxonomy.category": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      }
+    },
+    "totals": {
+      "expected": 34,
+      "filled": 14,
+      "null": 20,
+      "conflict": 0,
+      "coverage_pct": 41.2
+    }
+  },
+  "gate": {
+    "gate_passed": true,
+    "pages_crawled": 2,
+    "sitemap_urls_found": 0,
+    "internal_links_discovered": 2,
+    "raw_claims": 94,
+    "merged_claims": 91,
+    "deduped": 8,
+    "coverage_pct": 41.2,
+    "conflicts": 0,
+    "critical_nulls": 7,
+    "warnings": [
+      "7 critical fields null after full gather"
+    ]
+  },
+  "crawl": {
+    "seed": "https://www.villacastriota.com",
+    "pages_crawled": 2,
+    "pages": [
+      {
+        "url": "https://www.villacastriota.com",
+        "depth": 0,
+        "via": "seed",
+        "claims": 61,
+        "links": 18,
+        "seconds": 0.973
+      },
+      {
+        "url": "https://www.villacastriota.com/privacy-policy",
+        "depth": 1,
+        "via": "internal-link",
+        "claims": 29,
+        "links": 6,
+        "seconds": 0.903
+      }
+    ],
+    "sitemap_docs": [],
+    "sitemap_urls_found": 0,
+    "sitemap_errors": [
+      {
+        "url": "https://www.villacastriota.com/sitemap.xml",
+        "error": "HTTPError"
+      },
+      {
+        "url": "https://www.villacastriota.com/sitemap_index.xml",
+        "error": "HTTPError"
+      }
+    ],
+    "internal_links_discovered": 2,
+    "queue_remaining": 0,
+    "cap_reached": false,
+    "max_pages": 8,
+    "max_depth": 2,
+    "polite_delay_seconds": 0.2,
+    "errors": [],
+    "skipped": [],
+    "enrichment": {
+      "enrichment_fetched": [
+        "https://www.villacastriota.com/menu-villa-castriota.pdf",
+        "https://www.villacastriota.com/drinks-menu-villa-castriota.pdf"
+      ],
+      "enrichment_errors": [
+        {
+          "url": "https://www.villacastriota.com/llms.txt",
+          "error": "HTTPError"
+        }
+      ],
+      "enrichment_claims": 4
+    },
+    "raw_claims": 94,
+    "gather_seconds": 13.543
+  }
+}

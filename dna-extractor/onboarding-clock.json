@@ -1,0 +1,59 @@
+[
+  {
+    "sample": "big-apple-pizza",
+    "url": "https://www.bigapplepizzalivermore.com/sites/livermores-big-apple-pizza/index.html",
+    "total_seconds": 6.674,
+    "stages": {
+      "gather": 6.654,
+      "semantic": 0.014,
+      "merge_fuse_coverage": 0.0,
+      "emit": 0.006
+    },
+    "pages_crawled": 5,
+    "merged_claims": 177,
+    "claims_per_second": 26.5,
+    "coverage_pct": 73.5,
+    "filled": 25,
+    "expected": 34,
+    "critical_nulls": [
+      "policies.allergen",
+      "doors.booking",
+      "doors.ordering"
+    ],
+    "conflicts": 0,
+    "owner_questions": 3,
+    "version": 1,
+    "status": "draft"
+  },
+  {
+    "sample": "helixmain",
+    "url": "https://helixmain.duckdns.org/",
+    "total_seconds": 5.302,
+    "stages": {
+      "gather": 5.292,
+      "semantic": 0.009,
+      "merge_fuse_coverage": 0.0,
+      "emit": 0.001
+    },
+    "pages_crawled": 2,
+    "merged_claims": 43,
+    "claims_per_second": 8.1,
+    "coverage_pct": 44.1,
+    "filled": 15,
+    "expected": 34,
+    "critical_nulls": [
+      "identity.name",
+      "identity.phone",
+      "identity.address",
+      "identity.hours",
+      "offers.items",
+      "policies.allergen",
+      "doors.booking",
+      "doors.ordering"
+    ],
+    "conflicts": 0,
+    "owner_questions": 8,
+    "version": 1,
+    "status": "draft"
+  }
+]

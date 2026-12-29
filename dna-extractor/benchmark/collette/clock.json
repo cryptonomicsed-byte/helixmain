@@ -1,0 +1,10 @@
+{
+  "stages": {
+    "gather": 35.562,
+    "semantic": 0.056,
+    "merge_fuse_coverage": 0.0,
+    "emit": 0.033
+  },
+  "total_seconds": 35.651,
+  "url": "https://www.gocollette.com/en-us/travel-campaigns/small-group-explorations"
+}

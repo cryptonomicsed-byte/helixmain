@@ -1,0 +1,468 @@
+{
+  "coverage": {
+    "enrichment": {
+      "fields_present": [
+        "identity.og_title",
+        "identity.og_description",
+        "identity.og_type",
+        "identity.locale",
+        "identity.founded",
+        "visual.favicon",
+        "visual.image_alt",
+        "accessibility.signals",
+        "documents.text_sample",
+        "doors.social_profile",
+        "brand.llms_txt",
+        "site.robots",
+        "site.sitemap"
+      ],
+      "present": 13,
+      "tracked": 24,
+      "claims": 176
+    },
+    "layers": {
+      "identity": {
+        "expected": 9,
+        "filled": 9,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "identity.name": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 3
+          },
+          "identity.title": {
+            "status": "filled",
+            "claims": 12,
+            "sources": 12
+          },
+          "identity.description": {
+            "status": "filled",
+            "claims": 12,
+            "sources": 12
+          },
+          "identity.language": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 12
+          },
+          "identity.schema_type": {
+            "status": "filled",
+            "claims": 14,
+            "sources": 8
+          },
+          "identity.phone": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 12
+          },
+          "identity.email": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 12
+          },
+          "identity.address": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          },
+          "identity.hours": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      },
+      "brand": {
+        "expected": 2,
+        "filled": 2,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "brand.headings": {
+            "status": "filled",
+            "claims": 157,
+            "sources": 12
+          },
+          "brand.text_sample": {
+            "status": "filled",
+            "claims": 12,
+            "sources": 12
+          }
+        }
+      },
+      "voice": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "voice.tone": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      },
+      "visual": {
+        "expected": 6,
+        "filled": 3,
+        "null": 3,
+        "conflict": 0,
+        "fields": {
+          "visual.og_image": {
+            "status": "filled",
+            "claims": 7,
+            "sources": 11
+          },
+          "visual.theme_color": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "visual.icon": {
+            "status": "filled",
+            "claims": 2,
+            "sources": 12
+          },
+          "visual.logo": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "visual.logo_candidate": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 12
+          },
+          "visual.palette_candidate": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "sonic": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "sonic.identity": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "offers": {
+        "expected": 2,
+        "filled": 2,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "offers.items": {
+            "status": "filled",
+            "claims": 33,
+            "sources": 1
+          },
+          "offers.price_range": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      },
+      "services": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "services.items": {
+            "status": "filled",
+            "claims": 2,
+            "sources": 2
+          }
+        }
+      },
+      "people": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "people.team": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "policies": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "policies.allergen": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "competitors": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "competitors.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "personas": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "personas.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "swot": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "swot.items": {
+            "status": "filled",
+            "claims": 2,
+            "sources": 2
+          }
+        }
+      },
+      "proof": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "proof.aggregate_rating": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      },
+      "doors": {
+        "expected": 5,
+        "filled": 4,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "doors.website": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 12
+          },
+          "doors.social": {
+            "status": "filled",
+            "claims": 12,
+            "sources": 12
+          },
+          "doors.menu": {
+            "status": "filled",
+            "claims": 2,
+            "sources": 12
+          },
+          "doors.ordering": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 12
+          },
+          "doors.booking": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "taxonomy": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "taxonomy.category": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      }
+    },
+    "totals": {
+      "expected": 34,
+      "filled": 25,
+      "null": 9,
+      "conflict": 0,
+      "coverage_pct": 73.5
+    }
+  },
+  "gate": {
+    "gate_passed": true,
+    "pages_crawled": 12,
+    "sitemap_urls_found": 55,
+    "internal_links_discovered": 56,
+    "raw_claims": 775,
+    "merged_claims": 456,
+    "deduped": 325,
+    "coverage_pct": 73.5,
+    "conflicts": 0,
+    "critical_nulls": 2,
+    "warnings": [
+      "page cap 12 reached with 44 URLs still queued \u2014 raise --max-pages to gather more",
+      "2 critical fields null after full gather"
+    ]
+  },
+  "crawl": {
+    "seed": "https://mariospizzaorlando.com/",
+    "pages_crawled": 12,
+    "pages": [
+      {
+        "url": "https://mariospizzaorlando.com/",
+        "depth": 0,
+        "via": "seed",
+        "claims": 91,
+        "links": 102,
+        "seconds": 1.018
+      },
+      {
+        "url": "https://mariospizzaorlando.com/menu",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 105,
+        "links": 101,
+        "seconds": 1.234
+      },
+      {
+        "url": "https://mariospizzaorlando.com/vegan-menu",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 91,
+        "links": 96,
+        "seconds": 1.126
+      },
+      {
+        "url": "https://mariospizzaorlando.com/blog/always-ask-about-pizza-specials",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 54,
+        "links": 52,
+        "seconds": 0.929
+      },
+      {
+        "url": "https://mariospizzaorlando.com/contact",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 35,
+        "links": 47,
+        "seconds": 1.461
+      },
+      {
+        "url": "https://mariospizzaorlando.com/about",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 43,
+        "links": 47,
+        "seconds": 1.076
+      },
+      {
+        "url": "https://mariospizzaorlando.com/faq",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 75,
+        "links": 46,
+        "seconds": 0.989
+      },
+      {
+        "url": "https://mariospizzaorlando.com/blog/why-your-restaurant-review-matters",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 53,
+        "links": 52,
+        "seconds": 0.953
+      },
+      {
+        "url": "https://mariospizzaorlando.com/privacy",
+        "depth": 1,
+        "via": "internal-link",
+        "claims": 62,
+        "links": 61,
+        "seconds": 0.958
+      },
+      {
+        "url": "https://mariospizzaorlando.com/gallery",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 74,
+        "links": 96,
+        "seconds": 1.29
+      },
+      {
+        "url": "https://mariospizzaorlando.com/blog",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 36,
+        "links": 44,
+        "seconds": 0.713
+      },
+      {
+        "url": "https://mariospizzaorlando.com/blog/best-pizza-winter-park-fl",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 52,
+        "links": 52,
+        "seconds": 0.869
+      }
+    ],
+    "sitemap_docs": [
+      "https://mariospizzaorlando.com/sitemap.xml"
+    ],
+    "sitemap_urls_found": 55,
+    "sitemap_errors": [
+      {
+        "url": "https://mariospizzaorlando.com/sitemap_index.xml",
+        "error": "HTTPError"
+      }
+    ],
+    "internal_links_discovered": 56,
+    "queue_remaining": 44,
+    "cap_reached": true,
+    "max_pages": 12,
+    "max_depth": 2,
+    "polite_delay_seconds": 0.2,
+    "errors": [],
+    "skipped": [],
+    "enrichment": {
+      "enrichment_fetched": [
+        "https://mariospizzaorlando.com/llms.txt"
+      ],
+      "enrichment_errors": [],
+      "enrichment_claims": 4
+    },
+    "raw_claims": 775,
+    "gather_seconds": 18.553
+  }
+}

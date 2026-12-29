@@ -1,0 +1,4 @@
+# DRAFT from CARD - review before publishing; nothing deployed.
+User-agent: *
+Allow: /
+Sitemap: https://mariospizzaorlando.com/sitemap.xml

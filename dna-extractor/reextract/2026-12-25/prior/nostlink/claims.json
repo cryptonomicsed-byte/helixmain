@@ -1,0 +1,849 @@
+{
+  "url": "https://helixmain.duckdns.org/",
+  "record_hash": "sha256:5d07b9215c49f87359ea74877c76a6425e0b146849ddb8b96cbec88d00621d82",
+  "claims": [
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "AI integration for travel businesses."
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h1",
+        "text": "NostLink"
+      },
+      "source_url": "https://helixmain.duckdns.org/card.html",
+      "fetched_at": "2026-12-25T16:03:54.968886+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h1>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/card.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Agent doors grounded in your card."
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Canonical auto-call link"
+      },
+      "source_url": "https://helixmain.duckdns.org/card.html",
+      "fetched_at": "2026-12-25T16:03:54.968886+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/card.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Confirmed facts"
+      },
+      "source_url": "https://helixmain.duckdns.org/card.html",
+      "fetched_at": "2026-12-25T16:03:54.968886+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/card.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Contact"
+      },
+      "source_url": "https://helixmain.duckdns.org/card.html",
+      "fetched_at": "2026-12-25T16:03:54.968886+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/card.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Grounded agents, one confirmed card."
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Grounding policy"
+      },
+      "source_url": "https://helixmain.duckdns.org/card.html",
+      "fetched_at": "2026-12-25T16:03:54.968886+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/card.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Plans published on the NostLink card."
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Plans"
+      },
+      "source_url": "https://helixmain.duckdns.org/card.html",
+      "fetched_at": "2026-12-25T16:03:54.968886+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/card.html"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h2",
+        "text": "Talk to the NostLink agent."
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h2>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Assistant"
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Chat"
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Customers reach you"
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Fail-closed by design"
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Full"
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Lean"
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Owner-confirmed card"
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Phone"
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Point your camera at the code to open the live auto-call page."
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Public layer only"
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "QR code"
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Social"
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "brand.headings",
+      "value": {
+        "level": "h3",
+        "text": "Voice agent"
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<h3>",
+      "confidence": 0.65,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Skip to content NostLink Home Pricing Email the owner Talk to our agent Public card \u00b7 owner-confirmed business card AI integration for travel businesses Owner-confirmed business card. QR / chat / phone / social agents \u2014 grounded, never inventing. public card card_id dna_nostlink_v1 version 1 status draft Open auto-call page See plans on landing Scan to call the agent Opens the canonical auto-call page with the NostLink npub preset. https://caller.helixmain.duckdns.org/?npub=npub1c3pm7warxh556ljg8lxvylj3gn3lgeransv3w8vk6vwkmp5lcchqczgar9&name=NostLink&auto=1 The live auto-call page starts the m",
+      "source_url": "https://helixmain.duckdns.org/card.html",
+      "fetched_at": "2026-12-25T16:03:54.968886+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/card.html"
+      ]
+    },
+    {
+      "field": "brand.text_sample",
+      "value": "Skip to content NostLink How it works What you get Pricing Contact Card Talk to our agent How it works What you get Pricing Contact Talk to our agent Built on the CARD standard NostLink turns an owner-confirmed business card into QR, chat, phone, and social agents \u2014 grounded, never inventing. Talk to our agent See plans No app needed. Call, chat, or scan a QR code. CARD.md ---\nformat: business-card/0.2\nid: dna_nostlink_v1\nstatus: draft\n---\n# NostLink\n\n## Identity\n- Tagline: AI integration for travel businesses\n- Pitch: Owner-confirmed business card. QR / chat / phone / social agents \u2014 grounded",
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "visible text sample",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "doors.website",
+      "value": "https://helixmain.duckdns.org/",
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "canonical/seed origin",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://helixmain.duckdns.org/",
+        "https://helixmain.duckdns.org/card.html"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "NostLink provides AI integration for travel businesses. QR, chat, phone, and social agents \u2014 grounded in the owner-confirmed business card, never inventing.",
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "identity.description",
+      "value": "NostLink public card: AI integration for travel businesses. Plans, grounding policy, and the live auto-call QR.",
+      "source_url": "https://helixmain.duckdns.org/card.html",
+      "fetched_at": "2026-12-25T16:03:54.968886+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta description",
+      "confidence": 0.75,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://helixmain.duckdns.org/card.html"
+      ]
+    },
+    {
+      "field": "identity.email",
+      "value": "swibe.techgnosis@gmail.com",
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "visible page text",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "visible",
+      "source_rank": 30,
+      "sources": [
+        "https://helixmain.duckdns.org/",
+        "https://helixmain.duckdns.org/card.html"
+      ]
+    },
+    {
+      "field": "identity.language",
+      "value": "en",
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "html lang",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://helixmain.duckdns.org/",
+        "https://helixmain.duckdns.org/card.html"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "NostLink \u2014 AI integration for travel businesses",
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "identity.title",
+      "value": "NostLink \u2014 Public card",
+      "source_url": "https://helixmain.duckdns.org/card.html",
+      "fetched_at": "2026-12-25T16:03:54.968886+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "<title>",
+      "confidence": 0.7,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://helixmain.duckdns.org/card.html"
+      ]
+    },
+    {
+      "field": "personas.items",
+      "value": {
+        "persona": "travel businesses"
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:54.975584+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.1.0",
+      "evidence": "AI integration for travel businesses.",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://helixmain.duckdns.org/",
+        "https://helixmain.duckdns.org/card.html"
+      ]
+    },
+    {
+      "field": "services.items",
+      "value": {
+        "service": "integration"
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:54.975584+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.1.0",
+      "evidence": "AI integration for travel businesses.",
+      "confidence": 0.5,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "swot.items",
+      "value": {
+        "quadrant": "strength",
+        "statement": "Owner-confirmed card"
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:54.975584+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.1.0",
+      "evidence": "Owner-confirmed card",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "swot.items",
+      "value": {
+        "quadrant": "strength",
+        "statement": "e / social agents \u2014 grounded, never inventing. public card card_id dna_nost"
+      },
+      "source_url": "https://helixmain.duckdns.org/card.html",
+      "fetched_at": "2026-12-25T16:03:54.975584+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.1.0",
+      "evidence": "e / social agents \u2014 grounded, never inventing. public card card_id dna_nost",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://helixmain.duckdns.org/card.html"
+      ]
+    },
+    {
+      "field": "taxonomy.category",
+      "value": {
+        "category": "travel/agency",
+        "basis": "keyword"
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:54.975584+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.1.0",
+      "evidence": "AI integration for travel businesses.",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "visual.icon",
+      "value": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%236366f1'/%3E%3Cpath d='M10 9v14M22 9v14M10 16h12' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E",
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "link rel=icon",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    },
+    {
+      "field": "visual.icon",
+      "value": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E6B7A'/%3E%3Cpath d='M10 9v14M22 9v14M10 16h12' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E",
+      "source_url": "https://helixmain.duckdns.org/card.html",
+      "fetched_at": "2026-12-25T16:03:54.968886+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "link rel=icon",
+      "confidence": 0.8,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://helixmain.duckdns.org/card.html"
+      ]
+    },
+    {
+      "field": "visual.palette_candidate",
+      "value": {
+        "color": "#fff",
+        "occurrences": 1
+      },
+      "source_url": "https://helixmain.duckdns.org/card.html",
+      "fetched_at": "2026-12-25T16:03:54.968886+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "CSS hex color",
+      "confidence": 0.6,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://helixmain.duckdns.org/card.html"
+      ]
+    },
+    {
+      "field": "visual.theme_color",
+      "value": "#0B2E35",
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:53.915933+00:00",
+      "extractor": "deterministic-html",
+      "extractor_version": "0.3.0",
+      "evidence": "meta theme-color",
+      "confidence": 0.9,
+      "status": "draft",
+      "source_kind": "meta",
+      "source_rank": 20,
+      "sources": [
+        "https://helixmain.duckdns.org/",
+        "https://helixmain.duckdns.org/card.html"
+      ]
+    },
+    {
+      "field": "voice.tone",
+      "value": {
+        "tones": [
+          "trust/grounded"
+        ],
+        "markers": {
+          "trust/grounded": "Agent doors grounded in your card."
+        }
+      },
+      "source_url": "https://helixmain.duckdns.org/",
+      "fetched_at": "2026-12-25T16:03:54.975584+00:00",
+      "extractor": "semantic-heuristics",
+      "extractor_version": "0.1.0",
+      "evidence": "Agent doors grounded in your card.",
+      "confidence": 0.55,
+      "status": "inferred",
+      "source_kind": "inferred",
+      "source_rank": 5,
+      "sources": [
+        "https://helixmain.duckdns.org/"
+      ]
+    }
+  ],
+  "conflicts": [],
+  "nulls": [
+    "identity.name",
+    "identity.phone",
+    "identity.address",
+    "identity.hours",
+    "offers.items",
+    "policies.allergen",
+    "doors.booking",
+    "doors.ordering"
+  ],
+  "owner_questions": [
+    "identity.name not found in public sources \u2014 owner to supply or confirm null.",
+    "identity.phone not found in public sources \u2014 owner to supply or confirm null.",
+    "identity.address not found in public sources \u2014 owner to supply or confirm null.",
+    "identity.hours not found in public sources \u2014 owner to supply or confirm null.",
+    "offers.items not found in public sources \u2014 owner to supply or confirm null.",
+    "policies.allergen not found in public sources \u2014 owner to supply or confirm null.",
+    "doors.booking not found in public sources \u2014 owner to supply or confirm null.",
+    "doors.ordering not found in public sources \u2014 owner to supply or confirm null."
+  ],
+  "gate": {
+    "gate_passed": true,
+    "pages_crawled": 2,
+    "sitemap_urls_found": 0,
+    "internal_links_discovered": 2,
+    "raw_claims": 41,
+    "merged_claims": 43,
+    "deduped": 9,
+    "coverage_pct": 44.1,
+    "conflicts": 0,
+    "critical_nulls": 8,
+    "warnings": [
+      "8 critical fields null after full gather"
+    ]
+  },
+  "primary_picks": {
+    "identity.email": {
+      "primary_suggested": "swibe.techgnosis@gmail.com",
+      "status": "single-value",
+      "candidates": [
+        {
+          "value": "swibe.techgnosis@gmail.com",
+          "score": 39.0,
+          "source_kind": "visible",
+          "source_rank": 30,
+          "confidence": 0.7,
+          "sources": 2,
+          "source_url": "https://helixmain.duckdns.org/",
+          "evidence": "visible page text"
+        }
+      ],
+      "note": "all values may be true; primary is a scored suggestion, never auto-resolved"
+    }
+  }
+}

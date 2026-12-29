@@ -1,0 +1,26 @@
+{
+  "draft": true,
+  "published": false,
+  "format": "business-card/0.1",
+  "status": "draft",
+  "record_hash": "sha256:5d07b9215c49f87359ea74877c76a6425e0b146849ddb8b96cbec88d00621d82",
+  "name": "NostLink \u2014 AI integration for travel businesses",
+  "description": "NostLink provides AI integration for travel businesses. QR, chat, phone, and social agents \u2014 grounded in the owner-confirmed business card, never inventing.",
+  "url": "https://helixmain.duckdns.org/",
+  "taxonomy": "travel/agency",
+  "doors": {
+    "doors.website": "https://helixmain.duckdns.org/"
+  },
+  "nulls": [
+    "identity.name",
+    "identity.phone",
+    "identity.address",
+    "identity.hours",
+    "offers.items",
+    "policies.allergen",
+    "doors.booking",
+    "doors.ordering"
+  ],
+  "conflicts": [],
+  "disclosure": "AI agent answering only from a draft CARD (untrusted until owner confirms); unknown facts stay null."
+}

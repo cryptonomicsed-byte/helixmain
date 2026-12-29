@@ -1,0 +1,4 @@
+# DRAFT from CARD - review before publishing; nothing deployed.
+User-agent: *
+Allow: /
+Sitemap: https://www.gocollette.com/en-us/travel-campaigns/small-group-explorations/sitemap.xml

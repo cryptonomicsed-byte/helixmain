@@ -1,0 +1,490 @@
+{
+  "coverage": {
+    "enrichment": {
+      "fields_present": [
+        "identity.og_title",
+        "identity.og_description",
+        "identity.og_type",
+        "identity.locale",
+        "identity.language_alternates",
+        "visual.favicon",
+        "visual.image_alt",
+        "accessibility.signals",
+        "doors.social_profile",
+        "site.robots",
+        "site.sitemap"
+      ],
+      "present": 11,
+      "tracked": 24,
+      "claims": 137
+    },
+    "layers": {
+      "identity": {
+        "expected": 9,
+        "filled": 8,
+        "null": 1,
+        "conflict": 1,
+        "fields": {
+          "identity.name": {
+            "status": "conflict",
+            "claims": 5,
+            "sources": 9
+          },
+          "identity.title": {
+            "status": "filled",
+            "claims": 10,
+            "sources": 10
+          },
+          "identity.description": {
+            "status": "filled",
+            "claims": 9,
+            "sources": 9
+          },
+          "identity.language": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 10
+          },
+          "identity.schema_type": {
+            "status": "filled",
+            "claims": 8,
+            "sources": 5
+          },
+          "identity.phone": {
+            "status": "filled",
+            "claims": 7,
+            "sources": 10
+          },
+          "identity.email": {
+            "status": "filled",
+            "claims": 6,
+            "sources": 5
+          },
+          "identity.address": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 3
+          },
+          "identity.hours": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "brand": {
+        "expected": 2,
+        "filled": 2,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "brand.headings": {
+            "status": "filled",
+            "claims": 80,
+            "sources": 10
+          },
+          "brand.text_sample": {
+            "status": "filled",
+            "claims": 10,
+            "sources": 12
+          }
+        }
+      },
+      "voice": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "voice.tone": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      },
+      "visual": {
+        "expected": 6,
+        "filled": 5,
+        "null": 1,
+        "conflict": 1,
+        "fields": {
+          "visual.og_image": {
+            "status": "filled",
+            "claims": 7,
+            "sources": 9
+          },
+          "visual.theme_color": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "visual.icon": {
+            "status": "filled",
+            "claims": 6,
+            "sources": 10
+          },
+          "visual.logo": {
+            "status": "conflict",
+            "claims": 2,
+            "sources": 5
+          },
+          "visual.logo_candidate": {
+            "status": "filled",
+            "claims": 4,
+            "sources": 10
+          },
+          "visual.palette_candidate": {
+            "status": "filled",
+            "claims": 22,
+            "sources": 10
+          }
+        }
+      },
+      "sonic": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "sonic.identity": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "offers": {
+        "expected": 2,
+        "filled": 0,
+        "null": 2,
+        "conflict": 0,
+        "fields": {
+          "offers.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "offers.price_range": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "services": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "services.items": {
+            "status": "filled",
+            "claims": 2,
+            "sources": 2
+          }
+        }
+      },
+      "people": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "people.team": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "policies": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "policies.allergen": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "competitors": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "competitors.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "personas": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "personas.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "swot": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "swot.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "proof": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "proof.aggregate_rating": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "doors": {
+        "expected": 5,
+        "filled": 3,
+        "null": 2,
+        "conflict": 0,
+        "fields": {
+          "doors.website": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 12
+          },
+          "doors.social": {
+            "status": "filled",
+            "claims": 6,
+            "sources": 10
+          },
+          "doors.menu": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "doors.ordering": {
+            "status": "filled",
+            "claims": 3,
+            "sources": 10
+          },
+          "doors.booking": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "taxonomy": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "taxonomy.category": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      }
+    },
+    "totals": {
+      "expected": 34,
+      "filled": 21,
+      "null": 13,
+      "conflict": 2,
+      "coverage_pct": 61.8
+    }
+  },
+  "gate": {
+    "gate_passed": true,
+    "pages_crawled": 12,
+    "sitemap_urls_found": 500,
+    "internal_links_discovered": 642,
+    "raw_claims": 897,
+    "merged_claims": 329,
+    "deduped": 572,
+    "coverage_pct": 61.8,
+    "conflicts": 2,
+    "critical_nulls": 4,
+    "warnings": [
+      "page cap 12 reached with 532 URLs still queued \u2014 raise --max-pages to gather more",
+      "4 critical fields null after full gather",
+      "2 conflicts need owner answers"
+    ]
+  },
+  "crawl": {
+    "seed": "https://www.gocollette.com/en-us/travel-campaigns/small-group-explorations",
+    "pages_crawled": 12,
+    "pages": [
+      {
+        "url": "https://www.gocollette.com/en-us/travel-campaigns/small-group-explorations",
+        "depth": 0,
+        "via": "seed",
+        "claims": 2,
+        "links": 0,
+        "seconds": 0.842
+      },
+      {
+        "url": "https://www.gocollette.com/en-us/news/collettes-new-national-parks-brochure-is-available-for-order-now",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 77,
+        "links": 105,
+        "seconds": 1.065
+      },
+      {
+        "url": "https://www.gocollette.com/en-us",
+        "depth": 2,
+        "via": "internal-link",
+        "claims": 2,
+        "links": 0,
+        "seconds": 2.747
+      },
+      {
+        "url": "https://www.gocollette.com/en/about-collette/privacy-policy",
+        "depth": 2,
+        "via": "internal-link",
+        "claims": 116,
+        "links": 453,
+        "seconds": 2.797
+      },
+      {
+        "url": "https://www.gocollette.com/en/about-collette/our-team",
+        "depth": 2,
+        "via": "internal-link",
+        "claims": 112,
+        "links": 454,
+        "seconds": 2.321
+      },
+      {
+        "url": "https://www.gocollette.com/en/about-collette/terms-and-conditions",
+        "depth": 2,
+        "via": "internal-link",
+        "claims": 117,
+        "links": 455,
+        "seconds": 2.141
+      },
+      {
+        "url": "https://www.gocollette.com/en-us/order-brochures",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 67,
+        "links": 96,
+        "seconds": 2.318
+      },
+      {
+        "url": "https://www.gocollette.com/en-us/news/advisors-can-learn-more-about-collettes-travel-advisor-resource-guide-during-nov-6-virtual-event",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 74,
+        "links": 103,
+        "seconds": 1.559
+      },
+      {
+        "url": "https://www.gocollette.com/en-us/news/travel-tuesday-collette-shares-about-the-trend-of-solo-traveling",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 73,
+        "links": 101,
+        "seconds": 1.448
+      },
+      {
+        "url": "https://www.gocollette.com/en-us/news/travelers-rave-about-collettes-kingdoms-of-southeast-asia",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 76,
+        "links": 103,
+        "seconds": 1.268
+      },
+      {
+        "url": "https://www.gocollette.com/en-us/travel-blog/10-surprising-facts-about-richmond-virginia",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 96,
+        "links": 103,
+        "seconds": 2.153
+      },
+      {
+        "url": "https://www.gocollette.com/en-us/travel-blog/10-things-i-love-about-jordan",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 83,
+        "links": 104,
+        "seconds": 1.234
+      }
+    ],
+    "sitemap_docs": [
+      "https://www.gocollette.com/sitemaps/sitemapindex.xml",
+      "https://www.gocollette.com/sitemap.xml",
+      "https://www.gocollette.com/en-us/sitemap.xml"
+    ],
+    "sitemap_urls_found": 500,
+    "sitemap_errors": [
+      {
+        "url": "https://www.gocollette.com/sitemap_index.xml",
+        "error": "not-a-sitemap"
+      },
+      {
+        "url": "https://www.gocollette.com/sitemaps/sitemap_collette_en.xml",
+        "error": "not-a-sitemap"
+      },
+      {
+        "url": "https://www.gocollette.com/sitemaps/sitemap_collette_en_au.xml",
+        "error": "not-a-sitemap"
+      },
+      {
+        "url": "https://www.gocollette.com/sitemaps/sitemap_collette_en_ca.xml",
+        "error": "not-a-sitemap"
+      },
+      {
+        "url": "https://www.gocollette.com/sitemaps/sitemap_collette_en_gb.xml",
+        "error": "not-a-sitemap"
+      }
+    ],
+    "internal_links_discovered": 642,
+    "queue_remaining": 532,
+    "cap_reached": true,
+    "max_pages": 12,
+    "max_depth": 2,
+    "polite_delay_seconds": 0.2,
+    "errors": [],
+    "skipped": [],
+    "enrichment": {
+      "enrichment_fetched": [
+        "https://www.gocollette.com/system/error/404.aspx?item=%2fen%2fllms.txt&user=default%5cAnonymous&site="
+      ],
+      "enrichment_errors": [
+        {
+          "url": "https://www.gocollette.com/system/error/404.aspx?item=%2fen%2fllms.txt&user=default%5cAnonymous&site=",
+          "error": "llms.txt absent/not-text"
+        }
+      ],
+      "enrichment_claims": 2
+    },
+    "raw_claims": 897,
+    "gather_seconds": 35.559
+  }
+}

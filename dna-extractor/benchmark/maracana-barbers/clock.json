@@ -1,0 +1,10 @@
+{
+  "stages": {
+    "gather": 15.026,
+    "semantic": 0.035,
+    "merge_fuse_coverage": 0.0,
+    "emit": 0.006
+  },
+  "total_seconds": 15.067,
+  "url": "https://www.maracanabarbers.com/en/"
+}

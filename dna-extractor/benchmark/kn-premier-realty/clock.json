@@ -1,0 +1,10 @@
+{
+  "stages": {
+    "gather": 23.735,
+    "semantic": 0.062,
+    "merge_fuse_coverage": 0.0,
+    "emit": 0.011
+  },
+  "total_seconds": 23.809,
+  "url": "https://www.knpremier.com/"
+}

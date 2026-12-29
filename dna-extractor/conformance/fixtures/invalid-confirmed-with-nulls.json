@@ -1,0 +1,50 @@
+{
+  "name": "invalid-confirmed-with-nulls",
+  "expected": {
+    "valid": false,
+    "error_contains": "owner-confirmed but"
+  },
+  "doc": {
+    "url": "https://example.com/",
+    "claims": [
+      {
+        "field": "identity.name",
+        "value": "Fixture Co",
+        "source_url": "https://example.com/",
+        "fetched_at": "2026-12-25T00:00:00+00:00",
+        "extractor": "fixture",
+        "extractor_version": "0.9.0",
+        "evidence": "fixture",
+        "confidence": 1.0,
+        "status": "owner-confirmed",
+        "source_kind": "owner",
+        "source_rank": 100,
+        "sources": [
+          "https://example.com/"
+        ]
+      }
+    ],
+    "conflicts": [],
+    "nulls": [
+      "identity.phone",
+      "identity.email",
+      "identity.address",
+      "identity.hours",
+      "offers.items",
+      "policies.allergen",
+      "doors.booking",
+      "doors.ordering"
+    ],
+    "owner_questions": [],
+    "status": "owner-confirmed",
+    "record_hash": "sha256:69a54fd95a2fa96731c52a152d29ce37d1269ba277bf7998ff88efe6bb934165"
+  },
+  "frontmatter": {
+    "format": "business-card/0.1",
+    "id": "fixture-card",
+    "version": "1",
+    "status": "owner-confirmed",
+    "record_hash": "sha256:69a54fd95a2fa96731c52a152d29ce37d1269ba277bf7998ff88efe6bb934165",
+    "previous_hash": "null"
+  }
+}

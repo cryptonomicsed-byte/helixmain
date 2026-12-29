@@ -1,0 +1,10 @@
+{
+  "stages": {
+    "gather": 5.292,
+    "semantic": 0.009,
+    "merge_fuse_coverage": 0.0,
+    "emit": 0.001
+  },
+  "total_seconds": 5.302,
+  "url": "https://helixmain.duckdns.org/"
+}

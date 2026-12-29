@@ -1,0 +1,473 @@
+{
+  "coverage": {
+    "enrichment": {
+      "fields_present": [
+        "identity.og_title",
+        "identity.og_description",
+        "identity.og_type",
+        "identity.locale",
+        "visual.favicon",
+        "visual.image_alt",
+        "accessibility.signals",
+        "documents.items",
+        "documents.text_sample",
+        "doors.social_profile",
+        "site.robots",
+        "site.sitemap"
+      ],
+      "present": 12,
+      "tracked": 24,
+      "claims": 84
+    },
+    "layers": {
+      "identity": {
+        "expected": 9,
+        "filled": 9,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "identity.name": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 12
+          },
+          "identity.title": {
+            "status": "filled",
+            "claims": 12,
+            "sources": 12
+          },
+          "identity.description": {
+            "status": "filled",
+            "claims": 13,
+            "sources": 12
+          },
+          "identity.language": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 12
+          },
+          "identity.schema_type": {
+            "status": "filled",
+            "claims": 8,
+            "sources": 3
+          },
+          "identity.phone": {
+            "status": "filled",
+            "claims": 4,
+            "sources": 12
+          },
+          "identity.email": {
+            "status": "filled",
+            "claims": 12,
+            "sources": 12
+          },
+          "identity.address": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          },
+          "identity.hours": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      },
+      "brand": {
+        "expected": 2,
+        "filled": 2,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "brand.headings": {
+            "status": "filled",
+            "claims": 75,
+            "sources": 12
+          },
+          "brand.text_sample": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 12
+          }
+        }
+      },
+      "voice": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "voice.tone": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "visual": {
+        "expected": 6,
+        "filled": 5,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "visual.og_image": {
+            "status": "filled",
+            "claims": 9,
+            "sources": 10
+          },
+          "visual.theme_color": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "visual.icon": {
+            "status": "filled",
+            "claims": 2,
+            "sources": 12
+          },
+          "visual.logo": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          },
+          "visual.logo_candidate": {
+            "status": "filled",
+            "claims": 5,
+            "sources": 12
+          },
+          "visual.palette_candidate": {
+            "status": "filled",
+            "claims": 14,
+            "sources": 12
+          }
+        }
+      },
+      "sonic": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "sonic.identity": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "offers": {
+        "expected": 2,
+        "filled": 0,
+        "null": 2,
+        "conflict": 0,
+        "fields": {
+          "offers.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "offers.price_range": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "services": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "services.items": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      },
+      "people": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "people.team": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "policies": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "policies.allergen": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "competitors": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "competitors.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "personas": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "personas.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "swot": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "swot.items": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      },
+      "proof": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "proof.aggregate_rating": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "doors": {
+        "expected": 5,
+        "filled": 2,
+        "null": 3,
+        "conflict": 0,
+        "fields": {
+          "doors.website": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 12
+          },
+          "doors.social": {
+            "status": "filled",
+            "claims": 6,
+            "sources": 12
+          },
+          "doors.menu": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "doors.ordering": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "doors.booking": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "taxonomy": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "taxonomy.category": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      }
+    },
+    "totals": {
+      "expected": 34,
+      "filled": 21,
+      "null": 13,
+      "conflict": 0,
+      "coverage_pct": 61.8
+    }
+  },
+  "gate": {
+    "gate_passed": true,
+    "pages_crawled": 12,
+    "sitemap_urls_found": 206,
+    "internal_links_discovered": 222,
+    "raw_claims": 654,
+    "merged_claims": 254,
+    "deduped": 403,
+    "coverage_pct": 61.8,
+    "conflicts": 0,
+    "critical_nulls": 4,
+    "warnings": [
+      "page cap 12 reached with 210 URLs still queued \u2014 raise --max-pages to gather more",
+      "4 critical fields null after full gather"
+    ]
+  },
+  "crawl": {
+    "seed": "https://omart.org/visit/tickets/",
+    "pages_crawled": 12,
+    "pages": [
+      {
+        "url": "https://omart.org/visit/tickets/",
+        "depth": 0,
+        "via": "seed",
+        "claims": 49,
+        "links": 116,
+        "seconds": 1.015
+      },
+      {
+        "url": "https://omart.org/",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 78,
+        "links": 118,
+        "seconds": 0.859
+      },
+      {
+        "url": "https://omart.org/about/contact_us/",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 68,
+        "links": 110,
+        "seconds": 1.06
+      },
+      {
+        "url": "https://omart.org/about/faqs/",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 52,
+        "links": 122,
+        "seconds": 1.176
+      },
+      {
+        "url": "https://omart.org/about/privacy_policy/",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 51,
+        "links": 107,
+        "seconds": 1.252
+      },
+      {
+        "url": "https://omart.org/about/",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 55,
+        "links": 119,
+        "seconds": 2.183
+      },
+      {
+        "url": "https://omart.org/about/sponsors-donors/",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 45,
+        "links": 105,
+        "seconds": 1.298
+      },
+      {
+        "url": "https://omart.org/visit/about-orlando-fl/",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 46,
+        "links": 118,
+        "seconds": 1.198
+      },
+      {
+        "url": "https://omart.org/about/staff/",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 49,
+        "links": 103,
+        "seconds": 1.225
+      },
+      {
+        "url": "https://omart.org/about/press/",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 64,
+        "links": 120,
+        "seconds": 1.088
+      },
+      {
+        "url": "https://omart.org/about/image_rights_reproduction_application/",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 46,
+        "links": 104,
+        "seconds": 1.317
+      },
+      {
+        "url": "https://omart.org/about/policies_guidelines/",
+        "depth": 1,
+        "via": "sitemap",
+        "claims": 46,
+        "links": 105,
+        "seconds": 0.761
+      }
+    ],
+    "sitemap_docs": [
+      "https://omart.org/sitemap_index.xml",
+      "https://omart.org/sitemap_index.xml",
+      "https://omart.org/post-sitemap.xml",
+      "https://omart.org/page-sitemap.xml",
+      "https://omart.org/e-floating-buttons-sitemap.xml"
+    ],
+    "sitemap_urls_found": 206,
+    "sitemap_errors": [],
+    "internal_links_discovered": 222,
+    "queue_remaining": 210,
+    "cap_reached": true,
+    "max_pages": 12,
+    "max_depth": 2,
+    "polite_delay_seconds": 0.2,
+    "errors": [],
+    "skipped": [],
+    "enrichment": {
+      "enrichment_fetched": [
+        "https://omart.org/wp-content/uploads/2025/10/2023.2024-Form-990-to-website.pdf",
+        "https://omart.org/wp-content/uploads/2025/10/Public-disclosure-990.pdf",
+        "https://omart.org/wp-content/uploads/2024/12/Public_Inspection_-_OMOAI_6.30.2021_Form_990_.pdf"
+      ],
+      "enrichment_errors": [
+        {
+          "url": "https://omart.org/llms.txt",
+          "error": "HTTPError"
+        }
+      ],
+      "enrichment_claims": 5
+    },
+    "raw_claims": 654,
+    "gather_seconds": 28.838
+  }
+}

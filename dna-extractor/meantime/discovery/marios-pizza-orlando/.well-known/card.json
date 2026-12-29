@@ -1,0 +1,23 @@
+{
+  "draft": true,
+  "published": false,
+  "format": "business-card/0.1",
+  "status": "draft",
+  "record_hash": "sha256:408ba2519b36e84daf565950aaf37127a10eb77e98a0693172b78bc839d97dcf",
+  "name": "Mario's Pizza & Subs",
+  "description": "Answers to common questions about Mario's Pizza & Subs \u2014 ordering, vegan & vegetarian options, gluten-free, food allergies, catering, and hours.",
+  "url": "https://mariospizzaorlando.com/",
+  "taxonomy": "food/restaurant/pizza",
+  "doors": {
+    "doors.menu": "https://mariospizzaorlando.com/vegan-menu",
+    "doors.ordering": "https://marios-slice-pos.com/order-online",
+    "doors.social": "https://x.com/mariospizzaorl",
+    "doors.website": "https://mariospizzaorlando.com/"
+  },
+  "nulls": [
+    "policies.allergen",
+    "doors.booking"
+  ],
+  "conflicts": [],
+  "disclosure": "AI agent answering only from a draft CARD (untrusted until owner confirms); unknown facts stay null."
+}

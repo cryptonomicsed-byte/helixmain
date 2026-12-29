@@ -1,0 +1,362 @@
+{
+  "coverage": {
+    "layers": {
+      "identity": {
+        "expected": 9,
+        "filled": 4,
+        "null": 5,
+        "conflict": 0,
+        "fields": {
+          "identity.name": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "identity.title": {
+            "status": "filled",
+            "claims": 2,
+            "sources": 2
+          },
+          "identity.description": {
+            "status": "filled",
+            "claims": 2,
+            "sources": 2
+          },
+          "identity.language": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          },
+          "identity.schema_type": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "identity.phone": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "identity.email": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          },
+          "identity.address": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "identity.hours": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "brand": {
+        "expected": 2,
+        "filled": 2,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "brand.headings": {
+            "status": "filled",
+            "claims": 24,
+            "sources": 2
+          },
+          "brand.text_sample": {
+            "status": "filled",
+            "claims": 2,
+            "sources": 2
+          }
+        }
+      },
+      "voice": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "voice.tone": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      },
+      "visual": {
+        "expected": 6,
+        "filled": 3,
+        "null": 3,
+        "conflict": 0,
+        "fields": {
+          "visual.og_image": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "visual.theme_color": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          },
+          "visual.icon": {
+            "status": "filled",
+            "claims": 2,
+            "sources": 2
+          },
+          "visual.logo": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "visual.logo_candidate": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "visual.palette_candidate": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      },
+      "sonic": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "sonic.identity": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "offers": {
+        "expected": 2,
+        "filled": 0,
+        "null": 2,
+        "conflict": 0,
+        "fields": {
+          "offers.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "offers.price_range": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "services": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "services.items": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      },
+      "people": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "people.team": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "policies": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "policies.allergen": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "competitors": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "competitors.items": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "personas": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "personas.items": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          }
+        }
+      },
+      "swot": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "swot.items": {
+            "status": "filled",
+            "claims": 2,
+            "sources": 2
+          }
+        }
+      },
+      "proof": {
+        "expected": 1,
+        "filled": 0,
+        "null": 1,
+        "conflict": 0,
+        "fields": {
+          "proof.aggregate_rating": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "doors": {
+        "expected": 5,
+        "filled": 1,
+        "null": 4,
+        "conflict": 0,
+        "fields": {
+          "doors.website": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 2
+          },
+          "doors.social": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "doors.menu": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "doors.ordering": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          },
+          "doors.booking": {
+            "status": "null",
+            "claims": 0,
+            "sources": 0
+          }
+        }
+      },
+      "taxonomy": {
+        "expected": 1,
+        "filled": 1,
+        "null": 0,
+        "conflict": 0,
+        "fields": {
+          "taxonomy.category": {
+            "status": "filled",
+            "claims": 1,
+            "sources": 1
+          }
+        }
+      }
+    },
+    "totals": {
+      "expected": 34,
+      "filled": 15,
+      "null": 19,
+      "conflict": 0,
+      "coverage_pct": 44.1
+    }
+  },
+  "gate": {
+    "gate_passed": true,
+    "pages_crawled": 2,
+    "sitemap_urls_found": 0,
+    "internal_links_discovered": 2,
+    "raw_claims": 41,
+    "merged_claims": 43,
+    "deduped": 9,
+    "coverage_pct": 44.1,
+    "conflicts": 0,
+    "critical_nulls": 8,
+    "warnings": [
+      "8 critical fields null after full gather"
+    ]
+  },
+  "crawl": {
+    "seed": "https://helixmain.duckdns.org/",
+    "pages_crawled": 2,
+    "pages": [
+      {
+        "url": "https://helixmain.duckdns.org/",
+        "depth": 0,
+        "via": "seed",
+        "claims": 26,
+        "links": 28,
+        "seconds": 1.007
+      },
+      {
+        "url": "https://helixmain.duckdns.org/card.html",
+        "depth": 1,
+        "via": "internal-link",
+        "claims": 15,
+        "links": 15,
+        "seconds": 0.907
+      }
+    ],
+    "sitemap_docs": [],
+    "sitemap_urls_found": 0,
+    "sitemap_errors": [
+      {
+        "url": "https://helixmain.duckdns.org/sitemap.xml",
+        "error": "HTTPError"
+      },
+      {
+        "url": "https://helixmain.duckdns.org/sitemap_index.xml",
+        "error": "HTTPError"
+      }
+    ],
+    "internal_links_discovered": 2,
+    "queue_remaining": 0,
+    "cap_reached": false,
+    "max_pages": 12,
+    "max_depth": 2,
+    "polite_delay_seconds": 0.2,
+    "errors": [],
+    "skipped": [],
+    "raw_claims": 41,
+    "gather_seconds": 5.292
+  }
+}

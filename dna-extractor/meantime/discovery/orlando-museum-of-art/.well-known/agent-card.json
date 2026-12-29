@@ -1,0 +1,16 @@
+{
+  "draft": true,
+  "published": false,
+  "name": "Orlando Museum of Art",
+  "description": "The Orlando Museum of Art is a leading cultural institution in Florida, showcasing compelling exhibitions, public programs, and community outreach to inspire creativity and intellectual curiosity.",
+  "url": "https://omart.org/visit/tickets/",
+  "capabilities": [
+    "doors.social",
+    "doors.website"
+  ],
+  "skills": [
+    "travel/agency"
+  ],
+  "card": ".well-known/card.json",
+  "disclosure": "AI agent answering only from a draft CARD (untrusted until owner confirms); unknown facts stay null."
+}

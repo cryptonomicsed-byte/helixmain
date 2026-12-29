@@ -1,0 +1,176 @@
+{
+  "version": "0.7.0",
+  "mock": true,
+  "freshness_at_fetch": {
+    "claims": 280,
+    "stale": 0,
+    "mean_freshness": 1.0
+  },
+  "freshness_plus_90d_simulated": {
+    "claims": 280,
+    "stale": 57,
+    "stale_critical": 38,
+    "ask_owner_fields": [
+      "doors.ordering",
+      "identity.address",
+      "identity.email",
+      "identity.hours",
+      "identity.phone",
+      "offers.items"
+    ],
+    "mean_freshness": 0.6073
+  },
+  "diff_simulated": {
+    "old_hash": "sha256:408ba2519b36e84daf565950aaf37127a10eb77e98a0693172b78bc839d97dcf",
+    "new_hash": "sha256:simulated-next-snapshot",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "field": "identity.hours",
+        "from": [
+          "Mo 16:00-21:00",
+          "Tu-Th 12:00-21:00",
+          "Fr-Sa 12:00-22:00",
+          "Su 12:00-21:00"
+        ],
+        "to": {
+          "simulated": "hours changed in simulation"
+        },
+        "severity": "high"
+      }
+    ],
+    "nulls_added": [],
+    "nulls_resolved": [
+      "doors.booking"
+    ],
+    "conflicts_old": 0,
+    "conflicts_new": 0,
+    "summary": {
+      "added": 0,
+      "removed": 0,
+      "changed": 1,
+      "high_severity": 1
+    }
+  },
+  "bundle_ok": {
+    "status": "mock_proposed_within_preapproved_rules",
+    "executed": false,
+    "reasons": [],
+    "parties": [
+      "Fictional Hotel (demo)",
+      "Fictional Restaurant (demo)"
+    ],
+    "bundle": "Dinner + tour bundle",
+    "list_price": 120.0,
+    "discount_pct": 10.0,
+    "customer_price": 108.0,
+    "referral_pct": 8.0,
+    "referral_amount": 8.64,
+    "seller_receives": 99.36,
+    "note": "Mock proposal only. Payment/booking stays with the specialist rails and owner-approved rules."
+  },
+  "bundle_blocked": {
+    "status": "blocked_outside_rules",
+    "executed": false,
+    "reasons": [
+      "Fictional Hotel (demo): discount 25.0% exceeds cap 15%",
+      "Fictional Restaurant (demo): discount 25.0% exceeds cap 10%"
+    ],
+    "parties": [
+      "Fictional Hotel (demo)",
+      "Fictional Restaurant (demo)"
+    ],
+    "bundle": "Deep discount",
+    "list_price": 120.0,
+    "discount_pct": 25.0,
+    "customer_price": 90.0,
+    "referral_pct": 8.0,
+    "referral_amount": 7.2,
+    "seller_receives": 82.8,
+    "note": "Mock proposal only. Payment/booking stays with the specialist rails and owner-approved rules."
+  },
+  "contexts": [
+    {
+      "surface": "table",
+      "hour": 12,
+      "audience": "tourist",
+      "job": "order_and_story",
+      "intent": "orient_and_recommend",
+      "allowed_doors": [
+        "ordering",
+        "menu",
+        "booking"
+      ],
+      "minute_cap": 5,
+      "personality": "unchanged \u2014 context changes the job, not the SID",
+      "grounding": "CARD acting layer only; stale critical claims ask owner"
+    },
+    {
+      "surface": "receipt",
+      "hour": 20,
+      "audience": "regular",
+      "job": "review_reorder_warranty",
+      "intent": "fast_reorder",
+      "allowed_doors": [
+        "ordering",
+        "website"
+      ],
+      "minute_cap": 10,
+      "personality": "unchanged \u2014 context changes the job, not the SID",
+      "grounding": "CARD acting layer only; stale critical claims ask owner"
+    },
+    {
+      "surface": "box",
+      "hour": 1,
+      "audience": "first_time",
+      "job": "closed_preorder_and_hours",
+      "intent": "introduce_and_answer",
+      "allowed_doors": [
+        "booking",
+        "website"
+      ],
+      "minute_cap": 3,
+      "personality": "unchanged \u2014 context changes the job, not the SID",
+      "grounding": "CARD acting layer only; stale critical claims ask owner"
+    },
+    {
+      "surface": "plaque",
+      "hour": 10,
+      "audience": "member",
+      "job": "guide_and_story",
+      "intent": "member_perks_and_balance",
+      "allowed_doors": [
+        "website",
+        "booking"
+      ],
+      "minute_cap": 15,
+      "personality": "unchanged \u2014 context changes the job, not the SID",
+      "grounding": "CARD acting layer only; stale critical claims ask owner"
+    }
+  ],
+  "passport_verify": {
+    "valid": true,
+    "signature_ok": true,
+    "expired": false,
+    "proof_present": true,
+    "ticket_minutes": 30
+  },
+  "passport_consume_10min": {
+    "ok": true,
+    "balance": 20
+  },
+  "inheritance": {
+    "inherited": 1,
+    "local": 2,
+    "blocked_overrides": []
+  },
+  "propagation": {
+    "field": "visual.theme_color",
+    "updates": [
+      "Loc A",
+      "Loc B"
+    ],
+    "skipped_local_override": []
+  }
+}

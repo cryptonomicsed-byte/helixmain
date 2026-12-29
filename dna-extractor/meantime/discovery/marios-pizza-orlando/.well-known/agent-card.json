@@ -1,0 +1,18 @@
+{
+  "draft": true,
+  "published": false,
+  "name": "Mario's Pizza & Subs",
+  "description": "Answers to common questions about Mario's Pizza & Subs \u2014 ordering, vegan & vegetarian options, gluten-free, food allergies, catering, and hours.",
+  "url": "https://mariospizzaorlando.com/",
+  "capabilities": [
+    "doors.menu",
+    "doors.ordering",
+    "doors.social",
+    "doors.website"
+  ],
+  "skills": [
+    "food/restaurant/pizza"
+  ],
+  "card": ".well-known/card.json",
+  "disclosure": "AI agent answering only from a draft CARD (untrusted until owner confirms); unknown facts stay null."
+}

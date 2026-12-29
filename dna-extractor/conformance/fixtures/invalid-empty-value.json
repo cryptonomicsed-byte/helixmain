@@ -1,0 +1,49 @@
+{
+  "name": "invalid-empty-value",
+  "expected": {
+    "valid": false,
+    "error_contains": "empty value"
+  },
+  "doc": {
+    "url": "https://example.com/",
+    "claims": [
+      {
+        "field": "identity.name",
+        "value": "",
+        "source_url": "https://example.com/",
+        "fetched_at": "2026-12-25T00:00:00+00:00",
+        "extractor": "fixture",
+        "extractor_version": "0.9.0",
+        "evidence": "fixture",
+        "confidence": 0.9,
+        "status": "draft",
+        "source_kind": "visible",
+        "source_rank": 30,
+        "sources": [
+          "https://example.com/"
+        ]
+      }
+    ],
+    "conflicts": [],
+    "nulls": [
+      "identity.phone",
+      "identity.email",
+      "identity.address",
+      "identity.hours",
+      "offers.items",
+      "policies.allergen",
+      "doors.booking",
+      "doors.ordering"
+    ],
+    "owner_questions": [],
+    "record_hash": "sha256:95a6b19212778c851d6bc5073f87fa1647d042e4cca89fe91e1e2297c232f416"
+  },
+  "frontmatter": {
+    "format": "business-card/0.1",
+    "id": "fixture-card",
+    "version": "1",
+    "status": "draft",
+    "record_hash": "sha256:95a6b19212778c851d6bc5073f87fa1647d042e4cca89fe91e1e2297c232f416",
+    "previous_hash": "null"
+  }
+}

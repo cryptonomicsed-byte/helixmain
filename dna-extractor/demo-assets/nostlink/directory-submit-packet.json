@@ -1,0 +1,34 @@
+{
+  "status": "draft-not-submitted-owner-confirm-required",
+  "submit_surface": "https://dashboard.iadooh.duckdns.org/submit",
+  "name": "NostLink \u2014 AI integration for travel businesses",
+  "category": "travel/agency",
+  "description": "NostLink provides AI integration for travel businesses. QR, chat, phone, and social agents \u2014 grounded in the owner-confirmed business card, never inventing.",
+  "website": "https://helixmain.duckdns.org/",
+  "phone_primary_suggested": null,
+  "email_primary_suggested": "swibe.techgnosis@gmail.com",
+  "address_primary_suggested": null,
+  "hours": null,
+  "doors": {
+    "doors.website": "https://helixmain.duckdns.org/"
+  },
+  "social": [],
+  "card_record_hash": "sha256:5d07b9215c49f87359ea74877c76a6425e0b146849ddb8b96cbec88d00621d82",
+  "nulls": [
+    "identity.name",
+    "identity.phone",
+    "identity.address",
+    "identity.hours",
+    "offers.items",
+    "policies.allergen",
+    "doors.booking",
+    "doors.ordering"
+  ],
+  "conflicts": [],
+  "owner_checklist": [
+    "confirm primary phone/email/address",
+    "confirm hours and doors",
+    "approve listing text",
+    "submit manually \u2014 packet never auto-submits"
+  ]
+}

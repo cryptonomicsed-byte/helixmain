@@ -1,0 +1,13 @@
+# NostLink — AI integration for travel businesses
+
+> NostLink provides AI integration for travel businesses. QR, chat, phone, and social agents — grounded in the owner-confirmed business card, never inventing.
+
+<!-- DRAFT generated from draft CARD; not published. Null fields omitted, never invented. -->
+
+- CARD status: draft (untrusted until owner confirms)
+- record_hash: sha256:5d07b9215c49f87359ea74877c76a6425e0b146849ddb8b96cbec88d00621d82
+- source: https://helixmain.duckdns.org/
+- taxonomy: travel/agency
+- doors.website: https://helixmain.duckdns.org/
+
+Unknown (null in CARD, do not guess): identity.name, identity.phone, identity.address, identity.hours, offers.items, policies.allergen, doors.booking, doors.ordering

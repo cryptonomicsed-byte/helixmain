@@ -1,0 +1,10 @@
+{
+  "stages": {
+    "gather": 18.554,
+    "semantic": 0.067,
+    "merge_fuse_coverage": 0.001,
+    "emit": 0.016
+  },
+  "total_seconds": 18.638,
+  "url": "https://mariospizzaorlando.com/"
+}

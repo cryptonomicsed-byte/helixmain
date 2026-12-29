@@ -1,0 +1,64 @@
+{
+  "name": "invalid-darkweb-acting",
+  "expected": {
+    "valid": false,
+    "error_contains": "appendix-only"
+  },
+  "doc": {
+    "url": "https://example.com/",
+    "claims": [
+      {
+        "field": "identity.name",
+        "value": "Fixture Co",
+        "source_url": "https://example.com/",
+        "fetched_at": "2026-12-25T00:00:00+00:00",
+        "extractor": "fixture",
+        "extractor_version": "0.9.0",
+        "evidence": "fixture",
+        "confidence": 0.9,
+        "status": "draft",
+        "source_kind": "visible",
+        "source_rank": 30,
+        "sources": [
+          "https://example.com/"
+        ]
+      },
+      {
+        "field": "identity.phone",
+        "value": "+1 555 0100",
+        "source_url": "https://example.com/",
+        "fetched_at": "2026-12-25T00:00:00+00:00",
+        "extractor": "fixture",
+        "extractor_version": "0.9.0",
+        "evidence": "fixture",
+        "confidence": 0.9,
+        "status": "draft",
+        "source_kind": "darkweb_exposure",
+        "source_rank": 1,
+        "sources": [
+          "https://example.com/"
+        ]
+      }
+    ],
+    "conflicts": [],
+    "nulls": [
+      "identity.email",
+      "identity.address",
+      "identity.hours",
+      "offers.items",
+      "policies.allergen",
+      "doors.booking",
+      "doors.ordering"
+    ],
+    "owner_questions": [],
+    "record_hash": "sha256:528848d894f4b98848ee46b87e0fbdfe2b0406dda2b2e4ae3025f738a822c3e2"
+  },
+  "frontmatter": {
+    "format": "business-card/0.1",
+    "id": "fixture-card",
+    "version": "1",
+    "status": "draft",
+    "record_hash": "sha256:528848d894f4b98848ee46b87e0fbdfe2b0406dda2b2e4ae3025f738a822c3e2",
+    "previous_hash": "null"
+  }
+}
